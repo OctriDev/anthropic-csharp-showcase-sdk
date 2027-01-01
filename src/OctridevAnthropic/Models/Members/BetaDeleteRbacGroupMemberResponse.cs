@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaDeleteRbacGroupMemberResponse</c> object.</summary>
 public sealed record BetaDeleteRbacGroupMemberResponse : SdkModel
 {
     /// <summary>ID of the RBAC Group.</summary>

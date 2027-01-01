@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>SkillSource</c> object.</summary>
 public sealed record SkillSource : SdkModel
 {
     /// <summary>

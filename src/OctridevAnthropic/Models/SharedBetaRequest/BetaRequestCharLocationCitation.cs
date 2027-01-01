@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaRequestCharLocationCitation</c> object.</summary>
 public sealed record BetaRequestCharLocationCitation : SdkModel, IBetaRequestTextBlockCitationsItem
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>
@@ -19,27 +18,22 @@ public sealed record BetaRequestCharLocationCitation : SdkModel, IBetaRequestTex
         CitedText = null!;
     }
 
-    /// <summary>The <c>cited_text</c> field.</summary>
     [JsonPropertyName("cited_text")]
     [JsonRequired]
     public required string CitedText { get; init; }
 
-    /// <summary>The <c>document_index</c> field.</summary>
     [JsonPropertyName("document_index")]
     [JsonRequired]
     public required long DocumentIndex { get; init; }
 
-    /// <summary>The <c>document_title</c> field.</summary>
     [JsonPropertyName("document_title")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required string? DocumentTitle { get; init; }
 
-    /// <summary>The <c>end_char_index</c> field.</summary>
     [JsonPropertyName("end_char_index")]
     [JsonRequired]
     public required long EndCharIndex { get; init; }
 
-    /// <summary>The <c>start_char_index</c> field.</summary>
     [JsonPropertyName("start_char_index")]
     [JsonRequired]
     public required long StartCharIndex { get; init; }

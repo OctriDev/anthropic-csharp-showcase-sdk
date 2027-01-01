@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>CountMessageTokensResponse</c> object.</summary>
 public sealed record CountMessageTokensResponse : SdkModel
 {
     /// <summary>The total number of tokens across the provided list of messages, system prompt, and tools.</summary>

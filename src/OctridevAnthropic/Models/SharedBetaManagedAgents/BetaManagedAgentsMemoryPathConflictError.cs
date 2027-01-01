@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaManagedAgentsMemoryPathConflictError</c> object.</summary>
 public sealed record BetaManagedAgentsMemoryPathConflictError : SdkModel, IBetaManagedAgentsError
 {
     /// <summary>Always <c>memory_path_conflict_error</c>.</summary>
@@ -11,15 +10,12 @@ public sealed record BetaManagedAgentsMemoryPathConflictError : SdkModel, IBetaM
     [JsonRequired]
     public string Type { get; init; } = "memory_path_conflict_error";
 
-    /// <summary>The <c>message</c> field.</summary>
     [JsonPropertyName("message")]
     public string? Message { get; init; }
 
-    /// <summary>The <c>conflicting_path</c> field.</summary>
     [JsonPropertyName("conflicting_path")]
     public string? ConflictingPath { get; init; }
 
-    /// <summary>The <c>conflicting_memory_id</c> field.</summary>
     [JsonPropertyName("conflicting_memory_id")]
     public string? ConflictingMemoryId { get; init; }
 }

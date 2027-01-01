@@ -12,31 +12,22 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(BetaOrganizationRoleSchemaJsonConverter))]
 public readonly record struct BetaOrganizationRoleSchema(string Value)
 {
-    /// <summary>The value <c>admin</c>.</summary>
     public static BetaOrganizationRoleSchema Admin { get; } = new("admin");
 
-    /// <summary>The value <c>billing</c>.</summary>
     public static BetaOrganizationRoleSchema Billing { get; } = new("billing");
 
-    /// <summary>The value <c>claude_code_user</c>.</summary>
     public static BetaOrganizationRoleSchema ClaudeCodeUser { get; } = new("claude_code_user");
 
-    /// <summary>The value <c>developer</c>.</summary>
     public static BetaOrganizationRoleSchema Developer { get; } = new("developer");
 
-    /// <summary>The value <c>managed</c>.</summary>
     public static BetaOrganizationRoleSchema Managed { get; } = new("managed");
 
-    /// <summary>The value <c>membership_admin</c>.</summary>
     public static BetaOrganizationRoleSchema MembershipAdmin { get; } = new("membership_admin");
 
-    /// <summary>The value <c>owner</c>.</summary>
     public static BetaOrganizationRoleSchema Owner { get; } = new("owner");
 
-    /// <summary>The value <c>primary_owner</c>.</summary>
     public static BetaOrganizationRoleSchema PrimaryOwner { get; } = new("primary_owner");
 
-    /// <summary>The value <c>user</c>.</summary>
     public static BetaOrganizationRoleSchema User { get; } = new("user");
 
     /// <summary>Converts a string to a <see cref="BetaOrganizationRoleSchema"/>.</summary>

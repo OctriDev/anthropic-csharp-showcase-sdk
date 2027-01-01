@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaManagedAgentsGitHubRepositoryResource</c> object.</summary>
 public sealed record BetaManagedAgentsGitHubRepositoryResource
     : SdkModel,
         IBetaManagedAgentsSessionResource,
@@ -15,19 +14,15 @@ public sealed record BetaManagedAgentsGitHubRepositoryResource
     [JsonRequired]
     public string Type { get; init; } = "github_repository";
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public required string Id { get; init; }
 
-    /// <summary>The <c>url</c> field.</summary>
     [JsonPropertyName("url")]
     public required string Url { get; init; }
 
-    /// <summary>The <c>mount_path</c> field.</summary>
     [JsonPropertyName("mount_path")]
     public required string MountPath { get; init; }
 
-    /// <summary>The <c>checkout</c> field.</summary>
     [JsonPropertyName("checkout")]
     public IBetaManagedAgentsRepositoryCheckout? Checkout { get; init; }
 

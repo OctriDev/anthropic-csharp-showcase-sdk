@@ -3,10 +3,8 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>ResponseWebFetchToolResultError</c> object.</summary>
 public sealed record ResponseWebFetchToolResultError : SdkModel, IResponseWebFetchToolResultBlockContent
 {
-    /// <summary>The <c>error_code</c> field.</summary>
     [JsonPropertyName("error_code")]
     public required WebFetchToolResultErrorCode ErrorCode { get; init; }
 

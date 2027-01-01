@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>ResponseTextEditorCodeExecutionStrReplaceResultBlock</c> object.</summary>
 public sealed record ResponseTextEditorCodeExecutionStrReplaceResultBlock
     : SdkModel,
         IResponseTextEditorCodeExecutionToolResultBlockContent
@@ -29,27 +28,22 @@ public sealed record ResponseTextEditorCodeExecutionStrReplaceResultBlock
         OldStart = oldStart;
     }
 
-    /// <summary>The <c>lines</c> field.</summary>
     [JsonPropertyName("lines")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required IReadOnlyList<string>? Lines { get; init; }
 
-    /// <summary>The <c>new_lines</c> field.</summary>
     [JsonPropertyName("new_lines")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required long? NewLines { get; init; }
 
-    /// <summary>The <c>new_start</c> field.</summary>
     [JsonPropertyName("new_start")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required long? NewStart { get; init; }
 
-    /// <summary>The <c>old_lines</c> field.</summary>
     [JsonPropertyName("old_lines")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required long? OldLines { get; init; }
 
-    /// <summary>The <c>old_start</c> field.</summary>
     [JsonPropertyName("old_start")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required long? OldStart { get; init; }

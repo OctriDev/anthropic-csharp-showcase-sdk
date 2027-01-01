@@ -8,19 +8,15 @@ public sealed record BetaResponseEncryptedCodeExecutionResultBlock
     : SdkModel,
         IBetaResponseCodeExecutionToolResultBlockContent
 {
-    /// <summary>The <c>content</c> field.</summary>
     [JsonPropertyName("content")]
     public required IReadOnlyList<BetaResponseCodeExecutionOutputBlock> Content { get; init; }
 
-    /// <summary>The <c>encrypted_stdout</c> field.</summary>
     [JsonPropertyName("encrypted_stdout")]
     public required string EncryptedStdout { get; init; }
 
-    /// <summary>The <c>return_code</c> field.</summary>
     [JsonPropertyName("return_code")]
     public required long ReturnCode { get; init; }
 
-    /// <summary>The <c>stderr</c> field.</summary>
     [JsonPropertyName("stderr")]
     public required string Stderr { get; init; }
 

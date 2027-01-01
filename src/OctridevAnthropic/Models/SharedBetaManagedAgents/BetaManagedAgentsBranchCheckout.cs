@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaManagedAgentsBranchCheckout</c> object.</summary>
 public sealed record BetaManagedAgentsBranchCheckout : SdkModel, IBetaManagedAgentsRepositoryCheckout
 {
     /// <summary>Always <c>branch</c>.</summary>

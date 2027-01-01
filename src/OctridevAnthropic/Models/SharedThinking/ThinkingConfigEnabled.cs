@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>ThinkingConfigEnabled</c> object.</summary>
 public sealed record ThinkingConfigEnabled : SdkModel, IThinkingConfigParam, IClearable
 {
     /// <summary>

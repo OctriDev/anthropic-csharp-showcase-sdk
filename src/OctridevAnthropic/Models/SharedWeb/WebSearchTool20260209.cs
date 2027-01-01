@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>WebSearchTool20260209</c> object.</summary>
 public sealed record WebSearchTool20260209
     : SdkModel,
         ICreateMessageParamsToolsItem,
@@ -11,7 +10,6 @@ public sealed record WebSearchTool20260209
         ICreateMessageParamsWithoutStreamToolsItem,
         IClearable
 {
-    /// <summary>The <c>allowed_callers</c> field.</summary>
     [JsonPropertyName("allowed_callers")]
     public IReadOnlyList<AllowedCaller>? AllowedCallers { get; init; }
 

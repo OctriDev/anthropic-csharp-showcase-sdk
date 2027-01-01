@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaFileScope</c> object.</summary>
 public sealed record BetaFileScope : SdkModel
 {
     /// <summary>The ID of the scoping resource (e.g., the session ID).</summary>

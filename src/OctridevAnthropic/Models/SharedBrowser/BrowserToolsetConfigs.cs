@@ -11,127 +11,96 @@ namespace OctridevAnthropic;
 /// </summary>
 public sealed record BrowserToolsetConfigs : SdkModel, IClearable
 {
-    /// <summary>The <c>close_tab</c> field.</summary>
     [JsonPropertyName("close_tab")]
     public BrowserCloseTabConfig? CloseTab { get; init; }
 
-    /// <summary>The <c>double_click</c> field.</summary>
     [JsonPropertyName("double_click")]
     public BrowserDoubleClickConfig? DoubleClick { get; init; }
 
-    /// <summary>The <c>file_upload</c> field.</summary>
     [JsonPropertyName("file_upload")]
     public BrowserFileUploadConfig? FileUpload { get; init; }
 
-    /// <summary>The <c>find</c> field.</summary>
     [JsonPropertyName("find")]
     public BrowserFindConfig? Find { get; init; }
 
-    /// <summary>The <c>form_input</c> field.</summary>
     [JsonPropertyName("form_input")]
     public BrowserFormInputConfig? FormInput { get; init; }
 
-    /// <summary>The <c>get_page_text</c> field.</summary>
     [JsonPropertyName("get_page_text")]
     public BrowserGetPageTextConfig? GetPageText { get; init; }
 
-    /// <summary>The <c>hold_key</c> field.</summary>
     [JsonPropertyName("hold_key")]
     public BrowserHoldKeyConfig? HoldKey { get; init; }
 
-    /// <summary>The <c>hover</c> field.</summary>
     [JsonPropertyName("hover")]
     public BrowserHoverConfig? Hover { get; init; }
 
-    /// <summary>The <c>javascript_exec</c> field.</summary>
     [JsonPropertyName("javascript_exec")]
     public BrowserJavascriptExecConfig? JavascriptExec { get; init; }
 
-    /// <summary>The <c>key</c> field.</summary>
     [JsonPropertyName("key")]
     public BrowserKeyConfig? Key { get; init; }
 
-    /// <summary>The <c>left_click</c> field.</summary>
     [JsonPropertyName("left_click")]
     public BrowserLeftClickConfig? LeftClick { get; init; }
 
-    /// <summary>The <c>left_click_drag</c> field.</summary>
     [JsonPropertyName("left_click_drag")]
     public BrowserLeftClickDragConfig? LeftClickDrag { get; init; }
 
-    /// <summary>The <c>left_mouse_down</c> field.</summary>
     [JsonPropertyName("left_mouse_down")]
     public BrowserLeftMouseDownConfig? LeftMouseDown { get; init; }
 
-    /// <summary>The <c>left_mouse_up</c> field.</summary>
     [JsonPropertyName("left_mouse_up")]
     public BrowserLeftMouseUpConfig? LeftMouseUp { get; init; }
 
-    /// <summary>The <c>list_tabs</c> field.</summary>
     [JsonPropertyName("list_tabs")]
     public BrowserListTabsConfig? ListTabs { get; init; }
 
-    /// <summary>The <c>middle_click</c> field.</summary>
     [JsonPropertyName("middle_click")]
     public BrowserMiddleClickConfig? MiddleClick { get; init; }
 
-    /// <summary>The <c>mouse_move</c> field.</summary>
     [JsonPropertyName("mouse_move")]
     public BrowserMouseMoveConfig? MouseMove { get; init; }
 
-    /// <summary>The <c>navigate</c> field.</summary>
     [JsonPropertyName("navigate")]
     public BrowserNavigateConfig? Navigate { get; init; }
 
-    /// <summary>The <c>new_tab</c> field.</summary>
     [JsonPropertyName("new_tab")]
     public BrowserNewTabConfig? NewTab { get; init; }
 
-    /// <summary>The <c>read_console</c> field.</summary>
     [JsonPropertyName("read_console")]
     public BrowserReadConsoleConfig? ReadConsole { get; init; }
 
-    /// <summary>The <c>read_network</c> field.</summary>
     [JsonPropertyName("read_network")]
     public BrowserReadNetworkConfig? ReadNetwork { get; init; }
 
-    /// <summary>The <c>read_page</c> field.</summary>
     [JsonPropertyName("read_page")]
     public BrowserReadPageConfig? ReadPage { get; init; }
 
-    /// <summary>The <c>right_click</c> field.</summary>
     [JsonPropertyName("right_click")]
     public BrowserRightClickConfig? RightClick { get; init; }
 
-    /// <summary>The <c>screenshot</c> field.</summary>
     [JsonPropertyName("screenshot")]
     public BrowserScreenshotConfig? Screenshot { get; init; }
 
-    /// <summary>The <c>scroll</c> field.</summary>
     [JsonPropertyName("scroll")]
     public BrowserScrollConfig? Scroll { get; init; }
 
-    /// <summary>The <c>scroll_to</c> field.</summary>
     [JsonPropertyName("scroll_to")]
     public BrowserScrollToConfig? ScrollTo { get; init; }
 
-    /// <summary>The <c>switch_tab</c> field.</summary>
     [JsonPropertyName("switch_tab")]
     public BrowserSwitchTabConfig? SwitchTab { get; init; }
 
-    /// <summary>The <c>triple_click</c> field.</summary>
     [JsonPropertyName("triple_click")]
     public BrowserTripleClickConfig? TripleClick { get; init; }
 
-    /// <summary>The <c>type</c> field.</summary>
     [JsonPropertyName("type")]
     public BrowserTypeConfig? Type { get; init; }
 
-    /// <summary>The <c>wait</c> field.</summary>
     [JsonPropertyName("wait")]
     public BrowserWaitConfig? Wait { get; init; }
 
-    /// <summary>The <c>zoom</c> field.</summary>
     [JsonPropertyName("zoom")]
     public BrowserZoomConfig? Zoom { get; init; }
 

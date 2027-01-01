@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaDeleteInviteResponse</c> object.</summary>
 public sealed record BetaDeleteInviteResponse : SdkModel
 {
     /// <summary>ID of the Invite.</summary>

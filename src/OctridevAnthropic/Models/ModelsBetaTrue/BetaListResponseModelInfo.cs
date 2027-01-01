@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaListResponseModelInfo</c> object.</summary>
 public sealed record BetaListResponseModelInfo : SdkModel
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>
@@ -20,7 +19,6 @@ public sealed record BetaListResponseModelInfo : SdkModel
         Data = null!;
     }
 
-    /// <summary>The <c>data</c> field.</summary>
     [JsonPropertyName("data")]
     [JsonRequired]
     public required IReadOnlyList<BetaModelInfo> Data { get; init; }

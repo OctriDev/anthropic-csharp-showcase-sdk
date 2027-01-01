@@ -3,10 +3,8 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>MessageDeltaEvent</c> object.</summary>
 public sealed record MessageDeltaEvent : SdkModel, IMessageStreamEvent
 {
-    /// <summary>The <c>delta</c> field.</summary>
     [JsonPropertyName("delta")]
     public required MessageDelta Delta { get; init; }
 

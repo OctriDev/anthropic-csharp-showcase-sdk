@@ -12,7 +12,6 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(BetaCostReportTimeBucketWidthJsonConverter))]
 public readonly record struct BetaCostReportTimeBucketWidth(string Value)
 {
-    /// <summary>The value <c>1d</c>.</summary>
     public static BetaCostReportTimeBucketWidth Value1d { get; } = new("1d");
 
     /// <summary>Converts a string to a <see cref="BetaCostReportTimeBucketWidth"/>.</summary>

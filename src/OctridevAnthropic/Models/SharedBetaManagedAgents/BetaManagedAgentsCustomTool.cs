@@ -11,11 +11,9 @@ public sealed record BetaManagedAgentsCustomTool : SdkModel, IBetaManagedAgentsA
     [JsonRequired]
     public string Type { get; init; } = "custom";
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public required string Name { get; init; }
 
-    /// <summary>The <c>description</c> field.</summary>
     [JsonPropertyName("description")]
     public required string Description { get; init; }
 

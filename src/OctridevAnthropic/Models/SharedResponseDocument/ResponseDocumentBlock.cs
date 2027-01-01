@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>ResponseDocumentBlock</c> object.</summary>
 public sealed record ResponseDocumentBlock : SdkModel
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>
@@ -25,7 +24,6 @@ public sealed record ResponseDocumentBlock : SdkModel
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required ResponseCitationsConfig? Citations { get; init; }
 
-    /// <summary>The <c>source</c> field.</summary>
     [JsonPropertyName("source")]
     [JsonRequired]
     public required IResponseDocumentBlockSource Source { get; init; }

@@ -12,22 +12,16 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(WebSearchToolResultErrorCodeJsonConverter))]
 public readonly record struct WebSearchToolResultErrorCode(string Value)
 {
-    /// <summary>The value <c>invalid_tool_input</c>.</summary>
     public static WebSearchToolResultErrorCode InvalidToolInput { get; } = new("invalid_tool_input");
 
-    /// <summary>The value <c>unavailable</c>.</summary>
     public static WebSearchToolResultErrorCode Unavailable { get; } = new("unavailable");
 
-    /// <summary>The value <c>max_uses_exceeded</c>.</summary>
     public static WebSearchToolResultErrorCode MaxUsesExceeded { get; } = new("max_uses_exceeded");
 
-    /// <summary>The value <c>too_many_requests</c>.</summary>
     public static WebSearchToolResultErrorCode TooManyRequests { get; } = new("too_many_requests");
 
-    /// <summary>The value <c>query_too_long</c>.</summary>
     public static WebSearchToolResultErrorCode QueryTooLong { get; } = new("query_too_long");
 
-    /// <summary>The value <c>request_too_large</c>.</summary>
     public static WebSearchToolResultErrorCode RequestTooLarge { get; } = new("request_too_large");
 
     /// <summary>Converts a string to a <see cref="WebSearchToolResultErrorCode"/>.</summary>

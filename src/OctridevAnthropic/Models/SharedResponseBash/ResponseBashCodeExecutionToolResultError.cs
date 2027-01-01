@@ -3,12 +3,10 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>ResponseBashCodeExecutionToolResultError</c> object.</summary>
 public sealed record ResponseBashCodeExecutionToolResultError
     : SdkModel,
         IResponseBashCodeExecutionToolResultBlockContent
 {
-    /// <summary>The <c>error_code</c> field.</summary>
     [JsonPropertyName("error_code")]
     public required BashCodeExecutionToolResultErrorCode ErrorCode { get; init; }
 

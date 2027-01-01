@@ -13,7 +13,6 @@ namespace OctridevAnthropic;
 /// </summary>
 public sealed record BetaFallbackConfigV2 : SdkModel, IClearable
 {
-    /// <summary>The <c>max_tokens</c> field.</summary>
     [JsonPropertyName("max_tokens")]
     public long? MaxTokens { get; init; }
 
@@ -27,15 +26,12 @@ public sealed record BetaFallbackConfigV2 : SdkModel, IClearable
     [JsonPropertyName("model")]
     public required string Model { get; init; }
 
-    /// <summary>The <c>output_config</c> field.</summary>
     [JsonPropertyName("output_config")]
     public BetaOutputConfig? OutputConfig { get; init; }
 
-    /// <summary>The <c>speed</c> field.</summary>
     [JsonPropertyName("speed")]
     public BetaSpeed? Speed { get; init; }
 
-    /// <summary>The <c>thinking</c> field.</summary>
     [JsonPropertyName("thinking")]
     public IBetaFallbackConfigV2Thinking? Thinking { get; init; }
 

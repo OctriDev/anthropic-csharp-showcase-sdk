@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaContextManagementResponse</c> object.</summary>
 public sealed record BetaContextManagementResponse : SdkModel
 {
     /// <summary>The original token count before context management was applied</summary>

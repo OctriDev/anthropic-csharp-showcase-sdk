@@ -12,10 +12,8 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(BetaInputMessageClearAtJsonConverter))]
 public readonly record struct BetaInputMessageClearAt(string Value)
 {
-    /// <summary>The value <c>next_user_message</c>.</summary>
     public static BetaInputMessageClearAt NextUserMessage { get; } = new("next_user_message");
 
-    /// <summary>The value <c>never</c>.</summary>
     public static BetaInputMessageClearAt Never { get; } = new("never");
 
     /// <summary>Converts a string to a <see cref="BetaInputMessageClearAt"/>.</summary>

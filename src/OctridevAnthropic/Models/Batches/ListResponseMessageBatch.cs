@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>ListResponseMessageBatch</c> object.</summary>
 public sealed record ListResponseMessageBatch : SdkModel
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>
@@ -20,7 +19,6 @@ public sealed record ListResponseMessageBatch : SdkModel
         Data = null!;
     }
 
-    /// <summary>The <c>data</c> field.</summary>
     [JsonPropertyName("data")]
     [JsonRequired]
     public required IReadOnlyList<MessageBatch> Data { get; init; }

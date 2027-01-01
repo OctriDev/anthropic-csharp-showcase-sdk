@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaThinkingContentBlockDelta</c> object.</summary>
 public sealed record BetaThinkingContentBlockDelta : SdkModel, IBetaContentBlockDeltaEventDelta
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>

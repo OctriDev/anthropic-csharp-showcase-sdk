@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaContextManagementConfig</c> object.</summary>
 public sealed record BetaContextManagementConfig : SdkModel
 {
     /// <summary>List of context management edits to apply</summary>

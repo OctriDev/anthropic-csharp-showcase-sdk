@@ -12,19 +12,14 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(TextEditorCodeExecutionToolResultErrorCodeJsonConverter))]
 public readonly record struct TextEditorCodeExecutionToolResultErrorCode(string Value)
 {
-    /// <summary>The value <c>invalid_tool_input</c>.</summary>
     public static TextEditorCodeExecutionToolResultErrorCode InvalidToolInput { get; } = new("invalid_tool_input");
 
-    /// <summary>The value <c>unavailable</c>.</summary>
     public static TextEditorCodeExecutionToolResultErrorCode Unavailable { get; } = new("unavailable");
 
-    /// <summary>The value <c>too_many_requests</c>.</summary>
     public static TextEditorCodeExecutionToolResultErrorCode TooManyRequests { get; } = new("too_many_requests");
 
-    /// <summary>The value <c>execution_time_exceeded</c>.</summary>
     public static TextEditorCodeExecutionToolResultErrorCode ExecutionTimeExceeded { get; } = new("execution_time_exceeded");
 
-    /// <summary>The value <c>file_not_found</c>.</summary>
     public static TextEditorCodeExecutionToolResultErrorCode FileNotFound { get; } = new("file_not_found");
 
     /// <summary>Converts a string to a <see cref="TextEditorCodeExecutionToolResultErrorCode"/>.</summary>

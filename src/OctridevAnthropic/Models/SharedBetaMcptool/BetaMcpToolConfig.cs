@@ -6,11 +6,9 @@ namespace OctridevAnthropic;
 /// <summary>Configuration for a specific tool in an MCP toolset.</summary>
 public sealed record BetaMcpToolConfig : SdkModel
 {
-    /// <summary>The <c>defer_loading</c> field.</summary>
     [JsonPropertyName("defer_loading")]
     public bool? DeferLoading { get; init; }
 
-    /// <summary>The <c>enabled</c> field.</summary>
     [JsonPropertyName("enabled")]
     public bool? Enabled { get; init; }
 }

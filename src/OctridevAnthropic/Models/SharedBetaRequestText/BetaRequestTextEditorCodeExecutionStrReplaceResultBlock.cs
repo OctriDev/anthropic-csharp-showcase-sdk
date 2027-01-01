@@ -3,29 +3,23 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaRequestTextEditorCodeExecutionStrReplaceResultBlock</c> object.</summary>
 public sealed record BetaRequestTextEditorCodeExecutionStrReplaceResultBlock
     : SdkModel,
         IBetaRequestTextEditorCodeExecutionToolResultBlockContent,
         IClearable
 {
-    /// <summary>The <c>lines</c> field.</summary>
     [JsonPropertyName("lines")]
     public IReadOnlyList<string>? Lines { get; init; }
 
-    /// <summary>The <c>new_lines</c> field.</summary>
     [JsonPropertyName("new_lines")]
     public long? NewLines { get; init; }
 
-    /// <summary>The <c>new_start</c> field.</summary>
     [JsonPropertyName("new_start")]
     public long? NewStart { get; init; }
 
-    /// <summary>The <c>old_lines</c> field.</summary>
     [JsonPropertyName("old_lines")]
     public long? OldLines { get; init; }
 
-    /// <summary>The <c>old_start</c> field.</summary>
     [JsonPropertyName("old_start")]
     public long? OldStart { get; init; }
 

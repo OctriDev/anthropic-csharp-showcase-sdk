@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaServerToolUse</c> object.</summary>
 public sealed record BetaServerToolUse : SdkModel
 {
     /// <summary>The number of web search requests made.</summary>

@@ -12,25 +12,18 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(StopReasonJsonConverter))]
 public readonly record struct StopReason(string Value)
 {
-    /// <summary>The value <c>end_turn</c>.</summary>
     public static StopReason EndTurn { get; } = new("end_turn");
 
-    /// <summary>The value <c>max_tokens</c>.</summary>
     public static StopReason MaxTokens { get; } = new("max_tokens");
 
-    /// <summary>The value <c>stop_sequence</c>.</summary>
     public static StopReason StopSequence { get; } = new("stop_sequence");
 
-    /// <summary>The value <c>tool_use</c>.</summary>
     public static StopReason ToolUse { get; } = new("tool_use");
 
-    /// <summary>The value <c>pause_turn</c>.</summary>
     public static StopReason PauseTurn { get; } = new("pause_turn");
 
-    /// <summary>The value <c>refusal</c>.</summary>
     public static StopReason Refusal { get; } = new("refusal");
 
-    /// <summary>The value <c>model_context_window_exceeded</c>.</summary>
     public static StopReason ModelContextWindowExceeded { get; } = new("model_context_window_exceeded");
 
     /// <summary>Converts a string to a <see cref="StopReason"/>.</summary>

@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaOutputTokensDetails</c> object.</summary>
 public sealed record BetaOutputTokensDetails : SdkModel
 {
     /// <summary>

@@ -12,19 +12,14 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(BashCodeExecutionToolResultErrorCodeJsonConverter))]
 public readonly record struct BashCodeExecutionToolResultErrorCode(string Value)
 {
-    /// <summary>The value <c>invalid_tool_input</c>.</summary>
     public static BashCodeExecutionToolResultErrorCode InvalidToolInput { get; } = new("invalid_tool_input");
 
-    /// <summary>The value <c>unavailable</c>.</summary>
     public static BashCodeExecutionToolResultErrorCode Unavailable { get; } = new("unavailable");
 
-    /// <summary>The value <c>too_many_requests</c>.</summary>
     public static BashCodeExecutionToolResultErrorCode TooManyRequests { get; } = new("too_many_requests");
 
-    /// <summary>The value <c>execution_time_exceeded</c>.</summary>
     public static BashCodeExecutionToolResultErrorCode ExecutionTimeExceeded { get; } = new("execution_time_exceeded");
 
-    /// <summary>The value <c>output_file_too_large</c>.</summary>
     public static BashCodeExecutionToolResultErrorCode OutputFileTooLarge { get; } = new("output_file_too_large");
 
     /// <summary>Converts a string to a <see cref="BashCodeExecutionToolResultErrorCode"/>.</summary>

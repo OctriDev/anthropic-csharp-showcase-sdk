@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaResponseWebSearchResultLocationCitation</c> object.</summary>
 public sealed record BetaResponseWebSearchResultLocationCitation
     : SdkModel,
         IBetaResponseTextBlockCitationsItem,
@@ -24,17 +23,14 @@ public sealed record BetaResponseWebSearchResultLocationCitation
         Url = null!;
     }
 
-    /// <summary>The <c>cited_text</c> field.</summary>
     [JsonPropertyName("cited_text")]
     [JsonRequired]
     public required string CitedText { get; init; }
 
-    /// <summary>The <c>encrypted_index</c> field.</summary>
     [JsonPropertyName("encrypted_index")]
     [JsonRequired]
     public required string EncryptedIndex { get; init; }
 
-    /// <summary>The <c>title</c> field.</summary>
     [JsonPropertyName("title")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required string? Title { get; init; }
@@ -44,7 +40,6 @@ public sealed record BetaResponseWebSearchResultLocationCitation
     [JsonRequired]
     public string Type { get; init; } = "web_search_result_location";
 
-    /// <summary>The <c>url</c> field.</summary>
     [JsonPropertyName("url")]
     [JsonRequired]
     public required string Url { get; init; }

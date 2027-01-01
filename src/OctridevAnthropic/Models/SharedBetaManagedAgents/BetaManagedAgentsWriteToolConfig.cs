@@ -16,7 +16,6 @@ public sealed record BetaManagedAgentsWriteToolConfig : SdkModel, IBetaManagedAg
     [JsonRequired]
     public string Name { get; init; } = "write";
 
-    /// <summary>The <c>enabled</c> field.</summary>
     [JsonPropertyName("enabled")]
     public required bool Enabled { get; init; }
 

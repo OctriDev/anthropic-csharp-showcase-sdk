@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>ResponseRedactedThinkingBlock</c> object.</summary>
 public sealed record ResponseRedactedThinkingBlock : SdkModel, IContentBlock, IContentBlockStartEventContentBlock
 {
     /// <summary>

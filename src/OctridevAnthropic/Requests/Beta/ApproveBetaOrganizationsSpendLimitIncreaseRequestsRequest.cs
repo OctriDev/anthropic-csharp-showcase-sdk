@@ -12,11 +12,9 @@ public sealed record ApproveBetaOrganizationsSpendLimitIncreaseRequestsRequest :
     [JsonPropertyName("amount")]
     public required string Amount { get; init; }
 
-    /// <summary>The <c>period</c> field.</summary>
     [JsonPropertyName("period")]
     public BetaApproveSpendLimitIncreaseRequestParamsPeriod? Period { get; init; }
 
-    /// <summary>The <c>suppress_notification</c> field.</summary>
     [JsonPropertyName("suppress_notification")]
     public bool? SuppressNotification { get; init; }
 

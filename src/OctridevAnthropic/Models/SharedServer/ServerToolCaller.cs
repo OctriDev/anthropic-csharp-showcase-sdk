@@ -15,7 +15,6 @@ public sealed record ServerToolCaller
         IResponseWebSearchToolResultBlockCaller,
         IResponseWebFetchToolResultBlockCaller
 {
-    /// <summary>The <c>tool_id</c> field.</summary>
     [JsonPropertyName("tool_id")]
     public required string ToolId { get; init; }
 

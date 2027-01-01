@@ -11,7 +11,6 @@ public sealed record BetaManagedAgentsDeletedSession : SdkModel
     [JsonRequired]
     public string Type { get; init; } = "session_deleted";
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public required string Id { get; init; }
 }

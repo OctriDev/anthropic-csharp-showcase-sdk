@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>SignatureContentBlockDelta</c> object.</summary>
 public sealed record SignatureContentBlockDelta : SdkModel, IContentBlockDeltaEventDelta
 {
     /// <summary>

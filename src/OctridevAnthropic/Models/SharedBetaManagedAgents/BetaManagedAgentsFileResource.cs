@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaManagedAgentsFileResource</c> object.</summary>
 public sealed record BetaManagedAgentsFileResource
     : SdkModel,
         IBetaManagedAgentsSessionResource,
@@ -15,15 +14,12 @@ public sealed record BetaManagedAgentsFileResource
     [JsonRequired]
     public string Type { get; init; } = "file";
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public required string Id { get; init; }
 
-    /// <summary>The <c>file_id</c> field.</summary>
     [JsonPropertyName("file_id")]
     public required string FileId { get; init; }
 
-    /// <summary>The <c>mount_path</c> field.</summary>
     [JsonPropertyName("mount_path")]
     public required string MountPath { get; init; }
 

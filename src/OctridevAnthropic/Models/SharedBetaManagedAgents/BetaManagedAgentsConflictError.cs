@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaManagedAgentsConflictError</c> object.</summary>
 public sealed record BetaManagedAgentsConflictError : SdkModel, IBetaManagedAgentsError
 {
     /// <summary>Always <c>conflict_error</c>.</summary>
@@ -11,7 +10,6 @@ public sealed record BetaManagedAgentsConflictError : SdkModel, IBetaManagedAgen
     [JsonRequired]
     public string Type { get; init; } = "conflict_error";
 
-    /// <summary>The <c>message</c> field.</summary>
     [JsonPropertyName("message")]
     public string? Message { get; init; }
 }

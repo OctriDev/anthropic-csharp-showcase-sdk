@@ -12,10 +12,8 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(ThinkingDisplayModeJsonConverter))]
 public readonly record struct ThinkingDisplayMode(string Value)
 {
-    /// <summary>The value <c>summarized</c>.</summary>
     public static ThinkingDisplayMode Summarized { get; } = new("summarized");
 
-    /// <summary>The value <c>omitted</c>.</summary>
     public static ThinkingDisplayMode Omitted { get; } = new("omitted");
 
     /// <summary>Converts a string to a <see cref="ThinkingDisplayMode"/>.</summary>

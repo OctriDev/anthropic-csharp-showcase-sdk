@@ -3,10 +3,8 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaContentBlockSource</c> object.</summary>
 public sealed record BetaContentBlockSource : SdkModel, IBetaRequestDocumentBlockSource
 {
-    /// <summary>The <c>content</c> field.</summary>
     [JsonPropertyName("content")]
     public required BetaContentBlockSourceContent Content { get; init; }
 

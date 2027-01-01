@@ -69,12 +69,10 @@ public sealed record BetaSpendSummary : SdkModel
     [JsonRequired]
     public required BetaUserScope Scope { get; init; }
 
-    /// <summary>The <c>source</c> field.</summary>
     [JsonPropertyName("source")]
     [JsonRequired]
     public required IBetaSpendSummarySource Source { get; init; }
 
-    /// <summary>The <c>spend_limit_id</c> field.</summary>
     [JsonPropertyName("spend_limit_id")]
     [JsonRequired]
     public required string SpendLimitId { get; init; }

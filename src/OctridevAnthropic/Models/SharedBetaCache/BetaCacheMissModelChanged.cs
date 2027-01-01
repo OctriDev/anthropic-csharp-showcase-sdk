@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaCacheMissModelChanged</c> object.</summary>
 public sealed record BetaCacheMissModelChanged : SdkModel, IBetaDiagnosticsCacheMissReason
 {
     /// <summary>

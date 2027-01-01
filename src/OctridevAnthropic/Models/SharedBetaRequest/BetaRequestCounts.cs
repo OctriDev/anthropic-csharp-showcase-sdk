@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaRequestCounts</c> object.</summary>
 public sealed record BetaRequestCounts : SdkModel
 {
     /// <summary>

@@ -10,7 +10,6 @@ public sealed record BetaRequestToolReferenceBlock : SdkModel, IBetaRequestToolR
     [JsonPropertyName("cache_control")]
     public BetaCacheControlEphemeral? CacheControl { get; init; }
 
-    /// <summary>The <c>tool_name</c> field.</summary>
     [JsonPropertyName("tool_name")]
     public required string ToolName { get; init; }
 

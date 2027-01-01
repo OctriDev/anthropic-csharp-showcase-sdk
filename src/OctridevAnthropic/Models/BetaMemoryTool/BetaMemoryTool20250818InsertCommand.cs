@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaMemoryTool20250818InsertCommand</c> object.</summary>
 public sealed record BetaMemoryTool20250818InsertCommand : SdkModel, IBetaMemoryTool20250818Command
 {
     /// <summary>Command type identifier</summary>

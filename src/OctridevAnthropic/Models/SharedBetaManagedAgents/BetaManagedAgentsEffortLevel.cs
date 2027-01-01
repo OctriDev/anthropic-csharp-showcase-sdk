@@ -15,19 +15,14 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(BetaManagedAgentsEffortLevelJsonConverter))]
 public readonly record struct BetaManagedAgentsEffortLevel(string Value)
 {
-    /// <summary>The value <c>low</c>.</summary>
     public static BetaManagedAgentsEffortLevel Low { get; } = new("low");
 
-    /// <summary>The value <c>medium</c>.</summary>
     public static BetaManagedAgentsEffortLevel Medium { get; } = new("medium");
 
-    /// <summary>The value <c>high</c>.</summary>
     public static BetaManagedAgentsEffortLevel High { get; } = new("high");
 
-    /// <summary>The value <c>xhigh</c>.</summary>
     public static BetaManagedAgentsEffortLevel Xhigh { get; } = new("xhigh");
 
-    /// <summary>The value <c>max</c>.</summary>
     public static BetaManagedAgentsEffortLevel Max { get; } = new("max");
 
     /// <summary>Converts a string to a <see cref="BetaManagedAgentsEffortLevel"/>.</summary>

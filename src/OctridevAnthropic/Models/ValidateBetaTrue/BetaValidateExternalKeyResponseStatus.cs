@@ -15,10 +15,8 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(BetaValidateExternalKeyResponseStatusJsonConverter))]
 public readonly record struct BetaValidateExternalKeyResponseStatus(string Value)
 {
-    /// <summary>The value <c>failure</c>.</summary>
     public static BetaValidateExternalKeyResponseStatus Failure { get; } = new("failure");
 
-    /// <summary>The value <c>success</c>.</summary>
     public static BetaValidateExternalKeyResponseStatus Success { get; } = new("success");
 
     /// <summary>Converts a string to a <see cref="BetaValidateExternalKeyResponseStatus"/>.</summary>

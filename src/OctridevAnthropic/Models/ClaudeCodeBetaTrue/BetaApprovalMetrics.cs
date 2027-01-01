@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaApprovalMetrics</c> object.</summary>
 public sealed record BetaApprovalMetrics : SdkModel
 {
     /// <summary>Number of tool action proposals that the user accepted.</summary>

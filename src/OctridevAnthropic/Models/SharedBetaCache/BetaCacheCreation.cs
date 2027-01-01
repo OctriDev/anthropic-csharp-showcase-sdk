@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaCacheCreation</c> object.</summary>
 public sealed record BetaCacheCreation : SdkModel
 {
     /// <summary>The number of input tokens used to create the 1 hour cache entry.</summary>

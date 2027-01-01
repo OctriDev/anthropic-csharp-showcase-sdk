@@ -12,13 +12,10 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(MessageBatchProcessingStatusJsonConverter))]
 public readonly record struct MessageBatchProcessingStatus(string Value)
 {
-    /// <summary>The value <c>in_progress</c>.</summary>
     public static MessageBatchProcessingStatus InProgress { get; } = new("in_progress");
 
-    /// <summary>The value <c>canceling</c>.</summary>
     public static MessageBatchProcessingStatus Canceling { get; } = new("canceling");
 
-    /// <summary>The value <c>ended</c>.</summary>
     public static MessageBatchProcessingStatus Ended { get; } = new("ended");
 
     /// <summary>Converts a string to a <see cref="MessageBatchProcessingStatus"/>.</summary>

@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>MessageStopEvent</c> object.</summary>
 public sealed record MessageStopEvent : SdkModel, IMessageStreamEvent
 {
     /// <summary>Always <c>message_stop</c>.</summary>

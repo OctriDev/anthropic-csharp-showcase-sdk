@@ -141,6 +141,15 @@ internal static class ResponseReader
         }
     }
 
+    /// <summary>Throws for an event that holds an <c>error</c> object.</summary>
+    public static void ThrowIfError(string text, HttpResponseMessage response)
+    {
+        if (text.Contains("\"error\"") && Field(Parse(text), "error") is JsonObject)
+        {
+            throw StreamError(text, response);
+        }
+    }
+
     private static SdkApiException StreamError(string text, HttpResponseMessage response)
     {
         var headers = Headers(response);

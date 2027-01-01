@@ -34,7 +34,6 @@ public sealed record BetaManagedAgentsSession : SdkModel
     [JsonRequired]
     public string Type { get; init; } = "session";
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     [JsonRequired]
     public required string Id { get; init; }
@@ -54,17 +53,14 @@ public sealed record BetaManagedAgentsSession : SdkModel
     [JsonRequired]
     public required DateTimeOffset UpdatedAt { get; init; }
 
-    /// <summary>The <c>environment_id</c> field.</summary>
     [JsonPropertyName("environment_id")]
     [JsonRequired]
     public required string EnvironmentId { get; init; }
 
-    /// <summary>The <c>title</c> field.</summary>
     [JsonPropertyName("title")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required string? Title { get; init; }
 
-    /// <summary>The <c>metadata</c> field.</summary>
     [JsonPropertyName("metadata")]
     [JsonRequired]
     public required IReadOnlyDictionary<string, string> Metadata { get; init; }
@@ -77,7 +73,6 @@ public sealed record BetaManagedAgentsSession : SdkModel
     [JsonRequired]
     public required BetaManagedAgentsSessionAgent Agent { get; init; }
 
-    /// <summary>The <c>resources</c> field.</summary>
     [JsonPropertyName("resources")]
     [JsonRequired]
     public required IReadOnlyList<IBetaManagedAgentsSessionResource> Resources { get; init; }

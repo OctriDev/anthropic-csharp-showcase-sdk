@@ -12,13 +12,10 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(BetaMessagesUsageReportTimeBucketWidthJsonConverter))]
 public readonly record struct BetaMessagesUsageReportTimeBucketWidth(string Value)
 {
-    /// <summary>The value <c>1d</c>.</summary>
     public static BetaMessagesUsageReportTimeBucketWidth Value1d { get; } = new("1d");
 
-    /// <summary>The value <c>1h</c>.</summary>
     public static BetaMessagesUsageReportTimeBucketWidth Value1h { get; } = new("1h");
 
-    /// <summary>The value <c>1m</c>.</summary>
     public static BetaMessagesUsageReportTimeBucketWidth Value1m { get; } = new("1m");
 
     /// <summary>Converts a string to a <see cref="BetaMessagesUsageReportTimeBucketWidth"/>.</summary>

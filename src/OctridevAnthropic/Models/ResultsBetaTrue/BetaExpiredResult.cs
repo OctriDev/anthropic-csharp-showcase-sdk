@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaExpiredResult</c> object.</summary>
 public sealed record BetaExpiredResult : SdkModel, IBetaMessageBatchIndividualResponseResult
 {
     /// <summary>Always <c>expired</c>.</summary>

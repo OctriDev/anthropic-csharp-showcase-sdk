@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaResponseTextEditorCodeExecutionToolResultError</c> object.</summary>
 public sealed record BetaResponseTextEditorCodeExecutionToolResultError
     : SdkModel,
         IBetaResponseTextEditorCodeExecutionToolResultBlockContent
@@ -20,12 +19,10 @@ public sealed record BetaResponseTextEditorCodeExecutionToolResultError
         ErrorMessage = errorMessage;
     }
 
-    /// <summary>The <c>error_code</c> field.</summary>
     [JsonPropertyName("error_code")]
     [JsonRequired]
     public required BetaTextEditorCodeExecutionToolResultErrorCode ErrorCode { get; init; }
 
-    /// <summary>The <c>error_message</c> field.</summary>
     [JsonPropertyName("error_message")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required string? ErrorMessage { get; init; }

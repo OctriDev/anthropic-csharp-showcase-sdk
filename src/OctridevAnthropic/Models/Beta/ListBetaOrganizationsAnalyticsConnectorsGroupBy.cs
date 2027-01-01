@@ -12,13 +12,10 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(ListBetaOrganizationsAnalyticsConnectorsGroupByJsonConverter))]
 public readonly record struct ListBetaOrganizationsAnalyticsConnectorsGroupBy(string Value)
 {
-    /// <summary>The value <c>product</c>.</summary>
     public static ListBetaOrganizationsAnalyticsConnectorsGroupBy Product { get; } = new("product");
 
-    /// <summary>The value <c>rbac_group_id</c>.</summary>
     public static ListBetaOrganizationsAnalyticsConnectorsGroupBy RbacGroupId { get; } = new("rbac_group_id");
 
-    /// <summary>The value <c>user_id</c>.</summary>
     public static ListBetaOrganizationsAnalyticsConnectorsGroupBy UserId { get; } = new("user_id");
 
     /// <summary>Converts a string to a <see cref="ListBetaOrganizationsAnalyticsConnectorsGroupBy"/>.</summary>

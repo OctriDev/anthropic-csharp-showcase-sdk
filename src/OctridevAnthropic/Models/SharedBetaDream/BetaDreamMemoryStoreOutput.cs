@@ -11,7 +11,6 @@ public sealed record BetaDreamMemoryStoreOutput : SdkModel
     [JsonRequired]
     public string Type { get; init; } = "memory_store";
 
-    /// <summary>The <c>memory_store_id</c> field.</summary>
     [JsonPropertyName("memory_store_id")]
     public required string MemoryStoreId { get; init; }
 }

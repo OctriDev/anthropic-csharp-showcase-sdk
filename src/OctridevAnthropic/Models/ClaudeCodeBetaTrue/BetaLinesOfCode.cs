@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaLinesOfCode</c> object.</summary>
 public sealed record BetaLinesOfCode : SdkModel
 {
     /// <summary>Total number of lines of code added across all files by Claude Code.</summary>

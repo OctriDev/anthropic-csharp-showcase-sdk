@@ -12,19 +12,14 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(BetaWorkspaceRoleSchemaJsonConverter))]
 public readonly record struct BetaWorkspaceRoleSchema(string Value)
 {
-    /// <summary>The value <c>workspace_admin</c>.</summary>
     public static BetaWorkspaceRoleSchema WorkspaceAdmin { get; } = new("workspace_admin");
 
-    /// <summary>The value <c>workspace_billing</c>.</summary>
     public static BetaWorkspaceRoleSchema WorkspaceBilling { get; } = new("workspace_billing");
 
-    /// <summary>The value <c>workspace_developer</c>.</summary>
     public static BetaWorkspaceRoleSchema WorkspaceDeveloper { get; } = new("workspace_developer");
 
-    /// <summary>The value <c>workspace_restricted_developer</c>.</summary>
     public static BetaWorkspaceRoleSchema WorkspaceRestrictedDeveloper { get; } = new("workspace_restricted_developer");
 
-    /// <summary>The value <c>workspace_user</c>.</summary>
     public static BetaWorkspaceRoleSchema WorkspaceUser { get; } = new("workspace_user");
 
     /// <summary>Converts a string to a <see cref="BetaWorkspaceRoleSchema"/>.</summary>

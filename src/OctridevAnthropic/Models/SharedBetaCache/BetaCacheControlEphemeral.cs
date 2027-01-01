@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaCacheControlEphemeral</c> object.</summary>
 public sealed record BetaCacheControlEphemeral : SdkModel
 {
     /// <summary>

@@ -12,28 +12,20 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(BetaManagedAgentsAgentToolNameJsonConverter))]
 public readonly record struct BetaManagedAgentsAgentToolName(string Value)
 {
-    /// <summary>The value <c>bash</c>.</summary>
     public static BetaManagedAgentsAgentToolName Bash { get; } = new("bash");
 
-    /// <summary>The value <c>edit</c>.</summary>
     public static BetaManagedAgentsAgentToolName Edit { get; } = new("edit");
 
-    /// <summary>The value <c>read</c>.</summary>
     public static BetaManagedAgentsAgentToolName Read { get; } = new("read");
 
-    /// <summary>The value <c>write</c>.</summary>
     public static BetaManagedAgentsAgentToolName Write { get; } = new("write");
 
-    /// <summary>The value <c>glob</c>.</summary>
     public static BetaManagedAgentsAgentToolName Glob { get; } = new("glob");
 
-    /// <summary>The value <c>grep</c>.</summary>
     public static BetaManagedAgentsAgentToolName Grep { get; } = new("grep");
 
-    /// <summary>The value <c>web_fetch</c>.</summary>
     public static BetaManagedAgentsAgentToolName WebFetch { get; } = new("web_fetch");
 
-    /// <summary>The value <c>web_search</c>.</summary>
     public static BetaManagedAgentsAgentToolName WebSearch { get; } = new("web_search");
 
     /// <summary>Converts a string to a <see cref="BetaManagedAgentsAgentToolName"/>.</summary>

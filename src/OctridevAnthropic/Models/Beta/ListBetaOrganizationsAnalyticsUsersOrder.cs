@@ -12,10 +12,8 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(ListBetaOrganizationsAnalyticsUsersOrderJsonConverter))]
 public readonly record struct ListBetaOrganizationsAnalyticsUsersOrder(string Value)
 {
-    /// <summary>The value <c>asc</c>.</summary>
     public static ListBetaOrganizationsAnalyticsUsersOrder Asc { get; } = new("asc");
 
-    /// <summary>The value <c>desc</c>.</summary>
     public static ListBetaOrganizationsAnalyticsUsersOrder Desc { get; } = new("desc");
 
     /// <summary>Converts a string to a <see cref="ListBetaOrganizationsAnalyticsUsersOrder"/>.</summary>

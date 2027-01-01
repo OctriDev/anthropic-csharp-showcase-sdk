@@ -6,7 +6,6 @@ namespace OctridevAnthropic;
 /// <summary>Response for GET /v1/organizations/analytics/summaries.</summary>
 public sealed record BetaAnalyticsActivitySummaryResponse : SdkModel
 {
-    /// <summary>The <c>summaries</c> field.</summary>
     [JsonPropertyName("summaries")]
     public required IReadOnlyList<BetaAnalyticsSingleDayActivitySummary> Summaries { get; init; }
 }

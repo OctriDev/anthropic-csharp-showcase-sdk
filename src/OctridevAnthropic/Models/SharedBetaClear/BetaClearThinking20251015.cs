@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaClearThinking20251015</c> object.</summary>
 public sealed record BetaClearThinking20251015 : SdkModel, IBetaContextManagementConfigEditsItem
 {
     /// <summary>

@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaTokenUsage</c> object.</summary>
 public sealed record BetaTokenUsage : SdkModel
 {
     /// <summary>Number of cache creation tokens consumed by this model.</summary>

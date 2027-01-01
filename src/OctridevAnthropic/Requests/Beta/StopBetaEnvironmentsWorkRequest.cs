@@ -13,7 +13,6 @@ public sealed record StopBetaEnvironmentsWorkRequest
     [JsonIgnore]
     public IReadOnlyList<string>? AnthropicBeta { get; init; }
 
-    /// <summary>The <c>authorization</c> field.</summary>
     [JsonIgnore]
     public string? Authorization { get; init; }
 

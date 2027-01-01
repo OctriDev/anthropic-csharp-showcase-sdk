@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>RequestThinkingBlock</c> object.</summary>
 public sealed record RequestThinkingBlock : SdkModel, IInputContentBlock
 {
     /// <summary>

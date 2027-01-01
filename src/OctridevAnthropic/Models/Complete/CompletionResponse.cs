@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>CompletionResponse</c> object.</summary>
 public sealed record CompletionResponse : SdkModel
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>

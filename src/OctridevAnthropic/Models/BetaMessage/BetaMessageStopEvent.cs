@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaMessageStopEvent</c> object.</summary>
 public sealed record BetaMessageStopEvent : SdkModel, IBetaMessageStreamEvent
 {
     /// <summary>Always <c>message_stop</c>.</summary>

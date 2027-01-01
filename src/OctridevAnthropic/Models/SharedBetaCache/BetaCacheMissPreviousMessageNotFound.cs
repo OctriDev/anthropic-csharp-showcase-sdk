@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaCacheMissPreviousMessageNotFound</c> object.</summary>
 public sealed record BetaCacheMissPreviousMessageNotFound : SdkModel, IBetaDiagnosticsCacheMissReason
 {
     /// <summary>Always <c>previous_message_not_found</c>.</summary>

@@ -3,10 +3,8 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>ResponseToolSearchToolSearchResultBlock</c> object.</summary>
 public sealed record ResponseToolSearchToolSearchResultBlock : SdkModel, IResponseToolSearchToolResultBlockContent
 {
-    /// <summary>The <c>tool_references</c> field.</summary>
     [JsonPropertyName("tool_references")]
     public required IReadOnlyList<ResponseToolReferenceBlock> ToolReferences { get; init; }
 

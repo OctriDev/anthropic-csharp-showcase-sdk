@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>RequestImageBlock</c> object.</summary>
 public sealed record RequestImageBlock
     : SdkModel,
         IContentBlockSourceContentItem,
@@ -15,7 +14,6 @@ public sealed record RequestImageBlock
     [JsonPropertyName("cache_control")]
     public CacheControlEphemeral? CacheControl { get; init; }
 
-    /// <summary>The <c>source</c> field.</summary>
     [JsonPropertyName("source")]
     public required IRequestImageBlockSource Source { get; init; }
 

@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaWorkspaceMemberSchema</c> object.</summary>
 public sealed record BetaWorkspaceMemberSchema : SdkModel
 {
     /// <summary>

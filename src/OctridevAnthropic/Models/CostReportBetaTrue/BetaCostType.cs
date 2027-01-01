@@ -12,16 +12,12 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(BetaCostTypeJsonConverter))]
 public readonly record struct BetaCostType(string Value)
 {
-    /// <summary>The value <c>code_execution</c>.</summary>
     public static BetaCostType CodeExecution { get; } = new("code_execution");
 
-    /// <summary>The value <c>session_usage</c>.</summary>
     public static BetaCostType SessionUsage { get; } = new("session_usage");
 
-    /// <summary>The value <c>tokens</c>.</summary>
     public static BetaCostType Tokens { get; } = new("tokens");
 
-    /// <summary>The value <c>web_search</c>.</summary>
     public static BetaCostType WebSearch { get; } = new("web_search");
 
     /// <summary>Converts a string to a <see cref="BetaCostType"/>.</summary>

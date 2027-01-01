@@ -12,16 +12,12 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(BetaManagedAgentsCredentialRefreshStatusJsonConverter))]
 public readonly record struct BetaManagedAgentsCredentialRefreshStatus(string Value)
 {
-    /// <summary>The value <c>succeeded</c>.</summary>
     public static BetaManagedAgentsCredentialRefreshStatus Succeeded { get; } = new("succeeded");
 
-    /// <summary>The value <c>failed</c>.</summary>
     public static BetaManagedAgentsCredentialRefreshStatus Failed { get; } = new("failed");
 
-    /// <summary>The value <c>connect_error</c>.</summary>
     public static BetaManagedAgentsCredentialRefreshStatus ConnectError { get; } = new("connect_error");
 
-    /// <summary>The value <c>no_refresh_token</c>.</summary>
     public static BetaManagedAgentsCredentialRefreshStatus NoRefreshToken { get; } = new("no_refresh_token");
 
     /// <summary>Converts a string to a <see cref="BetaManagedAgentsCredentialRefreshStatus"/>.</summary>

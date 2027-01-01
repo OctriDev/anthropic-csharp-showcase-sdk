@@ -9,7 +9,6 @@ public sealed record BetaScopedApiKeyActorSchema
         IBetaSpendLimitIncreaseRequestSchemaResolvedBy,
         IBetaApproveSpendLimitIncreaseRequestResponseResolvedBy
 {
-    /// <summary>The <c>scoped_api_key_id</c> field.</summary>
     [JsonPropertyName("scoped_api_key_id")]
     public required string ScopedApiKeyId { get; init; }
 

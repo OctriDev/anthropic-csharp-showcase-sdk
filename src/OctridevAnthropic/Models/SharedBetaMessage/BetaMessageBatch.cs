@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaMessageBatch</c> object.</summary>
 public sealed record BetaMessageBatch : SdkModel
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>

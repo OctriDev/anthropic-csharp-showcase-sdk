@@ -12,10 +12,8 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(BetaManagedAgentsEventDeltaTypeJsonConverter))]
 public readonly record struct BetaManagedAgentsEventDeltaType(string Value)
 {
-    /// <summary>The value <c>agent.message</c>.</summary>
     public static BetaManagedAgentsEventDeltaType AgentMessage { get; } = new("agent.message");
 
-    /// <summary>The value <c>agent.thinking</c>.</summary>
     public static BetaManagedAgentsEventDeltaType AgentThinking { get; } = new("agent.thinking");
 
     /// <summary>Converts a string to a <see cref="BetaManagedAgentsEventDeltaType"/>.</summary>

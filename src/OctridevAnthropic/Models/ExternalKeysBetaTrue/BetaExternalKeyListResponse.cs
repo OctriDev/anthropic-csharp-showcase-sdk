@@ -19,7 +19,6 @@ public sealed record BetaExternalKeyListResponse : SdkModel
         Data = null!;
     }
 
-    /// <summary>The <c>data</c> field.</summary>
     [JsonPropertyName("data")]
     [JsonRequired]
     public required IReadOnlyList<BetaExternalKey> Data { get; init; }

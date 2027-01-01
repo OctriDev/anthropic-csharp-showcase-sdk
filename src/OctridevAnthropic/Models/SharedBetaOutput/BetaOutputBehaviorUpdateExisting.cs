@@ -14,7 +14,6 @@ public sealed record BetaOutputBehaviorUpdateExisting : SdkModel, IBetaOutputBeh
     [JsonRequired]
     public string Type { get; init; } = "update_existing";
 
-    /// <summary>The <c>memory_store_id</c> field.</summary>
     [JsonPropertyName("memory_store_id")]
     public required string MemoryStoreId { get; init; }
 }

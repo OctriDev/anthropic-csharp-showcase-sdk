@@ -11,71 +11,54 @@ namespace OctridevAnthropic;
 /// </summary>
 public sealed record ComputerToolsetConfigs : SdkModel, IClearable
 {
-    /// <summary>The <c>cursor_position</c> field.</summary>
     [JsonPropertyName("cursor_position")]
     public ComputerCursorPositionConfig? CursorPosition { get; init; }
 
-    /// <summary>The <c>double_click</c> field.</summary>
     [JsonPropertyName("double_click")]
     public ComputerDoubleClickConfig? DoubleClick { get; init; }
 
-    /// <summary>The <c>hold_key</c> field.</summary>
     [JsonPropertyName("hold_key")]
     public ComputerHoldKeyConfig? HoldKey { get; init; }
 
-    /// <summary>The <c>key</c> field.</summary>
     [JsonPropertyName("key")]
     public ComputerKeyConfig? Key { get; init; }
 
-    /// <summary>The <c>left_click</c> field.</summary>
     [JsonPropertyName("left_click")]
     public ComputerLeftClickConfig? LeftClick { get; init; }
 
-    /// <summary>The <c>left_click_drag</c> field.</summary>
     [JsonPropertyName("left_click_drag")]
     public ComputerLeftClickDragConfig? LeftClickDrag { get; init; }
 
-    /// <summary>The <c>left_mouse_down</c> field.</summary>
     [JsonPropertyName("left_mouse_down")]
     public ComputerLeftMouseDownConfig? LeftMouseDown { get; init; }
 
-    /// <summary>The <c>left_mouse_up</c> field.</summary>
     [JsonPropertyName("left_mouse_up")]
     public ComputerLeftMouseUpConfig? LeftMouseUp { get; init; }
 
-    /// <summary>The <c>middle_click</c> field.</summary>
     [JsonPropertyName("middle_click")]
     public ComputerMiddleClickConfig? MiddleClick { get; init; }
 
-    /// <summary>The <c>mouse_move</c> field.</summary>
     [JsonPropertyName("mouse_move")]
     public ComputerMouseMoveConfig? MouseMove { get; init; }
 
-    /// <summary>The <c>right_click</c> field.</summary>
     [JsonPropertyName("right_click")]
     public ComputerRightClickConfig? RightClick { get; init; }
 
-    /// <summary>The <c>screenshot</c> field.</summary>
     [JsonPropertyName("screenshot")]
     public ComputerScreenshotConfig? Screenshot { get; init; }
 
-    /// <summary>The <c>scroll</c> field.</summary>
     [JsonPropertyName("scroll")]
     public ComputerScrollConfig? Scroll { get; init; }
 
-    /// <summary>The <c>triple_click</c> field.</summary>
     [JsonPropertyName("triple_click")]
     public ComputerTripleClickConfig? TripleClick { get; init; }
 
-    /// <summary>The <c>type</c> field.</summary>
     [JsonPropertyName("type")]
     public ComputerTypeConfig? Type { get; init; }
 
-    /// <summary>The <c>wait</c> field.</summary>
     [JsonPropertyName("wait")]
     public ComputerWaitConfig? Wait { get; init; }
 
-    /// <summary>The <c>zoom</c> field.</summary>
     [JsonPropertyName("zoom")]
     public ComputerZoomConfig? Zoom { get; init; }
 

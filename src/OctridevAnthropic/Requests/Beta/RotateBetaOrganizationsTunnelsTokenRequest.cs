@@ -9,6 +9,5 @@ public sealed record RotateBetaOrganizationsTunnelsTokenRequest
     /// <summary>This endpoint is in beta: requests must send <c>mcp-tunnels-2026-05-19</c> in this header.</summary>
     public required IReadOnlyList<string> AnthropicBeta { get; init; }
 
-    /// <summary>The <c>body</c> field.</summary>
     public BetaRotateTunnelTokenParams? Body { get; init; }
 }

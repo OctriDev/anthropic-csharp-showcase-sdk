@@ -3,29 +3,23 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaRequestTextEditorCodeExecutionViewResultBlock</c> object.</summary>
 public sealed record BetaRequestTextEditorCodeExecutionViewResultBlock
     : SdkModel,
         IBetaRequestTextEditorCodeExecutionToolResultBlockContent,
         IClearable
 {
-    /// <summary>The <c>content</c> field.</summary>
     [JsonPropertyName("content")]
     public required string Content { get; init; }
 
-    /// <summary>The <c>file_type</c> field.</summary>
     [JsonPropertyName("file_type")]
     public required BetaRequestTextEditorCodeExecutionViewResultBlockFileType FileType { get; init; }
 
-    /// <summary>The <c>num_lines</c> field.</summary>
     [JsonPropertyName("num_lines")]
     public long? NumLines { get; init; }
 
-    /// <summary>The <c>start_line</c> field.</summary>
     [JsonPropertyName("start_line")]
     public long? StartLine { get; init; }
 
-    /// <summary>The <c>total_lines</c> field.</summary>
     [JsonPropertyName("total_lines")]
     public long? TotalLines { get; init; }
 

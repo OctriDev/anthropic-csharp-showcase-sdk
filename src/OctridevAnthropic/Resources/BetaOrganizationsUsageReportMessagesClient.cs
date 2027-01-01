@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>beta.organizations.usageReport.messages</c> operations of the API.</summary>
 /// <remarks>Reached through <see cref="AnthropicClient"/>, and safe to share between threads.</remarks>
 public class BetaOrganizationsUsageReportMessagesClient
 {

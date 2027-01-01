@@ -23,7 +23,6 @@ public sealed record BetaManagedAgentsSessionErrorEvent
     [JsonPropertyName("processed_at")]
     public required DateTimeOffset ProcessedAt { get; init; }
 
-    /// <summary>The <c>error</c> field.</summary>
     [JsonPropertyName("error")]
     public required IBetaManagedAgentsSessionErrorEventError Error { get; init; }
 }

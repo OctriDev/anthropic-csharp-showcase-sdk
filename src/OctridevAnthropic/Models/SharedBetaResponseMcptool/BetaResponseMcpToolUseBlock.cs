@@ -3,14 +3,11 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaResponseMcpToolUseBlock</c> object.</summary>
 public sealed record BetaResponseMcpToolUseBlock : SdkModel, IBetaContentBlock, IBetaContentBlockStartEventContentBlock
 {
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public required string Id { get; init; }
 
-    /// <summary>The <c>input</c> field.</summary>
     [JsonPropertyName("input")]
     public required IReadOnlyDictionary<string, JsonNode?> Input { get; init; }
 

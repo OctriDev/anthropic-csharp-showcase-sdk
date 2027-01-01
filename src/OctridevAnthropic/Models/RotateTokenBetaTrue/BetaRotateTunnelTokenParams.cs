@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaRotateTunnelTokenParams</c> object.</summary>
 public sealed record BetaRotateTunnelTokenParams : SdkModel, IClearable
 {
     /// <summary>Optional free-text reason for the rotation, recorded for audit.</summary>

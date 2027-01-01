@@ -3,10 +3,8 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>InputJsonContentBlockDelta</c> object.</summary>
 public sealed record InputJsonContentBlockDelta : SdkModel, IContentBlockDeltaEventDelta
 {
-    /// <summary>The <c>partial_json</c> field.</summary>
     [JsonPropertyName("partial_json")]
     public required string PartialJson { get; init; }
 

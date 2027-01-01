@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaApproveSpendLimitIncreaseRequestResponse</c> object.</summary>
 public sealed record BetaApproveSpendLimitIncreaseRequestResponse : SdkModel
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>
@@ -34,27 +33,22 @@ public sealed record BetaApproveSpendLimitIncreaseRequestResponse : SdkModel
     [JsonRequired]
     public required BetaUserActorSchema Actor { get; init; }
 
-    /// <summary>The <c>created_at</c> field.</summary>
     [JsonPropertyName("created_at")]
     [JsonRequired]
     public required DateTimeOffset CreatedAt { get; init; }
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     [JsonRequired]
     public required string Id { get; init; }
 
-    /// <summary>The <c>period</c> field.</summary>
     [JsonPropertyName("period")]
     [JsonRequired]
     public required BetaApproveSpendLimitIncreaseRequestResponsePeriod Period { get; init; }
 
-    /// <summary>The <c>resolved_at</c> field.</summary>
     [JsonPropertyName("resolved_at")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required DateTimeOffset? ResolvedAt { get; init; }
 
-    /// <summary>The <c>resolved_by</c> field.</summary>
     [JsonPropertyName("resolved_by")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required IBetaApproveSpendLimitIncreaseRequestResponseResolvedBy? ResolvedBy { get; init; }
@@ -64,12 +58,10 @@ public sealed record BetaApproveSpendLimitIncreaseRequestResponse : SdkModel
     [JsonRequired]
     public required BetaSpendLimit SpendLimit { get; init; }
 
-    /// <summary>The <c>spend_summary</c> field.</summary>
     [JsonPropertyName("spend_summary")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required BetaSpendSummary? SpendSummary { get; init; }
 
-    /// <summary>The <c>status</c> field.</summary>
     [JsonPropertyName("status")]
     [JsonRequired]
     public required BetaApproveSpendLimitIncreaseRequestResponseStatus Status { get; init; }

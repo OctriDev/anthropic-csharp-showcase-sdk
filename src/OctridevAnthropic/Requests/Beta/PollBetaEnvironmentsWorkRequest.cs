@@ -29,6 +29,5 @@ public sealed record PollBetaEnvironmentsWorkRequest
     /// </summary>
     public string? AnthropicWorkerId { get; init; }
 
-    /// <summary>The <c>authorization</c> field.</summary>
     public string? Authorization { get; init; }
 }

@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaThinkingDroppedInputTransformation</c> object.</summary>
 public sealed record BetaThinkingDroppedInputTransformation : SdkModel
 {
     /// <summary>

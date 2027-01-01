@@ -12,19 +12,14 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(BetaEffortLevelJsonConverter))]
 public readonly record struct BetaEffortLevel(string Value)
 {
-    /// <summary>The value <c>low</c>.</summary>
     public static BetaEffortLevel Low { get; } = new("low");
 
-    /// <summary>The value <c>medium</c>.</summary>
     public static BetaEffortLevel Medium { get; } = new("medium");
 
-    /// <summary>The value <c>high</c>.</summary>
     public static BetaEffortLevel High { get; } = new("high");
 
-    /// <summary>The value <c>xhigh</c>.</summary>
     public static BetaEffortLevel Xhigh { get; } = new("xhigh");
 
-    /// <summary>The value <c>max</c>.</summary>
     public static BetaEffortLevel Max { get; } = new("max");
 
     /// <summary>Converts a string to a <see cref="BetaEffortLevel"/>.</summary>

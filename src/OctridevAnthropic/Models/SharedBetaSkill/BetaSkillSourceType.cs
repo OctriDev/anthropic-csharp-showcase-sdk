@@ -23,16 +23,12 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(BetaSkillSourceTypeJsonConverter))]
 public readonly record struct BetaSkillSourceType(string Value)
 {
-    /// <summary>The value <c>custom</c>.</summary>
     public static BetaSkillSourceType Custom { get; } = new("custom");
 
-    /// <summary>The value <c>anthropic</c>.</summary>
     public static BetaSkillSourceType Anthropic { get; } = new("anthropic");
 
-    /// <summary>The value <c>anthropic_example</c>.</summary>
     public static BetaSkillSourceType AnthropicExample { get; } = new("anthropic_example");
 
-    /// <summary>The value <c>plugin</c>.</summary>
     public static BetaSkillSourceType Plugin { get; } = new("plugin");
 
     /// <summary>Converts a string to a <see cref="BetaSkillSourceType"/>.</summary>

@@ -3,10 +3,8 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaSucceededResult</c> object.</summary>
 public sealed record BetaSucceededResult : SdkModel, IBetaMessageBatchIndividualResponseResult
 {
-    /// <summary>The <c>message</c> field.</summary>
     [JsonPropertyName("message")]
     public required BetaMessage Message { get; init; }
 

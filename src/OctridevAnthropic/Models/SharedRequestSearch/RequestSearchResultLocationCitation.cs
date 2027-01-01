@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>RequestSearchResultLocationCitation</c> object.</summary>
 public sealed record RequestSearchResultLocationCitation : SdkModel, IRequestTextBlockCitationsItem
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>
@@ -56,7 +55,6 @@ public sealed record RequestSearchResultLocationCitation : SdkModel, IRequestTex
     [JsonRequired]
     public required long SearchResultIndex { get; init; }
 
-    /// <summary>The <c>source</c> field.</summary>
     [JsonPropertyName("source")]
     [JsonRequired]
     public required string Source { get; init; }
@@ -66,7 +64,6 @@ public sealed record RequestSearchResultLocationCitation : SdkModel, IRequestTex
     [JsonRequired]
     public required long StartBlockIndex { get; init; }
 
-    /// <summary>The <c>title</c> field.</summary>
     [JsonPropertyName("title")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required string? Title { get; init; }

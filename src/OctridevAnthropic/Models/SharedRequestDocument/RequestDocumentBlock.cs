@@ -3,26 +3,21 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>RequestDocumentBlock</c> object.</summary>
 public sealed record RequestDocumentBlock : SdkModel, IRequestToolResultBlockContentItem, IInputContentBlock, IClearable
 {
     /// <summary>Create a cache control breakpoint at this content block.</summary>
     [JsonPropertyName("cache_control")]
     public CacheControlEphemeral? CacheControl { get; init; }
 
-    /// <summary>The <c>citations</c> field.</summary>
     [JsonPropertyName("citations")]
     public RequestCitationsConfig? Citations { get; init; }
 
-    /// <summary>The <c>context</c> field.</summary>
     [JsonPropertyName("context")]
     public string? Context { get; init; }
 
-    /// <summary>The <c>source</c> field.</summary>
     [JsonPropertyName("source")]
     public required IRequestDocumentBlockSource Source { get; init; }
 
-    /// <summary>The <c>title</c> field.</summary>
     [JsonPropertyName("title")]
     public string? Title { get; init; }
 

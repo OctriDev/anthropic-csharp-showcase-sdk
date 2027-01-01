@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaDeletedSkill</c> object.</summary>
 public sealed record BetaDeletedSkill : SdkModel
 {
     /// <summary>

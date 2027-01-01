@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaInputMessage</c> object.</summary>
 public sealed record BetaInputMessage : SdkModel, IClearable
 {
     /// <summary>
@@ -15,15 +14,12 @@ public sealed record BetaInputMessage : SdkModel, IClearable
     [JsonPropertyName("clear_at")]
     public BetaInputMessageClearAt? ClearAt { get; init; }
 
-    /// <summary>The <c>content</c> field.</summary>
     [JsonPropertyName("content")]
     public required BetaInputMessageContent Content { get; init; }
 
-    /// <summary>The <c>output_config</c> field.</summary>
     [JsonPropertyName("output_config")]
     public BetaSystemMessageOutputConfig? OutputConfig { get; init; }
 
-    /// <summary>The <c>role</c> field.</summary>
     [JsonPropertyName("role")]
     public required BetaInputMessageRole Role { get; init; }
 

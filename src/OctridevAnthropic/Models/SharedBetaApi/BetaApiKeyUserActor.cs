@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaApiKeyUserActor</c> object.</summary>
 public sealed record BetaApiKeyUserActor : SdkModel, IBetaApiKeyPrincipal
 {
     /// <summary>Principal type. Always <c>"user_actor"</c> for a User.</summary>

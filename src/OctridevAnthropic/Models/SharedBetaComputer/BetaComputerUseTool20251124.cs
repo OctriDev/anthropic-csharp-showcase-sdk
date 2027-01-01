@@ -3,14 +3,12 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaComputerUseTool20251124</c> object.</summary>
 public sealed record BetaComputerUseTool20251124
     : SdkModel,
         IBetaCreateMessageParamsToolsItem,
         IBetaCountMessageTokensParamsToolsItem,
         IClearable
 {
-    /// <summary>The <c>allowed_callers</c> field.</summary>
     [JsonPropertyName("allowed_callers")]
     public IReadOnlyList<BetaAllowedCaller>? AllowedCallers { get; init; }
 
@@ -41,7 +39,6 @@ public sealed record BetaComputerUseTool20251124
     [JsonPropertyName("enable_zoom")]
     public bool? EnableZoom { get; init; }
 
-    /// <summary>The <c>input_examples</c> field.</summary>
     [JsonPropertyName("input_examples")]
     public IReadOnlyList<IReadOnlyDictionary<string, JsonNode?>>? InputExamples { get; init; }
 

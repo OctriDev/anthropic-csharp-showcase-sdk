@@ -12,31 +12,22 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(BetaMessagesUsageReportGroupByJsonConverter))]
 public readonly record struct BetaMessagesUsageReportGroupBy(string Value)
 {
-    /// <summary>The value <c>account_id</c>.</summary>
     public static BetaMessagesUsageReportGroupBy AccountId { get; } = new("account_id");
 
-    /// <summary>The value <c>api_key_id</c>.</summary>
     public static BetaMessagesUsageReportGroupBy ApiKeyId { get; } = new("api_key_id");
 
-    /// <summary>The value <c>context_window</c>.</summary>
     public static BetaMessagesUsageReportGroupBy ContextWindow { get; } = new("context_window");
 
-    /// <summary>The value <c>inference_geo</c>.</summary>
     public static BetaMessagesUsageReportGroupBy InferenceGeo { get; } = new("inference_geo");
 
-    /// <summary>The value <c>model</c>.</summary>
     public static BetaMessagesUsageReportGroupBy Model { get; } = new("model");
 
-    /// <summary>The value <c>service_account_id</c>.</summary>
     public static BetaMessagesUsageReportGroupBy ServiceAccountId { get; } = new("service_account_id");
 
-    /// <summary>The value <c>service_tier</c>.</summary>
     public static BetaMessagesUsageReportGroupBy ServiceTier { get; } = new("service_tier");
 
-    /// <summary>The value <c>speed</c>.</summary>
     public static BetaMessagesUsageReportGroupBy Speed { get; } = new("speed");
 
-    /// <summary>The value <c>workspace_id</c>.</summary>
     public static BetaMessagesUsageReportGroupBy WorkspaceId { get; } = new("workspace_id");
 
     /// <summary>Converts a string to a <see cref="BetaMessagesUsageReportGroupBy"/>.</summary>

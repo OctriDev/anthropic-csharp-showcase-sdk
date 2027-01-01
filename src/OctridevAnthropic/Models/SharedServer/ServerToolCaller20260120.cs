@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>ServerToolCaller20260120</c> object.</summary>
 public sealed record ServerToolCaller20260120
     : SdkModel,
         IRequestToolUseBlockCaller,
@@ -15,7 +14,6 @@ public sealed record ServerToolCaller20260120
         IResponseWebSearchToolResultBlockCaller,
         IResponseWebFetchToolResultBlockCaller
 {
-    /// <summary>The <c>tool_id</c> field.</summary>
     [JsonPropertyName("tool_id")]
     public required string ToolId { get; init; }
 

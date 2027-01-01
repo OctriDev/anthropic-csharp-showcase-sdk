@@ -12,28 +12,20 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(BetaResponseServerToolUseBlockNameJsonConverter))]
 public readonly record struct BetaResponseServerToolUseBlockName(string Value)
 {
-    /// <summary>The value <c>advisor</c>.</summary>
     public static BetaResponseServerToolUseBlockName Advisor { get; } = new("advisor");
 
-    /// <summary>The value <c>web_search</c>.</summary>
     public static BetaResponseServerToolUseBlockName WebSearch { get; } = new("web_search");
 
-    /// <summary>The value <c>web_fetch</c>.</summary>
     public static BetaResponseServerToolUseBlockName WebFetch { get; } = new("web_fetch");
 
-    /// <summary>The value <c>code_execution</c>.</summary>
     public static BetaResponseServerToolUseBlockName CodeExecution { get; } = new("code_execution");
 
-    /// <summary>The value <c>bash_code_execution</c>.</summary>
     public static BetaResponseServerToolUseBlockName BashCodeExecution { get; } = new("bash_code_execution");
 
-    /// <summary>The value <c>text_editor_code_execution</c>.</summary>
     public static BetaResponseServerToolUseBlockName TextEditorCodeExecution { get; } = new("text_editor_code_execution");
 
-    /// <summary>The value <c>tool_search_tool_regex</c>.</summary>
     public static BetaResponseServerToolUseBlockName ToolSearchToolRegex { get; } = new("tool_search_tool_regex");
 
-    /// <summary>The value <c>tool_search_tool_bm25</c>.</summary>
     public static BetaResponseServerToolUseBlockName ToolSearchToolBm25 { get; } = new("tool_search_tool_bm25");
 
     /// <summary>Converts a string to a <see cref="BetaResponseServerToolUseBlockName"/>.</summary>

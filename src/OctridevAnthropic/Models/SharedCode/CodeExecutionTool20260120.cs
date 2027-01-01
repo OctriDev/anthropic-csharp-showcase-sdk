@@ -11,7 +11,6 @@ public sealed record CodeExecutionTool20260120
         ICreateMessageParamsWithoutStreamToolsItem,
         IClearable
 {
-    /// <summary>The <c>allowed_callers</c> field.</summary>
     [JsonPropertyName("allowed_callers")]
     public IReadOnlyList<AllowedCaller>? AllowedCallers { get; init; }
 

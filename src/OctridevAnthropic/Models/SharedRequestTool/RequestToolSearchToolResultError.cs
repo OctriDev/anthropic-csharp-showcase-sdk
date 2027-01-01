@@ -3,14 +3,11 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>RequestToolSearchToolResultError</c> object.</summary>
 public sealed record RequestToolSearchToolResultError : SdkModel, IRequestToolSearchToolResultBlockContent, IClearable
 {
-    /// <summary>The <c>error_code</c> field.</summary>
     [JsonPropertyName("error_code")]
     public required ToolSearchToolResultErrorCode ErrorCode { get; init; }
 
-    /// <summary>The <c>error_message</c> field.</summary>
     [JsonPropertyName("error_message")]
     public string? ErrorMessage { get; init; }
 

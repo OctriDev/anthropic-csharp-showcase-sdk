@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>Usage</c> object.</summary>
 public sealed record Usage : SdkModel
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>

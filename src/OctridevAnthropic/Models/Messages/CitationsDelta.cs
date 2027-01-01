@@ -3,10 +3,8 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>CitationsDelta</c> object.</summary>
 public sealed record CitationsDelta : SdkModel, IContentBlockDeltaEventDelta
 {
-    /// <summary>The <c>citation</c> field.</summary>
     [JsonPropertyName("citation")]
     public required ICitationsDeltaCitation Citation { get; init; }
 

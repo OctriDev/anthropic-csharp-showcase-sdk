@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaManagedAgentsEventDeltaEventContentDelta</c> object.</summary>
 public sealed record BetaManagedAgentsEventDeltaEventContentDelta : SdkModel
 {
     /// <summary>Always <c>content_delta</c>.</summary>

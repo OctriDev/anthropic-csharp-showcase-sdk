@@ -17,10 +17,8 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(BetaManagedAgentsMemoryViewJsonConverter))]
 public readonly record struct BetaManagedAgentsMemoryView(string Value)
 {
-    /// <summary>The value <c>basic</c>.</summary>
     public static BetaManagedAgentsMemoryView Basic { get; } = new("basic");
 
-    /// <summary>The value <c>full</c>.</summary>
     public static BetaManagedAgentsMemoryView Full { get; } = new("full");
 
     /// <summary>Converts a string to a <see cref="BetaManagedAgentsMemoryView"/>.</summary>

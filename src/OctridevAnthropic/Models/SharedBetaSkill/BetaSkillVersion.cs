@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaSkillVersion</c> object.</summary>
 public sealed record BetaSkillVersion : SdkModel
 {
     /// <summary>ISO 8601 timestamp of when the skill was created.</summary>

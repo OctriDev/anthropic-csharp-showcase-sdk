@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaRbacGroupMember</c> object.</summary>
 public sealed record BetaRbacGroupMember : SdkModel
 {
     /// <summary>RFC 3339 timestamp of when the User was added to the RBAC Group.</summary>

@@ -3,10 +3,8 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>RequestWebSearchToolResultError</c> object.</summary>
 public sealed record RequestWebSearchToolResultError : SdkModel
 {
-    /// <summary>The <c>error_code</c> field.</summary>
     [JsonPropertyName("error_code")]
     public required WebSearchToolResultErrorCode ErrorCode { get; init; }
 

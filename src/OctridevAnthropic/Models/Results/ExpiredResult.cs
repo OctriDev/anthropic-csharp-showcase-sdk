@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>ExpiredResult</c> object.</summary>
 public sealed record ExpiredResult : SdkModel, IMessageBatchIndividualResponseResult
 {
     /// <summary>Always <c>expired</c>.</summary>

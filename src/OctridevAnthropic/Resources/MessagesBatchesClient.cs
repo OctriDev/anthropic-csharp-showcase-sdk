@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>messages.batches</c> operations of the API.</summary>
 /// <remarks>Reached through <see cref="AnthropicClient"/>, and safe to share between threads.</remarks>
 public class MessagesBatchesClient
 {

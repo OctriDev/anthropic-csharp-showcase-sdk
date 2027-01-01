@@ -12,10 +12,8 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(BetaSkillParamsTypeJsonConverter))]
 public readonly record struct BetaSkillParamsType(string Value)
 {
-    /// <summary>The value <c>anthropic</c>.</summary>
     public static BetaSkillParamsType Anthropic { get; } = new("anthropic");
 
-    /// <summary>The value <c>custom</c>.</summary>
     public static BetaSkillParamsType Custom { get; } = new("custom");
 
     /// <summary>Converts a string to a <see cref="BetaSkillParamsType"/>.</summary>

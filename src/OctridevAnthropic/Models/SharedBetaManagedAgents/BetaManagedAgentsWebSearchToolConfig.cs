@@ -16,7 +16,6 @@ public sealed record BetaManagedAgentsWebSearchToolConfig : SdkModel, IBetaManag
     [JsonRequired]
     public string Name { get; init; } = "web_search";
 
-    /// <summary>The <c>enabled</c> field.</summary>
     [JsonPropertyName("enabled")]
     public required bool Enabled { get; init; }
 
@@ -24,15 +23,12 @@ public sealed record BetaManagedAgentsWebSearchToolConfig : SdkModel, IBetaManag
     [JsonPropertyName("permission_policy")]
     public required IBetaManagedAgentsPermissionPolicy PermissionPolicy { get; init; }
 
-    /// <summary>The <c>allowed_domains</c> field.</summary>
     [JsonPropertyName("allowed_domains")]
     public IReadOnlyList<string>? AllowedDomains { get; init; }
 
-    /// <summary>The <c>blocked_domains</c> field.</summary>
     [JsonPropertyName("blocked_domains")]
     public IReadOnlyList<string>? BlockedDomains { get; init; }
 
-    /// <summary>The <c>user_location</c> field.</summary>
     [JsonPropertyName("user_location")]
     public BetaManagedAgentsUserLocation? UserLocation { get; init; }
 }

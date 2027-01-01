@@ -3,10 +3,8 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>SucceededResult</c> object.</summary>
 public sealed record SucceededResult : SdkModel, IMessageBatchIndividualResponseResult
 {
-    /// <summary>The <c>message</c> field.</summary>
     [JsonPropertyName("message")]
     public required Message Message { get; init; }
 

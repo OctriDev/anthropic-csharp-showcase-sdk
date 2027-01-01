@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaMessageDeltaEvent</c> object.</summary>
 public sealed record BetaMessageDeltaEvent : SdkModel, IBetaMessageStreamEvent
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>
@@ -25,7 +24,6 @@ public sealed record BetaMessageDeltaEvent : SdkModel, IBetaMessageStreamEvent
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required BetaResponseContextManagement? ContextManagement { get; init; }
 
-    /// <summary>The <c>delta</c> field.</summary>
     [JsonPropertyName("delta")]
     [JsonRequired]
     public required BetaMessageDelta Delta { get; init; }

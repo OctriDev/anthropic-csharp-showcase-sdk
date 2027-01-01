@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>MessageDeltaUsage</c> object.</summary>
 public sealed record MessageDeltaUsage : SdkModel
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>

@@ -15,7 +15,6 @@ public sealed record CreateBetaOrganizationsSpendLimitsRequest
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required string? Amount { get; init; }
 
-    /// <summary>The <c>period</c> field.</summary>
     [JsonPropertyName("period")]
     public BetaSetSpendLimitParamsPeriod? Period { get; init; }
 

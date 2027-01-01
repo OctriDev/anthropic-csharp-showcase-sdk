@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaComplianceSettingsStateDisabledParams</c> object.</summary>
 public sealed record BetaComplianceSettingsStateDisabledParams : SdkModel, IBetaComplianceSettingsUpdateParamsState
 {
     /// <summary>Always <c>disabled</c>.</summary>

@@ -12,10 +12,8 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(BetaMessagesUsageReportContextWindowJsonConverter))]
 public readonly record struct BetaMessagesUsageReportContextWindow(string Value)
 {
-    /// <summary>The value <c>0-200k</c>.</summary>
     public static BetaMessagesUsageReportContextWindow Value0200k { get; } = new("0-200k");
 
-    /// <summary>The value <c>200k-1M</c>.</summary>
     public static BetaMessagesUsageReportContextWindow Value200k1M { get; } = new("200k-1M");
 
     /// <summary>Converts a string to a <see cref="BetaMessagesUsageReportContextWindow"/>.</summary>

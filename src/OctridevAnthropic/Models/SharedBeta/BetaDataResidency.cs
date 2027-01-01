@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaDataResidency</c> object.</summary>
 public sealed record BetaDataResidency : SdkModel
 {
     /// <summary>Permitted inference geo values. 'unrestricted' means all geos are allowed.</summary>

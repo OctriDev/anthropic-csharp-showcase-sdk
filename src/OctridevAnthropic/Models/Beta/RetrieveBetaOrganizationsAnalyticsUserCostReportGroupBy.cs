@@ -12,31 +12,22 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(RetrieveBetaOrganizationsAnalyticsUserCostReportGroupByJsonConverter))]
 public readonly record struct RetrieveBetaOrganizationsAnalyticsUserCostReportGroupBy(string Value)
 {
-    /// <summary>The value <c>context_window</c>.</summary>
     public static RetrieveBetaOrganizationsAnalyticsUserCostReportGroupBy ContextWindow { get; } = new("context_window");
 
-    /// <summary>The value <c>cost_type</c>.</summary>
     public static RetrieveBetaOrganizationsAnalyticsUserCostReportGroupBy CostType { get; } = new("cost_type");
 
-    /// <summary>The value <c>inference_geo</c>.</summary>
     public static RetrieveBetaOrganizationsAnalyticsUserCostReportGroupBy InferenceGeo { get; } = new("inference_geo");
 
-    /// <summary>The value <c>model</c>.</summary>
     public static RetrieveBetaOrganizationsAnalyticsUserCostReportGroupBy Model { get; } = new("model");
 
-    /// <summary>The value <c>product</c>.</summary>
     public static RetrieveBetaOrganizationsAnalyticsUserCostReportGroupBy Product { get; } = new("product");
 
-    /// <summary>The value <c>rbac_group_id</c>.</summary>
     public static RetrieveBetaOrganizationsAnalyticsUserCostReportGroupBy RbacGroupId { get; } = new("rbac_group_id");
 
-    /// <summary>The value <c>slack_channel_id</c>.</summary>
     public static RetrieveBetaOrganizationsAnalyticsUserCostReportGroupBy SlackChannelId { get; } = new("slack_channel_id");
 
-    /// <summary>The value <c>speed</c>.</summary>
     public static RetrieveBetaOrganizationsAnalyticsUserCostReportGroupBy Speed { get; } = new("speed");
 
-    /// <summary>The value <c>token_type</c>.</summary>
     public static RetrieveBetaOrganizationsAnalyticsUserCostReportGroupBy TokenType { get; } = new("token_type");
 
     /// <summary>Converts a string to a <see cref="RetrieveBetaOrganizationsAnalyticsUserCostReportGroupBy"/>.</summary>

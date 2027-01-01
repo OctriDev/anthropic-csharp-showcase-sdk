@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>beta.environments.work</c> operations of the API.</summary>
 /// <remarks>Reached through <see cref="AnthropicClient"/>, and safe to share between threads.</remarks>
 public class BetaEnvironmentsWorkClient
 {
@@ -25,7 +24,6 @@ public class BetaEnvironmentsWorkClient
     /// and, when workers send <c>Anthropic-Worker-ID</c> with poll requests, the number of workers polling recently.
     /// </summary>
     /// <remarks>Get statistics about the work queue for an environment.</remarks>
-    /// <param name="environmentId">The <c>environment_id</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -69,7 +67,6 @@ public class BetaEnvironmentsWorkClient
     /// </para>
     /// <para>Long poll for work items in the queue.</para>
     /// </remarks>
-    /// <param name="environmentId">The <c>environment_id</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -120,8 +117,6 @@ public class BetaEnvironmentsWorkClient
     /// queue.
     /// </para>
     /// </remarks>
-    /// <param name="environmentId">The <c>environment_id</c> in the path.</param>
-    /// <param name="workId">The <c>work_id</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -167,8 +162,6 @@ public class BetaEnvironmentsWorkClient
     /// </para>
     /// <para>Record a heartbeat for a work item to maintain the lease.</para>
     /// </remarks>
-    /// <param name="environmentId">The <c>environment_id</c> in the path.</param>
-    /// <param name="workId">The <c>work_id</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -219,8 +212,6 @@ public class BetaEnvironmentsWorkClient
     /// </para>
     /// <para>Stop a work item, initiating graceful or forced shutdown.</para>
     /// </remarks>
-    /// <param name="environmentId">The <c>environment_id</c> in the path.</param>
-    /// <param name="workId">The <c>work_id</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -268,8 +259,6 @@ public class BetaEnvironmentsWorkClient
     /// </para>
     /// <para>Retrieve detailed information about a specific work item.</para>
     /// </remarks>
-    /// <param name="environmentId">The <c>environment_id</c> in the path.</param>
-    /// <param name="workId">The <c>work_id</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -316,8 +305,6 @@ public class BetaEnvironmentsWorkClient
     /// </para>
     /// <para>Update work item metadata with merge semantics.</para>
     /// </remarks>
-    /// <param name="environmentId">The <c>environment_id</c> in the path.</param>
-    /// <param name="workId">The <c>work_id</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -365,7 +352,6 @@ public class BetaEnvironmentsWorkClient
     /// </para>
     /// <para>List work items in an environment.</para>
     /// </remarks>
-    /// <param name="environmentId">The <c>environment_id</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -406,7 +392,6 @@ public class BetaEnvironmentsWorkClient
     /// Follows every page, asking for the next one only when the items before it were read. Stop reading to stop
     /// asking.
     /// </remarks>
-    /// <param name="environmentId">The <c>environment_id</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -427,7 +412,6 @@ public class BetaEnvironmentsWorkClient
     /// <remarks>
     /// Follows every page, asking for the next one only when the one before it was read. Stop reading to stop asking.
     /// </remarks>
-    /// <param name="environmentId">The <c>environment_id</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>

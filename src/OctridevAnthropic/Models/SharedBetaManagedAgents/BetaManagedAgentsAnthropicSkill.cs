@@ -11,11 +11,9 @@ public sealed record BetaManagedAgentsAnthropicSkill : SdkModel, IBetaManagedAge
     [JsonRequired]
     public string Type { get; init; } = "anthropic";
 
-    /// <summary>The <c>skill_id</c> field.</summary>
     [JsonPropertyName("skill_id")]
     public required string SkillId { get; init; }
 
-    /// <summary>The <c>version</c> field.</summary>
     [JsonPropertyName("version")]
     public required string Version { get; init; }
 }

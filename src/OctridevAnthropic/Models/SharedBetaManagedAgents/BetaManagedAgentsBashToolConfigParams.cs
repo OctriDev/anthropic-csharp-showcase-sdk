@@ -9,7 +9,6 @@ public sealed record BetaManagedAgentsBashToolConfigParams
         IBetaManagedAgentsAgentToolConfigUnionParams,
         IClearable
 {
-    /// <summary>The <c>type</c> field.</summary>
     [JsonPropertyName("type")]
     public string? Type { get; init; }
 

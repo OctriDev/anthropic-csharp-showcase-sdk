@@ -11,11 +11,9 @@ public sealed record BetaManagedAgentsMcpServerUrlDefinition : SdkModel
     [JsonRequired]
     public string Type { get; init; } = "url";
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public required string Name { get; init; }
 
-    /// <summary>The <c>url</c> field.</summary>
     [JsonPropertyName("url")]
     public required string Url { get; init; }
 }

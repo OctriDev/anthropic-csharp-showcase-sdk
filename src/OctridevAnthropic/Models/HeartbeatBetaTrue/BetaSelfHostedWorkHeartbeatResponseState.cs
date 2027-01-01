@@ -12,19 +12,14 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(BetaSelfHostedWorkHeartbeatResponseStateJsonConverter))]
 public readonly record struct BetaSelfHostedWorkHeartbeatResponseState(string Value)
 {
-    /// <summary>The value <c>queued</c>.</summary>
     public static BetaSelfHostedWorkHeartbeatResponseState Queued { get; } = new("queued");
 
-    /// <summary>The value <c>starting</c>.</summary>
     public static BetaSelfHostedWorkHeartbeatResponseState Starting { get; } = new("starting");
 
-    /// <summary>The value <c>active</c>.</summary>
     public static BetaSelfHostedWorkHeartbeatResponseState Active { get; } = new("active");
 
-    /// <summary>The value <c>stopping</c>.</summary>
     public static BetaSelfHostedWorkHeartbeatResponseState Stopping { get; } = new("stopping");
 
-    /// <summary>The value <c>stopped</c>.</summary>
     public static BetaSelfHostedWorkHeartbeatResponseState Stopped { get; } = new("stopped");
 
     /// <summary>Converts a string to a <see cref="BetaSelfHostedWorkHeartbeatResponseState"/>.</summary>

@@ -3,10 +3,8 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>Base64PdfSource</c> object.</summary>
 public sealed record Base64PdfSource : SdkModel, IRequestDocumentBlockSource, IResponseDocumentBlockSource
 {
-    /// <summary>The <c>data</c> field.</summary>
     [JsonPropertyName("data")]
     public required byte[] Data { get; init; }
 

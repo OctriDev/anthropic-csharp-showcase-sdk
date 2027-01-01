@@ -11,127 +11,96 @@ namespace OctridevAnthropic;
 /// </summary>
 public sealed record BetaBrowserToolsetConfigs : SdkModel, IClearable
 {
-    /// <summary>The <c>close_tab</c> field.</summary>
     [JsonPropertyName("close_tab")]
     public BetaBrowserCloseTabConfig? CloseTab { get; init; }
 
-    /// <summary>The <c>double_click</c> field.</summary>
     [JsonPropertyName("double_click")]
     public BetaBrowserDoubleClickConfig? DoubleClick { get; init; }
 
-    /// <summary>The <c>file_upload</c> field.</summary>
     [JsonPropertyName("file_upload")]
     public BetaBrowserFileUploadConfig? FileUpload { get; init; }
 
-    /// <summary>The <c>find</c> field.</summary>
     [JsonPropertyName("find")]
     public BetaBrowserFindConfig? Find { get; init; }
 
-    /// <summary>The <c>form_input</c> field.</summary>
     [JsonPropertyName("form_input")]
     public BetaBrowserFormInputConfig? FormInput { get; init; }
 
-    /// <summary>The <c>get_page_text</c> field.</summary>
     [JsonPropertyName("get_page_text")]
     public BetaBrowserGetPageTextConfig? GetPageText { get; init; }
 
-    /// <summary>The <c>hold_key</c> field.</summary>
     [JsonPropertyName("hold_key")]
     public BetaBrowserHoldKeyConfig? HoldKey { get; init; }
 
-    /// <summary>The <c>hover</c> field.</summary>
     [JsonPropertyName("hover")]
     public BetaBrowserHoverConfig? Hover { get; init; }
 
-    /// <summary>The <c>javascript_exec</c> field.</summary>
     [JsonPropertyName("javascript_exec")]
     public BetaBrowserJavascriptExecConfig? JavascriptExec { get; init; }
 
-    /// <summary>The <c>key</c> field.</summary>
     [JsonPropertyName("key")]
     public BetaBrowserKeyConfig? Key { get; init; }
 
-    /// <summary>The <c>left_click</c> field.</summary>
     [JsonPropertyName("left_click")]
     public BetaBrowserLeftClickConfig? LeftClick { get; init; }
 
-    /// <summary>The <c>left_click_drag</c> field.</summary>
     [JsonPropertyName("left_click_drag")]
     public BetaBrowserLeftClickDragConfig? LeftClickDrag { get; init; }
 
-    /// <summary>The <c>left_mouse_down</c> field.</summary>
     [JsonPropertyName("left_mouse_down")]
     public BetaBrowserLeftMouseDownConfig? LeftMouseDown { get; init; }
 
-    /// <summary>The <c>left_mouse_up</c> field.</summary>
     [JsonPropertyName("left_mouse_up")]
     public BetaBrowserLeftMouseUpConfig? LeftMouseUp { get; init; }
 
-    /// <summary>The <c>list_tabs</c> field.</summary>
     [JsonPropertyName("list_tabs")]
     public BetaBrowserListTabsConfig? ListTabs { get; init; }
 
-    /// <summary>The <c>middle_click</c> field.</summary>
     [JsonPropertyName("middle_click")]
     public BetaBrowserMiddleClickConfig? MiddleClick { get; init; }
 
-    /// <summary>The <c>mouse_move</c> field.</summary>
     [JsonPropertyName("mouse_move")]
     public BetaBrowserMouseMoveConfig? MouseMove { get; init; }
 
-    /// <summary>The <c>navigate</c> field.</summary>
     [JsonPropertyName("navigate")]
     public BetaBrowserNavigateConfig? Navigate { get; init; }
 
-    /// <summary>The <c>new_tab</c> field.</summary>
     [JsonPropertyName("new_tab")]
     public BetaBrowserNewTabConfig? NewTab { get; init; }
 
-    /// <summary>The <c>read_console</c> field.</summary>
     [JsonPropertyName("read_console")]
     public BetaBrowserReadConsoleConfig? ReadConsole { get; init; }
 
-    /// <summary>The <c>read_network</c> field.</summary>
     [JsonPropertyName("read_network")]
     public BetaBrowserReadNetworkConfig? ReadNetwork { get; init; }
 
-    /// <summary>The <c>read_page</c> field.</summary>
     [JsonPropertyName("read_page")]
     public BetaBrowserReadPageConfig? ReadPage { get; init; }
 
-    /// <summary>The <c>right_click</c> field.</summary>
     [JsonPropertyName("right_click")]
     public BetaBrowserRightClickConfig? RightClick { get; init; }
 
-    /// <summary>The <c>screenshot</c> field.</summary>
     [JsonPropertyName("screenshot")]
     public BetaBrowserScreenshotConfig? Screenshot { get; init; }
 
-    /// <summary>The <c>scroll</c> field.</summary>
     [JsonPropertyName("scroll")]
     public BetaBrowserScrollConfig? Scroll { get; init; }
 
-    /// <summary>The <c>scroll_to</c> field.</summary>
     [JsonPropertyName("scroll_to")]
     public BetaBrowserScrollToConfig? ScrollTo { get; init; }
 
-    /// <summary>The <c>switch_tab</c> field.</summary>
     [JsonPropertyName("switch_tab")]
     public BetaBrowserSwitchTabConfig? SwitchTab { get; init; }
 
-    /// <summary>The <c>triple_click</c> field.</summary>
     [JsonPropertyName("triple_click")]
     public BetaBrowserTripleClickConfig? TripleClick { get; init; }
 
-    /// <summary>The <c>type</c> field.</summary>
     [JsonPropertyName("type")]
     public BetaBrowserTypeConfig? Type { get; init; }
 
-    /// <summary>The <c>wait</c> field.</summary>
     [JsonPropertyName("wait")]
     public BetaBrowserWaitConfig? Wait { get; init; }
 
-    /// <summary>The <c>zoom</c> field.</summary>
     [JsonPropertyName("zoom")]
     public BetaBrowserZoomConfig? Zoom { get; init; }
 

@@ -23,7 +23,6 @@ public sealed record BetaManagedAgentsSessionStatusIdleEvent
     [JsonPropertyName("processed_at")]
     public required DateTimeOffset ProcessedAt { get; init; }
 
-    /// <summary>The <c>stop_reason</c> field.</summary>
     [JsonPropertyName("stop_reason")]
     public required IBetaManagedAgentsSessionStatusIdleEventStopReason StopReason { get; init; }
 }

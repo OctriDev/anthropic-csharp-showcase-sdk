@@ -12,16 +12,12 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(BetaBase64ImageSourceMediaTypeJsonConverter))]
 public readonly record struct BetaBase64ImageSourceMediaType(string Value)
 {
-    /// <summary>The value <c>image/jpeg</c>.</summary>
     public static BetaBase64ImageSourceMediaType ImageJpeg { get; } = new("image/jpeg");
 
-    /// <summary>The value <c>image/png</c>.</summary>
     public static BetaBase64ImageSourceMediaType ImagePng { get; } = new("image/png");
 
-    /// <summary>The value <c>image/gif</c>.</summary>
     public static BetaBase64ImageSourceMediaType ImageGif { get; } = new("image/gif");
 
-    /// <summary>The value <c>image/webp</c>.</summary>
     public static BetaBase64ImageSourceMediaType ImageWebp { get; } = new("image/webp");
 
     /// <summary>Converts a string to a <see cref="BetaBase64ImageSourceMediaType"/>.</summary>

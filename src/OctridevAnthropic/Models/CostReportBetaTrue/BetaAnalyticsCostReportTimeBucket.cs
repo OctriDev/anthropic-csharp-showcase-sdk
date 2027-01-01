@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaAnalyticsCostReportTimeBucket</c> object.</summary>
 public sealed record BetaAnalyticsCostReportTimeBucket : SdkModel
 {
     /// <summary>End of the time bucket (exclusive) in RFC 3339 format.</summary>

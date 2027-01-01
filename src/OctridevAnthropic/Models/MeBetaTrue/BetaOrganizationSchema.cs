@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaOrganizationSchema</c> object.</summary>
 public sealed record BetaOrganizationSchema : SdkModel
 {
     /// <summary>ID of the Organization.</summary>

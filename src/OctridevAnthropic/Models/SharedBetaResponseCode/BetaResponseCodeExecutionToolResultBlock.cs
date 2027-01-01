@@ -3,17 +3,14 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaResponseCodeExecutionToolResultBlock</c> object.</summary>
 public sealed record BetaResponseCodeExecutionToolResultBlock
     : SdkModel,
         IBetaContentBlock,
         IBetaContentBlockStartEventContentBlock
 {
-    /// <summary>The <c>content</c> field.</summary>
     [JsonPropertyName("content")]
     public required IBetaResponseCodeExecutionToolResultBlockContent Content { get; init; }
 
-    /// <summary>The <c>tool_use_id</c> field.</summary>
     [JsonPropertyName("tool_use_id")]
     public required string ToolUseId { get; init; }
 

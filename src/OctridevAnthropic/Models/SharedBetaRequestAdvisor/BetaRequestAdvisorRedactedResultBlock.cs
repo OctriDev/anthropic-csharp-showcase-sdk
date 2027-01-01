@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaRequestAdvisorRedactedResultBlock</c> object.</summary>
 public sealed record BetaRequestAdvisorRedactedResultBlock
     : SdkModel,
         IBetaRequestAdvisorToolResultBlockContent,
@@ -13,7 +12,6 @@ public sealed record BetaRequestAdvisorRedactedResultBlock
     [JsonPropertyName("encrypted_content")]
     public required string EncryptedContent { get; init; }
 
-    /// <summary>The <c>stop_reason</c> field.</summary>
     [JsonPropertyName("stop_reason")]
     public string? StopReason { get; init; }
 

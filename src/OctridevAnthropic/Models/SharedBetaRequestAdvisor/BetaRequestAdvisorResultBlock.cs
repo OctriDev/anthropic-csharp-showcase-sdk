@@ -3,14 +3,11 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaRequestAdvisorResultBlock</c> object.</summary>
 public sealed record BetaRequestAdvisorResultBlock : SdkModel, IBetaRequestAdvisorToolResultBlockContent, IClearable
 {
-    /// <summary>The <c>stop_reason</c> field.</summary>
     [JsonPropertyName("stop_reason")]
     public string? StopReason { get; init; }
 
-    /// <summary>The <c>text</c> field.</summary>
     [JsonPropertyName("text")]
     public required string Text { get; init; }
 

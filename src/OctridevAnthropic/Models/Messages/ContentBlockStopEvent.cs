@@ -3,10 +3,8 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>ContentBlockStopEvent</c> object.</summary>
 public sealed record ContentBlockStopEvent : SdkModel, IMessageStreamEvent
 {
-    /// <summary>The <c>index</c> field.</summary>
     [JsonPropertyName("index")]
     public required long Index { get; init; }
 

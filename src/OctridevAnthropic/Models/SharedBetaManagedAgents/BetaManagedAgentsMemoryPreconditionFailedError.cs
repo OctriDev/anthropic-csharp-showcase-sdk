@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaManagedAgentsMemoryPreconditionFailedError</c> object.</summary>
 public sealed record BetaManagedAgentsMemoryPreconditionFailedError : SdkModel, IBetaManagedAgentsError
 {
     /// <summary>Always <c>memory_precondition_failed_error</c>.</summary>
@@ -11,7 +10,6 @@ public sealed record BetaManagedAgentsMemoryPreconditionFailedError : SdkModel, 
     [JsonRequired]
     public string Type { get; init; } = "memory_precondition_failed_error";
 
-    /// <summary>The <c>message</c> field.</summary>
     [JsonPropertyName("message")]
     public string? Message { get; init; }
 }

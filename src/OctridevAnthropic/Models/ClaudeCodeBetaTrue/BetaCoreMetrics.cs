@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaCoreMetrics</c> object.</summary>
 public sealed record BetaCoreMetrics : SdkModel
 {
     /// <summary>Number of git commits created through Claude Code's commit functionality.</summary>

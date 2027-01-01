@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaAwsExternalKeyConfig</c> object.</summary>
 public sealed record BetaAwsExternalKeyConfig
     : SdkModel,
         IBetaExternalKeyCreateParamsProviderConfig,

@@ -12,10 +12,8 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(BetaManagedAgentsDeploymentStatusJsonConverter))]
 public readonly record struct BetaManagedAgentsDeploymentStatus(string Value)
 {
-    /// <summary>The value <c>active</c>.</summary>
     public static BetaManagedAgentsDeploymentStatus Active { get; } = new("active");
 
-    /// <summary>The value <c>paused</c>.</summary>
     public static BetaManagedAgentsDeploymentStatus Paused { get; } = new("paused");
 
     /// <summary>Converts a string to a <see cref="BetaManagedAgentsDeploymentStatus"/>.</summary>

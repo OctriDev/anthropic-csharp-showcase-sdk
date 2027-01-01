@@ -3,10 +3,8 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>TextContentBlockDelta</c> object.</summary>
 public sealed record TextContentBlockDelta : SdkModel, IContentBlockDeltaEventDelta
 {
-    /// <summary>The <c>text</c> field.</summary>
     [JsonPropertyName("text")]
     public required string Text { get; init; }
 

@@ -15,10 +15,8 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(BetaRbacGroupSourceTypeJsonConverter))]
 public readonly record struct BetaRbacGroupSourceType(string Value)
 {
-    /// <summary>The value <c>direct</c>.</summary>
     public static BetaRbacGroupSourceType Direct { get; } = new("direct");
 
-    /// <summary>The value <c>scim</c>.</summary>
     public static BetaRbacGroupSourceType Scim { get; } = new("scim");
 
     /// <summary>Converts a string to a <see cref="BetaRbacGroupSourceType"/>.</summary>

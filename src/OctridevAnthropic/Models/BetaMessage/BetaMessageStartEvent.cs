@@ -3,10 +3,8 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaMessageStartEvent</c> object.</summary>
 public sealed record BetaMessageStartEvent : SdkModel, IBetaMessageStreamEvent
 {
-    /// <summary>The <c>message</c> field.</summary>
     [JsonPropertyName("message")]
     public required BetaMessage Message { get; init; }
 

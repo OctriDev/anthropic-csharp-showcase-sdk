@@ -13,7 +13,6 @@ public sealed record BetaToolChangeToolReference
         IBetaRequestToolAdditionBlockTool,
         IBetaRequestToolRemovalBlockTool
 {
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public required string Name { get; init; }
 

@@ -12,13 +12,10 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(BetaAnalyticsSkillActivityShareStatusJsonConverter))]
 public readonly record struct BetaAnalyticsSkillActivityShareStatus(string Value)
 {
-    /// <summary>The value <c>organization</c>.</summary>
     public static BetaAnalyticsSkillActivityShareStatus Organization { get; } = new("organization");
 
-    /// <summary>The value <c>private</c>.</summary>
     public static BetaAnalyticsSkillActivityShareStatus Private { get; } = new("private");
 
-    /// <summary>The value <c>public</c>.</summary>
     public static BetaAnalyticsSkillActivityShareStatus Public { get; } = new("public");
 
     /// <summary>Converts a string to a <see cref="BetaAnalyticsSkillActivityShareStatus"/>.</summary>

@@ -12,13 +12,10 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(BetaManagedAgentsAgentEvaluatedPermissionJsonConverter))]
 public readonly record struct BetaManagedAgentsAgentEvaluatedPermission(string Value)
 {
-    /// <summary>The value <c>allow</c>.</summary>
     public static BetaManagedAgentsAgentEvaluatedPermission Allow { get; } = new("allow");
 
-    /// <summary>The value <c>ask</c>.</summary>
     public static BetaManagedAgentsAgentEvaluatedPermission Ask { get; } = new("ask");
 
-    /// <summary>The value <c>deny</c>.</summary>
     public static BetaManagedAgentsAgentEvaluatedPermission Deny { get; } = new("deny");
 
     /// <summary>Converts a string to a <see cref="BetaManagedAgentsAgentEvaluatedPermission"/>.</summary>

@@ -12,25 +12,18 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(BetaAdvisorToolResultErrorCodeJsonConverter))]
 public readonly record struct BetaAdvisorToolResultErrorCode(string Value)
 {
-    /// <summary>The value <c>max_uses_exceeded</c>.</summary>
     public static BetaAdvisorToolResultErrorCode MaxUsesExceeded { get; } = new("max_uses_exceeded");
 
-    /// <summary>The value <c>prompt_too_long</c>.</summary>
     public static BetaAdvisorToolResultErrorCode PromptTooLong { get; } = new("prompt_too_long");
 
-    /// <summary>The value <c>too_many_requests</c>.</summary>
     public static BetaAdvisorToolResultErrorCode TooManyRequests { get; } = new("too_many_requests");
 
-    /// <summary>The value <c>overloaded</c>.</summary>
     public static BetaAdvisorToolResultErrorCode Overloaded { get; } = new("overloaded");
 
-    /// <summary>The value <c>unavailable</c>.</summary>
     public static BetaAdvisorToolResultErrorCode Unavailable { get; } = new("unavailable");
 
-    /// <summary>The value <c>execution_time_exceeded</c>.</summary>
     public static BetaAdvisorToolResultErrorCode ExecutionTimeExceeded { get; } = new("execution_time_exceeded");
 
-    /// <summary>The value <c>model_not_found</c>.</summary>
     public static BetaAdvisorToolResultErrorCode ModelNotFound { get; } = new("model_not_found");
 
     /// <summary>Converts a string to a <see cref="BetaAdvisorToolResultErrorCode"/>.</summary>

@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaWebhookVaultCredentialCreatedEventData</c> object.</summary>
 public sealed record BetaWebhookVaultCredentialCreatedEventData : SdkModel, IBetaWebhookEventData
 {
     /// <summary>Always <c>vault_credential.created</c>.</summary>
@@ -15,11 +14,9 @@ public sealed record BetaWebhookVaultCredentialCreatedEventData : SdkModel, IBet
     [JsonPropertyName("id")]
     public required string Id { get; init; }
 
-    /// <summary>The <c>organization_id</c> field.</summary>
     [JsonPropertyName("organization_id")]
     public required string OrganizationId { get; init; }
 
-    /// <summary>The <c>workspace_id</c> field.</summary>
     [JsonPropertyName("workspace_id")]
     public required string WorkspaceId { get; init; }
 

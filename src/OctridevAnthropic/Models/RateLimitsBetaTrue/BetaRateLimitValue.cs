@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaRateLimitValue</c> object.</summary>
 public sealed record BetaRateLimitValue : SdkModel
 {
     /// <summary>

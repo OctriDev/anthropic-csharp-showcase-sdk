@@ -6,11 +6,9 @@ namespace OctridevAnthropic;
 /// <summary>Resolved configuration for a specific MCP tool.</summary>
 public sealed record BetaManagedAgentsMcpToolConfig : SdkModel
 {
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public required string Name { get; init; }
 
-    /// <summary>The <c>enabled</c> field.</summary>
     [JsonPropertyName("enabled")]
     public required bool Enabled { get; init; }
 

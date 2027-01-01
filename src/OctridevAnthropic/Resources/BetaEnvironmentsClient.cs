@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>beta.environments</c> operations of the API.</summary>
 /// <remarks>Reached through <see cref="AnthropicClient"/>, and safe to share between threads.</remarks>
 public class BetaEnvironmentsClient
 {
@@ -145,7 +144,6 @@ public class BetaEnvironmentsClient
     /// supply <c>anthropic-workspace-id</c> when your credentials can access multiple workspaces.
     /// </summary>
     /// <remarks>Retrieve a specific environment by ID.</remarks>
-    /// <param name="environmentId">The <c>environment_id</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -181,7 +179,6 @@ public class BetaEnvironmentsClient
     /// its owning account.
     /// </summary>
     /// <remarks>Update an existing environment's configuration.</remarks>
-    /// <param name="environmentId">The <c>environment_id</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -218,7 +215,6 @@ public class BetaEnvironmentsClient
     /// to remove an environment rather than archive it.
     /// </summary>
     /// <remarks>Delete an environment by ID. Returns a confirmation of the deletion.</remarks>
-    /// <param name="environmentId">The <c>environment_id</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -253,7 +249,6 @@ public class BetaEnvironmentsClient
     /// environment while retaining its resource record.
     /// </summary>
     /// <remarks>Archive an environment by ID. Archived environments cannot be used to create new sessions.</remarks>
-    /// <param name="environmentId">The <c>environment_id</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>

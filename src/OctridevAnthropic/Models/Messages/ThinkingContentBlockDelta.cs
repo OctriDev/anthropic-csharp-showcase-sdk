@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>ThinkingContentBlockDelta</c> object.</summary>
 public sealed record ThinkingContentBlockDelta : SdkModel, IContentBlockDeltaEventDelta
 {
     /// <summary>

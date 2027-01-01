@@ -12,13 +12,10 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(BetaSpendLimitIncreaseRequestSchemaStatusJsonConverter))]
 public readonly record struct BetaSpendLimitIncreaseRequestSchemaStatus(string Value)
 {
-    /// <summary>The value <c>approved</c>.</summary>
     public static BetaSpendLimitIncreaseRequestSchemaStatus Approved { get; } = new("approved");
 
-    /// <summary>The value <c>denied</c>.</summary>
     public static BetaSpendLimitIncreaseRequestSchemaStatus Denied { get; } = new("denied");
 
-    /// <summary>The value <c>pending</c>.</summary>
     public static BetaSpendLimitIncreaseRequestSchemaStatus Pending { get; } = new("pending");
 
     /// <summary>Converts a string to a <see cref="BetaSpendLimitIncreaseRequestSchemaStatus"/>.</summary>

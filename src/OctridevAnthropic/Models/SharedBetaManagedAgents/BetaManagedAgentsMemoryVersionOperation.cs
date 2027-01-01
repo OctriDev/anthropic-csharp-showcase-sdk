@@ -15,13 +15,10 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(BetaManagedAgentsMemoryVersionOperationJsonConverter))]
 public readonly record struct BetaManagedAgentsMemoryVersionOperation(string Value)
 {
-    /// <summary>The value <c>created</c>.</summary>
     public static BetaManagedAgentsMemoryVersionOperation Created { get; } = new("created");
 
-    /// <summary>The value <c>modified</c>.</summary>
     public static BetaManagedAgentsMemoryVersionOperation Modified { get; } = new("modified");
 
-    /// <summary>The value <c>deleted</c>.</summary>
     public static BetaManagedAgentsMemoryVersionOperation Deleted { get; } = new("deleted");
 
     /// <summary>Converts a string to a <see cref="BetaManagedAgentsMemoryVersionOperation"/>.</summary>

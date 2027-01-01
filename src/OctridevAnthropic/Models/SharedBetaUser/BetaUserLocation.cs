@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaUserLocation</c> object.</summary>
 public sealed record BetaUserLocation : SdkModel, IClearable
 {
     /// <summary>The city of the user.</summary>

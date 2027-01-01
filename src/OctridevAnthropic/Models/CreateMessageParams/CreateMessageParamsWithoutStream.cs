@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>CreateMessageParamsWithoutStream</c> object.</summary>
 public sealed record CreateMessageParamsWithoutStream : SdkModel
 {
     /// <summary>

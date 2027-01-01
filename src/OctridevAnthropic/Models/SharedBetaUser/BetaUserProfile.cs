@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaUserProfile</c> object.</summary>
 public sealed record BetaUserProfile : SdkModel
 {
     /// <summary>Unique identifier for this user profile, prefixed <c>uprof_</c>.</summary>

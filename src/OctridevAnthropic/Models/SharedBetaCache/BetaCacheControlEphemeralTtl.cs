@@ -24,10 +24,8 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(BetaCacheControlEphemeralTtlJsonConverter))]
 public readonly record struct BetaCacheControlEphemeralTtl(string Value)
 {
-    /// <summary>The value <c>5m</c>.</summary>
     public static BetaCacheControlEphemeralTtl Value5m { get; } = new("5m");
 
-    /// <summary>The value <c>1h</c>.</summary>
     public static BetaCacheControlEphemeralTtl Value1h { get; } = new("1h");
 
     /// <summary>Converts a string to a <see cref="BetaCacheControlEphemeralTtl"/>.</summary>

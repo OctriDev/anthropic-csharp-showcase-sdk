@@ -3,10 +3,8 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaContentBlockStopEvent</c> object.</summary>
 public sealed record BetaContentBlockStopEvent : SdkModel, IBetaMessageStreamEvent
 {
-    /// <summary>The <c>index</c> field.</summary>
     [JsonPropertyName("index")]
     public required long Index { get; init; }
 

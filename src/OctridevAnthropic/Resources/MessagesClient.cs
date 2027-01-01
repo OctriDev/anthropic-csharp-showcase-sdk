@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>messages</c> operations of the API.</summary>
 /// <remarks>Reached through <see cref="AnthropicClient"/>, and safe to share between threads.</remarks>
 public class MessagesClient
 {
@@ -121,7 +120,7 @@ public class MessagesClient
                     { SdkJsonContext.Default.ErrorResponse, "400", "401", "403", "404", "408", "409", "412", "413", "429", "431", "499", "500", "501", "503", "504", "529" },
                 },
             },
-            EventStream.Events(SdkJsonContext.Default.IMessageStreamEvent),
+            EventStream.EventsOrError(SdkJsonContext.Default.IMessageStreamEvent),
             options,
             cancellationToken);
     }

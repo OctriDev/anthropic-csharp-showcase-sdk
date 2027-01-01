@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaInviteSchema</c> object.</summary>
 public sealed record BetaInviteSchema : SdkModel
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>

@@ -3,17 +3,14 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaRequestToolSearchToolResultError</c> object.</summary>
 public sealed record BetaRequestToolSearchToolResultError
     : SdkModel,
         IBetaRequestToolSearchToolResultBlockContent,
         IClearable
 {
-    /// <summary>The <c>error_code</c> field.</summary>
     [JsonPropertyName("error_code")]
     public required BetaToolSearchToolResultErrorCode ErrorCode { get; init; }
 
-    /// <summary>The <c>error_message</c> field.</summary>
     [JsonPropertyName("error_message")]
     public string? ErrorMessage { get; init; }
 

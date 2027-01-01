@@ -6,7 +6,6 @@ namespace OctridevAnthropic;
 /// <summary>Resolved default configuration for agent tools.</summary>
 public sealed record BetaManagedAgentsAgentToolsetDefaultConfig : SdkModel
 {
-    /// <summary>The <c>enabled</c> field.</summary>
     [JsonPropertyName("enabled")]
     public required bool Enabled { get; init; }
 

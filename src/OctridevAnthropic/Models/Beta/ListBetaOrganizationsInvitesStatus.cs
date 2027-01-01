@@ -12,13 +12,10 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(ListBetaOrganizationsInvitesStatusJsonConverter))]
 public readonly record struct ListBetaOrganizationsInvitesStatus(string Value)
 {
-    /// <summary>The value <c>accepted</c>.</summary>
     public static ListBetaOrganizationsInvitesStatus Accepted { get; } = new("accepted");
 
-    /// <summary>The value <c>expired</c>.</summary>
     public static ListBetaOrganizationsInvitesStatus Expired { get; } = new("expired");
 
-    /// <summary>The value <c>pending</c>.</summary>
     public static ListBetaOrganizationsInvitesStatus Pending { get; } = new("pending");
 
     /// <summary>Converts a string to a <see cref="ListBetaOrganizationsInvitesStatus"/>.</summary>

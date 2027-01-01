@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaRbacRole</c> object.</summary>
 public sealed record BetaRbacRole : SdkModel
 {
     /// <summary>RFC 3339 datetime string indicating when the RBAC Role was created.</summary>

@@ -12,10 +12,8 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(BetaCustomerTypeJsonConverter))]
 public readonly record struct BetaCustomerType(string Value)
 {
-    /// <summary>The value <c>api</c>.</summary>
     public static BetaCustomerType Api { get; } = new("api");
 
-    /// <summary>The value <c>subscription</c>.</summary>
     public static BetaCustomerType Subscription { get; } = new("subscription");
 
     /// <summary>Converts a string to a <see cref="BetaCustomerType"/>.</summary>

@@ -12,19 +12,14 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(EffortLevelJsonConverter))]
 public readonly record struct EffortLevel(string Value)
 {
-    /// <summary>The value <c>low</c>.</summary>
     public static EffortLevel Low { get; } = new("low");
 
-    /// <summary>The value <c>medium</c>.</summary>
     public static EffortLevel Medium { get; } = new("medium");
 
-    /// <summary>The value <c>high</c>.</summary>
     public static EffortLevel High { get; } = new("high");
 
-    /// <summary>The value <c>xhigh</c>.</summary>
     public static EffortLevel Xhigh { get; } = new("xhigh");
 
-    /// <summary>The value <c>max</c>.</summary>
     public static EffortLevel Max { get; } = new("max");
 
     /// <summary>Converts a string to a <see cref="EffortLevel"/>.</summary>

@@ -12,10 +12,8 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(BetaPublicEnvironmentCreateRequestScopeJsonConverter))]
 public readonly record struct BetaPublicEnvironmentCreateRequestScope(string Value)
 {
-    /// <summary>The value <c>organization</c>.</summary>
     public static BetaPublicEnvironmentCreateRequestScope Organization { get; } = new("organization");
 
-    /// <summary>The value <c>account</c>.</summary>
     public static BetaPublicEnvironmentCreateRequestScope Account { get; } = new("account");
 
     /// <summary>Converts a string to a <see cref="BetaPublicEnvironmentCreateRequestScope"/>.</summary>

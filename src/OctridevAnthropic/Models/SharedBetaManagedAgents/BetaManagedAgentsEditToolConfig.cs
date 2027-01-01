@@ -16,7 +16,6 @@ public sealed record BetaManagedAgentsEditToolConfig : SdkModel, IBetaManagedAge
     [JsonRequired]
     public string Name { get; init; } = "edit";
 
-    /// <summary>The <c>enabled</c> field.</summary>
     [JsonPropertyName("enabled")]
     public required bool Enabled { get; init; }
 

@@ -12,10 +12,8 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(BetaAllowedInferenceGeoJsonConverter))]
 public readonly record struct BetaAllowedInferenceGeo(string Value)
 {
-    /// <summary>The value <c>global</c>.</summary>
     public static BetaAllowedInferenceGeo Global { get; } = new("global");
 
-    /// <summary>The value <c>us</c>.</summary>
     public static BetaAllowedInferenceGeo Us { get; } = new("us");
 
     /// <summary>Converts a string to a <see cref="BetaAllowedInferenceGeo"/>.</summary>

@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaGcpExternalKeyConfig</c> object.</summary>
 public sealed record BetaGcpExternalKeyConfig
     : SdkModel,
         IBetaExternalKeyCreateParamsProviderConfig,

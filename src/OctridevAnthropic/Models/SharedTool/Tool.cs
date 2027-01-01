@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>Tool</c> object.</summary>
 public sealed record Tool
     : SdkModel,
         ICreateMessageParamsToolsItem,
@@ -11,7 +10,6 @@ public sealed record Tool
         ICreateMessageParamsWithoutStreamToolsItem,
         IClearable
 {
-    /// <summary>The <c>type</c> field.</summary>
     [JsonPropertyName("type")]
     public string? Type { get; init; }
 
@@ -59,7 +57,6 @@ public sealed record Tool
     [JsonPropertyName("eager_input_streaming")]
     public bool? EagerInputStreaming { get; init; }
 
-    /// <summary>The <c>allowed_callers</c> field.</summary>
     [JsonPropertyName("allowed_callers")]
     public IReadOnlyList<AllowedCaller>? AllowedCallers { get; init; }
 
@@ -70,7 +67,6 @@ public sealed record Tool
     [JsonPropertyName("defer_loading")]
     public bool? DeferLoading { get; init; }
 
-    /// <summary>The <c>input_examples</c> field.</summary>
     [JsonPropertyName("input_examples")]
     public IReadOnlyList<IReadOnlyDictionary<string, JsonNode?>>? InputExamples { get; init; }
 

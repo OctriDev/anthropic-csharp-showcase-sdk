@@ -3,10 +3,8 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaResponseToolReferenceBlock</c> object.</summary>
 public sealed record BetaResponseToolReferenceBlock : SdkModel
 {
-    /// <summary>The <c>tool_name</c> field.</summary>
     [JsonPropertyName("tool_name")]
     public required string ToolName { get; init; }
 

@@ -3,10 +3,8 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaRbacGroupScope</c> object.</summary>
 public sealed record BetaRbacGroupScope : SdkModel, IBetaSpendLimitScope, IBetaSpendSummarySource
 {
-    /// <summary>The <c>rbac_group_id</c> field.</summary>
     [JsonPropertyName("rbac_group_id")]
     public required string RbacGroupId { get; init; }
 

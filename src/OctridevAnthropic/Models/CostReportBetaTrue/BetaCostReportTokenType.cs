@@ -12,21 +12,16 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(BetaCostReportTokenTypeJsonConverter))]
 public readonly record struct BetaCostReportTokenType(string Value)
 {
-    /// <summary>The value <c>cache_creation.ephemeral_1h_input_tokens</c>.</summary>
     public static BetaCostReportTokenType CacheCreationEphemeral1hInputTokens { get; } = new(
         "cache_creation.ephemeral_1h_input_tokens");
 
-    /// <summary>The value <c>cache_creation.ephemeral_5m_input_tokens</c>.</summary>
     public static BetaCostReportTokenType CacheCreationEphemeral5mInputTokens { get; } = new(
         "cache_creation.ephemeral_5m_input_tokens");
 
-    /// <summary>The value <c>cache_read_input_tokens</c>.</summary>
     public static BetaCostReportTokenType CacheReadInputTokens { get; } = new("cache_read_input_tokens");
 
-    /// <summary>The value <c>output_tokens</c>.</summary>
     public static BetaCostReportTokenType OutputTokens { get; } = new("output_tokens");
 
-    /// <summary>The value <c>uncached_input_tokens</c>.</summary>
     public static BetaCostReportTokenType UncachedInputTokens { get; } = new("uncached_input_tokens");
 
     /// <summary>Converts a string to a <see cref="BetaCostReportTokenType"/>.</summary>

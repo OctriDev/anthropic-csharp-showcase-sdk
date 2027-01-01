@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaThinkingConfigAdaptive</c> object.</summary>
 public sealed record BetaThinkingConfigAdaptive
     : SdkModel,
         IBetaFallbackConfigV2Thinking,

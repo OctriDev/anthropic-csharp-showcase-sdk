@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaResponseClearThinking20251015Edit</c> object.</summary>
 public sealed record BetaResponseClearThinking20251015Edit : SdkModel, IBetaResponseContextManagementAppliedEditsItem
 {
     /// <summary>Number of input tokens cleared by this edit.</summary>

@@ -22,16 +22,12 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(BetaThinkingDroppedInputTransformationReasonJsonConverter))]
 public readonly record struct BetaThinkingDroppedInputTransformationReason(string Value)
 {
-    /// <summary>The value <c>model_binding_mismatch</c>.</summary>
     public static BetaThinkingDroppedInputTransformationReason ModelBindingMismatch { get; } = new("model_binding_mismatch");
 
-    /// <summary>The value <c>prefix_binding_mismatch</c>.</summary>
     public static BetaThinkingDroppedInputTransformationReason PrefixBindingMismatch { get; } = new("prefix_binding_mismatch");
 
-    /// <summary>The value <c>organization_binding_mismatch</c>.</summary>
     public static BetaThinkingDroppedInputTransformationReason OrganizationBindingMismatch { get; } = new("organization_binding_mismatch");
 
-    /// <summary>The value <c>end_user_binding_mismatch</c>.</summary>
     public static BetaThinkingDroppedInputTransformationReason EndUserBindingMismatch { get; } = new("end_user_binding_mismatch");
 
     /// <summary>Converts a string to a <see cref="BetaThinkingDroppedInputTransformationReason"/>.</summary>

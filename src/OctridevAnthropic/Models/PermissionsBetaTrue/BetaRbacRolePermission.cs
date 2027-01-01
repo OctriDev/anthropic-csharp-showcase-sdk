@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaRbacRolePermission</c> object.</summary>
 public sealed record BetaRbacRolePermission : SdkModel
 {
     /// <summary>

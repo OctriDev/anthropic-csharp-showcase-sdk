@@ -3,26 +3,21 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaRequestServerToolUseBlock</c> object.</summary>
 public sealed record BetaRequestServerToolUseBlock : SdkModel, IBetaInputContentBlock, IClearable
 {
     /// <summary>Create a cache control breakpoint at this content block.</summary>
     [JsonPropertyName("cache_control")]
     public BetaCacheControlEphemeral? CacheControl { get; init; }
 
-    /// <summary>The <c>caller</c> field.</summary>
     [JsonPropertyName("caller")]
     public IBetaRequestServerToolUseBlockCaller? Caller { get; init; }
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public required string Id { get; init; }
 
-    /// <summary>The <c>input</c> field.</summary>
     [JsonPropertyName("input")]
     public required IReadOnlyDictionary<string, JsonNode?> Input { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public required BetaRequestServerToolUseBlockName Name { get; init; }
 

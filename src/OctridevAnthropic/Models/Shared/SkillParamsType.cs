@@ -12,10 +12,8 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(SkillParamsTypeJsonConverter))]
 public readonly record struct SkillParamsType(string Value)
 {
-    /// <summary>The value <c>anthropic</c>.</summary>
     public static SkillParamsType Anthropic { get; } = new("anthropic");
 
-    /// <summary>The value <c>custom</c>.</summary>
     public static SkillParamsType Custom { get; } = new("custom");
 
     /// <summary>Converts a string to a <see cref="SkillParamsType"/>.</summary>

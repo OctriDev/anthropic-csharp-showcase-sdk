@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaDeleteMessageBatchResponse</c> object.</summary>
 public sealed record BetaDeleteMessageBatchResponse : SdkModel
 {
     /// <summary>ID of the Message Batch.</summary>
