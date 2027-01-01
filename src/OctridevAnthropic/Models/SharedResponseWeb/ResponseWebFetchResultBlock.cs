@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>ResponseWebFetchResultBlock</c> object.</summary>
 public sealed record ResponseWebFetchResultBlock : SdkModel, IResponseWebFetchToolResultBlockContent
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>
@@ -20,7 +19,6 @@ public sealed record ResponseWebFetchResultBlock : SdkModel, IResponseWebFetchTo
         Url = null!;
     }
 
-    /// <summary>The <c>content</c> field.</summary>
     [JsonPropertyName("content")]
     [JsonRequired]
     public required ResponseDocumentBlock Content { get; init; }

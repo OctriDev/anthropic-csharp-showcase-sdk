@@ -3,21 +3,17 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaResponseMcpToolResultBlock</c> object.</summary>
 public sealed record BetaResponseMcpToolResultBlock
     : SdkModel,
         IBetaContentBlock,
         IBetaContentBlockStartEventContentBlock
 {
-    /// <summary>The <c>content</c> field.</summary>
     [JsonPropertyName("content")]
     public required BetaResponseMcpToolResultBlockContent Content { get; init; }
 
-    /// <summary>The <c>is_error</c> field.</summary>
     [JsonPropertyName("is_error")]
     public required bool IsError { get; init; }
 
-    /// <summary>The <c>tool_use_id</c> field.</summary>
     [JsonPropertyName("tool_use_id")]
     public required string ToolUseId { get; init; }
 

@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaOrganizationTunnelToken</c> object.</summary>
 public sealed record BetaOrganizationTunnelToken : SdkModel
 {
     /// <summary>Stable identifier for the current token value. Changes when the token is rotated.</summary>

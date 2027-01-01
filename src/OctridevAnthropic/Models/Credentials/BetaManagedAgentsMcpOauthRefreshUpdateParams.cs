@@ -14,7 +14,6 @@ public sealed record BetaManagedAgentsMcpOauthRefreshUpdateParams : SdkModel, IC
     [JsonPropertyName("scope")]
     public string? Scope { get; init; }
 
-    /// <summary>The <c>token_endpoint_auth</c> field.</summary>
     [JsonPropertyName("token_endpoint_auth")]
     public IBetaManagedAgentsMcpOauthRefreshUpdateParamsTokenEndpointAuth? TokenEndpointAuth { get; init; }
 

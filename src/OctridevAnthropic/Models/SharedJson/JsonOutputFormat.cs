@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>JsonOutputFormat</c> object.</summary>
 public sealed record JsonOutputFormat : SdkModel
 {
     /// <summary>The JSON schema of the format</summary>

@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>ErrorResponse</c> object.</summary>
 public sealed record ErrorResponse : SdkModel
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>
@@ -19,12 +18,10 @@ public sealed record ErrorResponse : SdkModel
         Error = null!;
     }
 
-    /// <summary>The <c>error</c> field.</summary>
     [JsonPropertyName("error")]
     [JsonRequired]
     public required IErrorResponseError Error { get; init; }
 
-    /// <summary>The <c>request_id</c> field.</summary>
     [JsonPropertyName("request_id")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required string? RequestId { get; init; }

@@ -22,6 +22,5 @@ public sealed record HeartbeatBetaEnvironmentsWorkRequest
     /// </summary>
     public IReadOnlyList<string>? AnthropicBeta { get; init; }
 
-    /// <summary>The <c>authorization</c> field.</summary>
     public string? Authorization { get; init; }
 }

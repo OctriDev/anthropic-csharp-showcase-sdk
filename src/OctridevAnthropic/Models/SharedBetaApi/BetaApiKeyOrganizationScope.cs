@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaApiKeyOrganizationScope</c> object.</summary>
 public sealed record BetaApiKeyOrganizationScope : SdkModel, IBetaApiKeyScope
 {
     /// <summary>

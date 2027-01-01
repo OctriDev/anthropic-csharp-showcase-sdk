@@ -3,17 +3,14 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>RequestTextEditorCodeExecutionToolResultError</c> object.</summary>
 public sealed record RequestTextEditorCodeExecutionToolResultError
     : SdkModel,
         IRequestTextEditorCodeExecutionToolResultBlockContent,
         IClearable
 {
-    /// <summary>The <c>error_code</c> field.</summary>
     [JsonPropertyName("error_code")]
     public required TextEditorCodeExecutionToolResultErrorCode ErrorCode { get; init; }
 
-    /// <summary>The <c>error_message</c> field.</summary>
     [JsonPropertyName("error_message")]
     public string? ErrorMessage { get; init; }
 

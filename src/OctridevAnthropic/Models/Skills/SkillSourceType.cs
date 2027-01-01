@@ -23,16 +23,12 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(SkillSourceTypeJsonConverter))]
 public readonly record struct SkillSourceType(string Value)
 {
-    /// <summary>The value <c>custom</c>.</summary>
     public static SkillSourceType Custom { get; } = new("custom");
 
-    /// <summary>The value <c>anthropic</c>.</summary>
     public static SkillSourceType Anthropic { get; } = new("anthropic");
 
-    /// <summary>The value <c>anthropic_example</c>.</summary>
     public static SkillSourceType AnthropicExample { get; } = new("anthropic_example");
 
-    /// <summary>The value <c>plugin</c>.</summary>
     public static SkillSourceType Plugin { get; } = new("plugin");
 
     /// <summary>Converts a string to a <see cref="SkillSourceType"/>.</summary>

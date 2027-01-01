@@ -12,10 +12,8 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(BetaManagedAgentsMountModeJsonConverter))]
 public readonly record struct BetaManagedAgentsMountMode(string Value)
 {
-    /// <summary>The value <c>read_write</c>.</summary>
     public static BetaManagedAgentsMountMode ReadWrite { get; } = new("read_write");
 
-    /// <summary>The value <c>read_only</c>.</summary>
     public static BetaManagedAgentsMountMode ReadOnly { get; } = new("read_only");
 
     /// <summary>Converts a string to a <see cref="BetaManagedAgentsMountMode"/>.</summary>

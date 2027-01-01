@@ -17,10 +17,8 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(WebFetchTool20260318ResponseInclusionJsonConverter))]
 public readonly record struct WebFetchTool20260318ResponseInclusion(string Value)
 {
-    /// <summary>The value <c>full</c>.</summary>
     public static WebFetchTool20260318ResponseInclusion Full { get; } = new("full");
 
-    /// <summary>The value <c>excluded</c>.</summary>
     public static WebFetchTool20260318ResponseInclusion Excluded { get; } = new("excluded");
 
     /// <summary>Converts a string to a <see cref="WebFetchTool20260318ResponseInclusion"/>.</summary>

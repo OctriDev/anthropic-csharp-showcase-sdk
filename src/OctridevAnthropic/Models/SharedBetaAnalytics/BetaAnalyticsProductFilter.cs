@@ -14,25 +14,18 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(BetaAnalyticsProductFilterJsonConverter))]
 public readonly record struct BetaAnalyticsProductFilter(string Value)
 {
-    /// <summary>The value <c>chat</c>.</summary>
     public static BetaAnalyticsProductFilter Chat { get; } = new("chat");
 
-    /// <summary>The value <c>claude-tag</c>.</summary>
     public static BetaAnalyticsProductFilter ClaudeTag { get; } = new("claude-tag");
 
-    /// <summary>The value <c>claude_code</c>.</summary>
     public static BetaAnalyticsProductFilter ClaudeCode { get; } = new("claude_code");
 
-    /// <summary>The value <c>claude_design</c>.</summary>
     public static BetaAnalyticsProductFilter ClaudeDesign { get; } = new("claude_design");
 
-    /// <summary>The value <c>claude_in_chrome</c>.</summary>
     public static BetaAnalyticsProductFilter ClaudeInChrome { get; } = new("claude_in_chrome");
 
-    /// <summary>The value <c>cowork</c>.</summary>
     public static BetaAnalyticsProductFilter Cowork { get; } = new("cowork");
 
-    /// <summary>The value <c>office_agent</c>.</summary>
     public static BetaAnalyticsProductFilter OfficeAgent { get; } = new("office_agent");
 
     /// <summary>Converts a string to a <see cref="BetaAnalyticsProductFilter"/>.</summary>

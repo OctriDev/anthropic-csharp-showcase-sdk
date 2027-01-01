@@ -3,18 +3,14 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaRequestMcpServerUrlDefinition</c> object.</summary>
 public sealed record BetaRequestMcpServerUrlDefinition : SdkModel, IClearable
 {
-    /// <summary>The <c>authorization_token</c> field.</summary>
     [JsonPropertyName("authorization_token")]
     public string? AuthorizationToken { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public required string Name { get; init; }
 
-    /// <summary>The <c>tool_configuration</c> field.</summary>
     [JsonPropertyName("tool_configuration")]
     public BetaRequestMcpServerToolConfiguration? ToolConfiguration { get; init; }
 
@@ -22,7 +18,6 @@ public sealed record BetaRequestMcpServerUrlDefinition : SdkModel, IClearable
     [JsonPropertyName("type")]
     public string Type { get; } = "url";
 
-    /// <summary>The <c>url</c> field.</summary>
     [JsonPropertyName("url")]
     public required string Url { get; init; }
 

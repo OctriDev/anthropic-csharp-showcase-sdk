@@ -21,7 +21,6 @@ public sealed record BetaManagedAgentsMcpOauthCreateParams
     [JsonPropertyName("access_token")]
     public required string AccessToken { get; init; }
 
-    /// <summary>The <c>expires_at</c> field.</summary>
     [JsonPropertyName("expires_at")]
     public DateTimeOffset? ExpiresAt { get; init; }
 

@@ -12,19 +12,14 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(BetaDreamStatusJsonConverter))]
 public readonly record struct BetaDreamStatus(string Value)
 {
-    /// <summary>The value <c>pending</c>.</summary>
     public static BetaDreamStatus Pending { get; } = new("pending");
 
-    /// <summary>The value <c>running</c>.</summary>
     public static BetaDreamStatus Running { get; } = new("running");
 
-    /// <summary>The value <c>completed</c>.</summary>
     public static BetaDreamStatus Completed { get; } = new("completed");
 
-    /// <summary>The value <c>failed</c>.</summary>
     public static BetaDreamStatus Failed { get; } = new("failed");
 
-    /// <summary>The value <c>canceled</c>.</summary>
     public static BetaDreamStatus Canceled { get; } = new("canceled");
 
     /// <summary>Converts a string to a <see cref="BetaDreamStatus"/>.</summary>

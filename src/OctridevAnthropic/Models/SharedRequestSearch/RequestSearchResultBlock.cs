@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>RequestSearchResultBlock</c> object.</summary>
 public sealed record RequestSearchResultBlock
     : SdkModel,
         IRequestToolResultBlockContentItem,
@@ -14,19 +13,15 @@ public sealed record RequestSearchResultBlock
     [JsonPropertyName("cache_control")]
     public CacheControlEphemeral? CacheControl { get; init; }
 
-    /// <summary>The <c>citations</c> field.</summary>
     [JsonPropertyName("citations")]
     public RequestCitationsConfig? Citations { get; init; }
 
-    /// <summary>The <c>content</c> field.</summary>
     [JsonPropertyName("content")]
     public required IReadOnlyList<RequestTextBlock> Content { get; init; }
 
-    /// <summary>The <c>source</c> field.</summary>
     [JsonPropertyName("source")]
     public required string Source { get; init; }
 
-    /// <summary>The <c>title</c> field.</summary>
     [JsonPropertyName("title")]
     public required string Title { get; init; }
 

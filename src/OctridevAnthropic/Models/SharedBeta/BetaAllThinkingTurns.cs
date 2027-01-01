@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaAllThinkingTurns</c> object.</summary>
 public sealed record BetaAllThinkingTurns : SdkModel
 {
     /// <summary>Always <c>all</c>.</summary>

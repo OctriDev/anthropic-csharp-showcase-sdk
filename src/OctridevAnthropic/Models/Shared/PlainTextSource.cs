@@ -3,10 +3,8 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>PlainTextSource</c> object.</summary>
 public sealed record PlainTextSource : SdkModel, IRequestDocumentBlockSource, IResponseDocumentBlockSource
 {
-    /// <summary>The <c>data</c> field.</summary>
     [JsonPropertyName("data")]
     public required string Data { get; init; }
 

@@ -3,24 +3,19 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaRequestBashCodeExecutionResultBlock</c> object.</summary>
 public sealed record BetaRequestBashCodeExecutionResultBlock
     : SdkModel,
         IBetaRequestBashCodeExecutionToolResultBlockContent
 {
-    /// <summary>The <c>content</c> field.</summary>
     [JsonPropertyName("content")]
     public required IReadOnlyList<BetaRequestBashCodeExecutionOutputBlock> Content { get; init; }
 
-    /// <summary>The <c>return_code</c> field.</summary>
     [JsonPropertyName("return_code")]
     public required long ReturnCode { get; init; }
 
-    /// <summary>The <c>stderr</c> field.</summary>
     [JsonPropertyName("stderr")]
     public required string Stderr { get; init; }
 
-    /// <summary>The <c>stdout</c> field.</summary>
     [JsonPropertyName("stdout")]
     public required string Stdout { get; init; }
 

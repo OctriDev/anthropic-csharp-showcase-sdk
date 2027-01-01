@@ -3,10 +3,8 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaApiError</c> object.</summary>
 public sealed record BetaApiError : SdkModel, IBetaErrorResponseError, IBetaManagedAgentsError, IBetaDreamingError
 {
-    /// <summary>The <c>message</c> field.</summary>
     [JsonPropertyName("message")]
     public required string Message { get; init; }
 

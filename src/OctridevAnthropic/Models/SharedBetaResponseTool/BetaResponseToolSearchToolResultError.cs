@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaResponseToolSearchToolResultError</c> object.</summary>
 public sealed record BetaResponseToolSearchToolResultError : SdkModel, IBetaResponseToolSearchToolResultBlockContent
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>
@@ -18,12 +17,10 @@ public sealed record BetaResponseToolSearchToolResultError : SdkModel, IBetaResp
         ErrorMessage = errorMessage;
     }
 
-    /// <summary>The <c>error_code</c> field.</summary>
     [JsonPropertyName("error_code")]
     [JsonRequired]
     public required BetaToolSearchToolResultErrorCode ErrorCode { get; init; }
 
-    /// <summary>The <c>error_message</c> field.</summary>
     [JsonPropertyName("error_message")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required string? ErrorMessage { get; init; }

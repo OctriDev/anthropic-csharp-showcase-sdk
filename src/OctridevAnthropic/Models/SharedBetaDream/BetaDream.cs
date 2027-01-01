@@ -43,17 +43,14 @@ public sealed record BetaDream : SdkModel
     [JsonRequired]
     public string Type { get; init; } = "dream";
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     [JsonRequired]
     public required string Id { get; init; }
 
-    /// <summary>The <c>inputs</c> field.</summary>
     [JsonPropertyName("inputs")]
     [JsonRequired]
     public required IReadOnlyList<IBetaDreamInput> Inputs { get; init; }
 
-    /// <summary>The <c>outputs</c> field.</summary>
     [JsonPropertyName("outputs")]
     [JsonRequired]
     public required IReadOnlyList<BetaDreamMemoryStoreOutput> Outputs { get; init; }
@@ -68,17 +65,14 @@ public sealed record BetaDream : SdkModel
     [JsonRequired]
     public required DateTimeOffset CreatedAt { get; init; }
 
-    /// <summary>The <c>ended_at</c> field.</summary>
     [JsonPropertyName("ended_at")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required DateTimeOffset? EndedAt { get; init; }
 
-    /// <summary>The <c>archived_at</c> field.</summary>
     [JsonPropertyName("archived_at")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required DateTimeOffset? ArchivedAt { get; init; }
 
-    /// <summary>The <c>error</c> field.</summary>
     [JsonPropertyName("error")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required BetaDreamError? Error { get; init; }
@@ -91,12 +85,10 @@ public sealed record BetaDream : SdkModel
     [JsonRequired]
     public required BetaDreamModelConfig Model { get; init; }
 
-    /// <summary>The <c>instructions</c> field.</summary>
     [JsonPropertyName("instructions")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required string? Instructions { get; init; }
 
-    /// <summary>The <c>session_id</c> field.</summary>
     [JsonPropertyName("session_id")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required string? SessionId { get; init; }
@@ -106,7 +98,6 @@ public sealed record BetaDream : SdkModel
     [JsonRequired]
     public required BetaDreamUsage Usage { get; init; }
 
-    /// <summary>The <c>output_behavior</c> field.</summary>
     [JsonPropertyName("output_behavior")]
     [JsonRequired]
     public required IBetaOutputBehavior OutputBehavior { get; init; }

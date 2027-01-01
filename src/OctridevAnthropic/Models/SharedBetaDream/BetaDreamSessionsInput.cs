@@ -11,7 +11,6 @@ public sealed record BetaDreamSessionsInput : SdkModel, IBetaDreamInput
     [JsonRequired]
     public string Type { get; init; } = "sessions";
 
-    /// <summary>The <c>session_ids</c> field.</summary>
     [JsonPropertyName("session_ids")]
     public required IReadOnlyList<string> SessionIds { get; init; }
 }

@@ -12,10 +12,8 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(RetrieveBetaOrganizationsAnalyticsUserCostReportSpeedJsonConverter))]
 public readonly record struct RetrieveBetaOrganizationsAnalyticsUserCostReportSpeed(string Value)
 {
-    /// <summary>The value <c>fast</c>.</summary>
     public static RetrieveBetaOrganizationsAnalyticsUserCostReportSpeed Fast { get; } = new("fast");
 
-    /// <summary>The value <c>standard</c>.</summary>
     public static RetrieveBetaOrganizationsAnalyticsUserCostReportSpeed Standard { get; } = new("standard");
 
     /// <summary>Converts a string to a <see cref="RetrieveBetaOrganizationsAnalyticsUserCostReportSpeed"/>.</summary>

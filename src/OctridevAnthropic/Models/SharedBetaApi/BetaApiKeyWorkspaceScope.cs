@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaApiKeyWorkspaceScope</c> object.</summary>
 public sealed record BetaApiKeyWorkspaceScope : SdkModel, IBetaApiKeyScope
 {
     /// <summary>Scope type. Always <c>"workspace"</c>: the API key belongs to one Workspace.</summary>

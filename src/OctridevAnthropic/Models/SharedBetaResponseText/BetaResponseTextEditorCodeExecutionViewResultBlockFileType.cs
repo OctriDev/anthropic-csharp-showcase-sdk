@@ -12,13 +12,10 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(BetaResponseTextEditorCodeExecutionViewResultBlockFileTypeJsonConverter))]
 public readonly record struct BetaResponseTextEditorCodeExecutionViewResultBlockFileType(string Value)
 {
-    /// <summary>The value <c>text</c>.</summary>
     public static BetaResponseTextEditorCodeExecutionViewResultBlockFileType Text { get; } = new("text");
 
-    /// <summary>The value <c>image</c>.</summary>
     public static BetaResponseTextEditorCodeExecutionViewResultBlockFileType Image { get; } = new("image");
 
-    /// <summary>The value <c>pdf</c>.</summary>
     public static BetaResponseTextEditorCodeExecutionViewResultBlockFileType Pdf { get; } = new("pdf");
 
     /// <summary>

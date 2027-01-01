@@ -16,22 +16,16 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(BetaWorkspaceRateLimitGroupTypeJsonConverter))]
 public readonly record struct BetaWorkspaceRateLimitGroupType(string Value)
 {
-    /// <summary>The value <c>batch</c>.</summary>
     public static BetaWorkspaceRateLimitGroupType Batch { get; } = new("batch");
 
-    /// <summary>The value <c>files</c>.</summary>
     public static BetaWorkspaceRateLimitGroupType Files { get; } = new("files");
 
-    /// <summary>The value <c>model_group</c>.</summary>
     public static BetaWorkspaceRateLimitGroupType ModelGroup { get; } = new("model_group");
 
-    /// <summary>The value <c>skills</c>.</summary>
     public static BetaWorkspaceRateLimitGroupType Skills { get; } = new("skills");
 
-    /// <summary>The value <c>token_count</c>.</summary>
     public static BetaWorkspaceRateLimitGroupType TokenCount { get; } = new("token_count");
 
-    /// <summary>The value <c>web_search</c>.</summary>
     public static BetaWorkspaceRateLimitGroupType WebSearch { get; } = new("web_search");
 
     /// <summary>Converts a string to a <see cref="BetaWorkspaceRateLimitGroupType"/>.</summary>

@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>CreateMessageParams</c> object.</summary>
 public sealed record CreateMessageParams : SdkModel, IClearable
 {
     /// <summary>

@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaDeletedSkillVersion</c> object.</summary>
 public sealed record BetaDeletedSkillVersion : SdkModel
 {
     /// <summary>

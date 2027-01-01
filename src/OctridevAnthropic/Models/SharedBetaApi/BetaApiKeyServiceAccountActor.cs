@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaApiKeyServiceAccountActor</c> object.</summary>
 public sealed record BetaApiKeyServiceAccountActor : SdkModel, IBetaApiKeyPrincipal
 {
     /// <summary>ID of the Service Account the API key acts as.</summary>

@@ -12,10 +12,8 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(BetaManagedAgentsUserToolConfirmationResultJsonConverter))]
 public readonly record struct BetaManagedAgentsUserToolConfirmationResult(string Value)
 {
-    /// <summary>The value <c>allow</c>.</summary>
     public static BetaManagedAgentsUserToolConfirmationResult Allow { get; } = new("allow");
 
-    /// <summary>The value <c>deny</c>.</summary>
     public static BetaManagedAgentsUserToolConfirmationResult Deny { get; } = new("deny");
 
     /// <summary>Converts a string to a <see cref="BetaManagedAgentsUserToolConfirmationResult"/>.</summary>

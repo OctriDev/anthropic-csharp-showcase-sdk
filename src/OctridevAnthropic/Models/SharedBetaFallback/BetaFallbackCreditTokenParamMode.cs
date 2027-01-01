@@ -18,10 +18,8 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(BetaFallbackCreditTokenParamModeJsonConverter))]
 public readonly record struct BetaFallbackCreditTokenParamMode(string Value)
 {
-    /// <summary>The value <c>strict</c>.</summary>
     public static BetaFallbackCreditTokenParamMode Strict { get; } = new("strict");
 
-    /// <summary>The value <c>best_effort</c>.</summary>
     public static BetaFallbackCreditTokenParamMode BestEffort { get; } = new("best_effort");
 
     /// <summary>Converts a string to a <see cref="BetaFallbackCreditTokenParamMode"/>.</summary>

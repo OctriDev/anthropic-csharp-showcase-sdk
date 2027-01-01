@@ -18,19 +18,15 @@ public sealed record CreateBetaDreamsRequest : IClearable
     [JsonIgnore]
     public string? AnthropicWorkspaceId { get; init; }
 
-    /// <summary>The <c>inputs</c> field.</summary>
     [JsonPropertyName("inputs")]
     public required IReadOnlyList<IBetaDreamInput> Inputs { get; init; }
 
-    /// <summary>The <c>model</c> field.</summary>
     [JsonPropertyName("model")]
     public required BetaDreamModelParams Model { get; init; }
 
-    /// <summary>The <c>instructions</c> field.</summary>
     [JsonPropertyName("instructions")]
     public string? Instructions { get; init; }
 
-    /// <summary>The <c>output_behavior</c> field.</summary>
     [JsonPropertyName("output_behavior")]
     public IBetaOutputBehavior? OutputBehavior { get; init; }
 

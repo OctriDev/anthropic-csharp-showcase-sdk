@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>ResponseTextBlock</c> object.</summary>
 public sealed record ResponseTextBlock : SdkModel, IContentBlock, IContentBlockStartEventContentBlock
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>
@@ -31,7 +30,6 @@ public sealed record ResponseTextBlock : SdkModel, IContentBlock, IContentBlockS
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required IReadOnlyList<IResponseTextBlockCitationsItem>? Citations { get; init; }
 
-    /// <summary>The <c>text</c> field.</summary>
     [JsonPropertyName("text")]
     [JsonRequired]
     public required string Text { get; init; }

@@ -6,11 +6,9 @@ namespace OctridevAnthropic;
 /// <summary>Failure detail for a Dream whose <c>status</c> is <c>failed</c>.</summary>
 public sealed record BetaDreamError : SdkModel
 {
-    /// <summary>The <c>type</c> field.</summary>
     [JsonPropertyName("type")]
     public required string Type { get; init; }
 
-    /// <summary>The <c>message</c> field.</summary>
     [JsonPropertyName("message")]
     public required string Message { get; init; }
 }

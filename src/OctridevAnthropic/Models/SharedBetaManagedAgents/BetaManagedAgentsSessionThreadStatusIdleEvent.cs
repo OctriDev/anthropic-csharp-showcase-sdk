@@ -34,7 +34,6 @@ public sealed record BetaManagedAgentsSessionThreadStatusIdleEvent
     [JsonPropertyName("agent_name")]
     public required string AgentName { get; init; }
 
-    /// <summary>The <c>stop_reason</c> field.</summary>
     [JsonPropertyName("stop_reason")]
     public required IBetaManagedAgentsSessionThreadStatusIdleEventStopReason StopReason { get; init; }
 }

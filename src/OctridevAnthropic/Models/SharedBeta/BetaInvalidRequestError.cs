@@ -3,14 +3,12 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaInvalidRequestError</c> object.</summary>
 public sealed record BetaInvalidRequestError
     : SdkModel,
         IBetaErrorResponseError,
         IBetaManagedAgentsError,
         IBetaDreamingError
 {
-    /// <summary>The <c>message</c> field.</summary>
     [JsonPropertyName("message")]
     public required string Message { get; init; }
 

@@ -3,22 +3,18 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaRequestMcpToolUseBlock</c> object.</summary>
 public sealed record BetaRequestMcpToolUseBlock : SdkModel, IBetaInputContentBlock, IClearable
 {
     /// <summary>Create a cache control breakpoint at this content block.</summary>
     [JsonPropertyName("cache_control")]
     public BetaCacheControlEphemeral? CacheControl { get; init; }
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public required string Id { get; init; }
 
-    /// <summary>The <c>input</c> field.</summary>
     [JsonPropertyName("input")]
     public required IReadOnlyDictionary<string, JsonNode?> Input { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public required string Name { get; init; }
 

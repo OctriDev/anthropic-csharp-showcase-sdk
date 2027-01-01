@@ -19,19 +19,14 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(BetaCreateInviteParamsRoleJsonConverter))]
 public readonly record struct BetaCreateInviteParamsRole(string Value)
 {
-    /// <summary>The value <c>billing</c>.</summary>
     public static BetaCreateInviteParamsRole Billing { get; } = new("billing");
 
-    /// <summary>The value <c>claude_code_user</c>.</summary>
     public static BetaCreateInviteParamsRole ClaudeCodeUser { get; } = new("claude_code_user");
 
-    /// <summary>The value <c>developer</c>.</summary>
     public static BetaCreateInviteParamsRole Developer { get; } = new("developer");
 
-    /// <summary>The value <c>managed</c>.</summary>
     public static BetaCreateInviteParamsRole Managed { get; } = new("managed");
 
-    /// <summary>The value <c>user</c>.</summary>
     public static BetaCreateInviteParamsRole User { get; } = new("user");
 
     /// <summary>Converts a string to a <see cref="BetaCreateInviteParamsRole"/>.</summary>

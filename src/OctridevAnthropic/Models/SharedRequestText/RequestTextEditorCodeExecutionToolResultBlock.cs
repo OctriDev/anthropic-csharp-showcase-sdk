@@ -3,18 +3,15 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>RequestTextEditorCodeExecutionToolResultBlock</c> object.</summary>
 public sealed record RequestTextEditorCodeExecutionToolResultBlock : SdkModel, IInputContentBlock, IClearable
 {
     /// <summary>Create a cache control breakpoint at this content block.</summary>
     [JsonPropertyName("cache_control")]
     public CacheControlEphemeral? CacheControl { get; init; }
 
-    /// <summary>The <c>content</c> field.</summary>
     [JsonPropertyName("content")]
     public required IRequestTextEditorCodeExecutionToolResultBlockContent Content { get; init; }
 
-    /// <summary>The <c>tool_use_id</c> field.</summary>
     [JsonPropertyName("tool_use_id")]
     public required string ToolUseId { get; init; }
 

@@ -12,10 +12,8 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(BetaToolSearchToolBm2520251119TypeJsonConverter))]
 public readonly record struct BetaToolSearchToolBm2520251119Type(string Value)
 {
-    /// <summary>The value <c>tool_search_tool_bm25_20251119</c>.</summary>
     public static BetaToolSearchToolBm2520251119Type ToolSearchToolBm2520251119 { get; } = new("tool_search_tool_bm25_20251119");
 
-    /// <summary>The value <c>tool_search_tool_bm25</c>.</summary>
     public static BetaToolSearchToolBm2520251119Type ToolSearchToolBm25 { get; } = new("tool_search_tool_bm25");
 
     /// <summary>Converts a string to a <see cref="BetaToolSearchToolBm2520251119Type"/>.</summary>

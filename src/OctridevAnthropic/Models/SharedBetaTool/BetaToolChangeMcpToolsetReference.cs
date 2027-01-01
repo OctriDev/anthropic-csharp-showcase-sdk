@@ -9,7 +9,6 @@ public sealed record BetaToolChangeMcpToolsetReference
         IBetaRequestToolAdditionBlockTool,
         IBetaRequestToolRemovalBlockTool
 {
-    /// <summary>The <c>server_name</c> field.</summary>
     [JsonPropertyName("server_name")]
     public required string ServerName { get; init; }
 

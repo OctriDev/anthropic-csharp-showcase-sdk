@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>beta.organizations.workspaces</c> operations of the API.</summary>
 /// <remarks>Reached through <see cref="AnthropicClient"/>, and safe to share between threads.</remarks>
 public class BetaOrganizationsWorkspacesClient
 {
@@ -67,7 +66,6 @@ public class BetaOrganizationsWorkspacesClient
     /// fields remain unchanged. Use <c>name</c>, <c>display_color</c>, <c>tags</c>, <c>data_residency</c>, or
     /// <c>external_key_id</c> as needed.
     /// </summary>
-    /// <param name="workspaceId">The <c>workspace_id</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -162,7 +160,6 @@ public class BetaOrganizationsWorkspacesClient
     /// Archives a workspace in the organization. Use <c>workspace_id</c> to identify the workspace to archive. The
     /// response returns the workspace object with its archive state.
     /// </summary>
-    /// <param name="workspaceId">The <c>workspace_id</c> in the path.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
     /// <returns>The <see cref="BetaWorkspace"/>.</returns>

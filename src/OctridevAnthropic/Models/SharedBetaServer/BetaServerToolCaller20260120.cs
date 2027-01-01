@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaServerToolCaller20260120</c> object.</summary>
 public sealed record BetaServerToolCaller20260120
     : SdkModel,
         IBetaRequestToolUseBlockCaller,
@@ -15,7 +14,6 @@ public sealed record BetaServerToolCaller20260120
         IBetaResponseWebSearchToolResultBlockCaller,
         IBetaResponseWebFetchToolResultBlockCaller
 {
-    /// <summary>The <c>tool_id</c> field.</summary>
     [JsonPropertyName("tool_id")]
     public required string ToolId { get; init; }
 

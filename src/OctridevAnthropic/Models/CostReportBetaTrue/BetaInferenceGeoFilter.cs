@@ -12,13 +12,10 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(BetaInferenceGeoFilterJsonConverter))]
 public readonly record struct BetaInferenceGeoFilter(string Value)
 {
-    /// <summary>The value <c>global</c>.</summary>
     public static BetaInferenceGeoFilter Global { get; } = new("global");
 
-    /// <summary>The value <c>not_available</c>.</summary>
     public static BetaInferenceGeoFilter NotAvailable { get; } = new("not_available");
 
-    /// <summary>The value <c>us</c>.</summary>
     public static BetaInferenceGeoFilter Us { get; } = new("us");
 
     /// <summary>Converts a string to a <see cref="BetaInferenceGeoFilter"/>.</summary>

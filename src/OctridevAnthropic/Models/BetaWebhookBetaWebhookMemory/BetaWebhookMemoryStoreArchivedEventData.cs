@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaWebhookMemoryStoreArchivedEventData</c> object.</summary>
 public sealed record BetaWebhookMemoryStoreArchivedEventData : SdkModel, IBetaWebhookEventData
 {
     /// <summary>Always <c>memory_store.archived</c>.</summary>
@@ -15,11 +14,9 @@ public sealed record BetaWebhookMemoryStoreArchivedEventData : SdkModel, IBetaWe
     [JsonPropertyName("id")]
     public required string Id { get; init; }
 
-    /// <summary>The <c>organization_id</c> field.</summary>
     [JsonPropertyName("organization_id")]
     public required string OrganizationId { get; init; }
 
-    /// <summary>The <c>workspace_id</c> field.</summary>
     [JsonPropertyName("workspace_id")]
     public required string WorkspaceId { get; init; }
 }

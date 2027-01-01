@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaClaudeCodeUsageReportItem</c> object.</summary>
 public sealed record BetaClaudeCodeUsageReportItem : SdkModel
 {
     /// <summary>The user or API key that performed the Claude Code actions.</summary>

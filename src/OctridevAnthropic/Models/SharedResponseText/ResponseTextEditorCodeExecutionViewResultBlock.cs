@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>ResponseTextEditorCodeExecutionViewResultBlock</c> object.</summary>
 public sealed record ResponseTextEditorCodeExecutionViewResultBlock
     : SdkModel,
         IResponseTextEditorCodeExecutionToolResultBlockContent
@@ -23,27 +22,22 @@ public sealed record ResponseTextEditorCodeExecutionViewResultBlock
         Content = null!;
     }
 
-    /// <summary>The <c>content</c> field.</summary>
     [JsonPropertyName("content")]
     [JsonRequired]
     public required string Content { get; init; }
 
-    /// <summary>The <c>file_type</c> field.</summary>
     [JsonPropertyName("file_type")]
     [JsonRequired]
     public required ResponseTextEditorCodeExecutionViewResultBlockFileType FileType { get; init; }
 
-    /// <summary>The <c>num_lines</c> field.</summary>
     [JsonPropertyName("num_lines")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required long? NumLines { get; init; }
 
-    /// <summary>The <c>start_line</c> field.</summary>
     [JsonPropertyName("start_line")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required long? StartLine { get; init; }
 
-    /// <summary>The <c>total_lines</c> field.</summary>
     [JsonPropertyName("total_lines")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required long? TotalLines { get; init; }

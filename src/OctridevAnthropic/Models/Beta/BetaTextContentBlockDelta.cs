@@ -3,10 +3,8 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaTextContentBlockDelta</c> object.</summary>
 public sealed record BetaTextContentBlockDelta : SdkModel, IBetaContentBlockDeltaEventDelta
 {
-    /// <summary>The <c>text</c> field.</summary>
     [JsonPropertyName("text")]
     public required string Text { get; init; }
 

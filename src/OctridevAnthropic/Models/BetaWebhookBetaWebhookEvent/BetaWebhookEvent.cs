@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaWebhookEvent</c> object.</summary>
 public sealed record BetaWebhookEvent : SdkModel
 {
     /// <summary>Object type. Always <c>event</c> for webhook payloads.</summary>
@@ -19,7 +18,6 @@ public sealed record BetaWebhookEvent : SdkModel
     [JsonPropertyName("created_at")]
     public required DateTimeOffset CreatedAt { get; init; }
 
-    /// <summary>The <c>data</c> field.</summary>
     [JsonPropertyName("data")]
     public required IBetaWebhookEventData Data { get; init; }
 }

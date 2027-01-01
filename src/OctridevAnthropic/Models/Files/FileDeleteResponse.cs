@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>FileDeleteResponse</c> object.</summary>
 public sealed record FileDeleteResponse : SdkModel
 {
     /// <summary>ID of the deleted file.</summary>

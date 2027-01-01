@@ -3,12 +3,10 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>RequestTextEditorCodeExecutionCreateResultBlock</c> object.</summary>
 public sealed record RequestTextEditorCodeExecutionCreateResultBlock
     : SdkModel,
         IRequestTextEditorCodeExecutionToolResultBlockContent
 {
-    /// <summary>The <c>is_file_update</c> field.</summary>
     [JsonPropertyName("is_file_update")]
     public required bool IsFileUpdate { get; init; }
 

@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaUser</c> object.</summary>
 public sealed record BetaUser : SdkModel
 {
     /// <summary>RFC 3339 datetime string indicating when the User joined the Organization.</summary>

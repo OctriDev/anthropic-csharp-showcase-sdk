@@ -3,14 +3,12 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaInputTokensTrigger</c> object.</summary>
 public sealed record BetaInputTokensTrigger : SdkModel, IBetaClearToolUses20250919Trigger
 {
     /// <summary>Always <c>input_tokens</c>.</summary>
     [JsonPropertyName("type")]
     public string Type { get; } = "input_tokens";
 
-    /// <summary>The <c>value</c> field.</summary>
     [JsonPropertyName("value")]
     public required long Value { get; init; }
 }

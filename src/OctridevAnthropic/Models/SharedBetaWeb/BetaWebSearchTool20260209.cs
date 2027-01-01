@@ -3,14 +3,12 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaWebSearchTool20260209</c> object.</summary>
 public sealed record BetaWebSearchTool20260209
     : SdkModel,
         IBetaCreateMessageParamsToolsItem,
         IBetaCountMessageTokensParamsToolsItem,
         IClearable
 {
-    /// <summary>The <c>allowed_callers</c> field.</summary>
     [JsonPropertyName("allowed_callers")]
     public IReadOnlyList<BetaAllowedCaller>? AllowedCallers { get; init; }
 

@@ -12,13 +12,10 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(BetaUserProfileTrustGrantStatusJsonConverter))]
 public readonly record struct BetaUserProfileTrustGrantStatus(string Value)
 {
-    /// <summary>The value <c>active</c>.</summary>
     public static BetaUserProfileTrustGrantStatus Active { get; } = new("active");
 
-    /// <summary>The value <c>pending</c>.</summary>
     public static BetaUserProfileTrustGrantStatus Pending { get; } = new("pending");
 
-    /// <summary>The value <c>rejected</c>.</summary>
     public static BetaUserProfileTrustGrantStatus Rejected { get; } = new("rejected");
 
     /// <summary>Converts a string to a <see cref="BetaUserProfileTrustGrantStatus"/>.</summary>

@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>FileListResponse</c> object.</summary>
 public sealed record FileListResponse : SdkModel
 {
     /// <summary>List of file metadata objects.</summary>

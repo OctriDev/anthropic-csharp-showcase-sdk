@@ -3,14 +3,12 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaToolSearchToolBm2520251119</c> object.</summary>
 public sealed record BetaToolSearchToolBm2520251119
     : SdkModel,
         IBetaCreateMessageParamsToolsItem,
         IBetaCountMessageTokensParamsToolsItem,
         IClearable
 {
-    /// <summary>The <c>allowed_callers</c> field.</summary>
     [JsonPropertyName("allowed_callers")]
     public IReadOnlyList<BetaAllowedCaller>? AllowedCallers { get; init; }
 
@@ -36,7 +34,6 @@ public sealed record BetaToolSearchToolBm2520251119
     [JsonPropertyName("strict")]
     public bool? Strict { get; init; }
 
-    /// <summary>The <c>type</c> field.</summary>
     [JsonPropertyName("type")]
     public required BetaToolSearchToolBm2520251119Type Type { get; init; }
 

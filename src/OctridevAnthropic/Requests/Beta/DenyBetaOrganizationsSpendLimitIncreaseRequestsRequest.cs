@@ -8,7 +8,6 @@ namespace OctridevAnthropic;
 /// </summary>
 public sealed record DenyBetaOrganizationsSpendLimitIncreaseRequestsRequest
 {
-    /// <summary>The <c>suppress_notification</c> field.</summary>
     [JsonPropertyName("suppress_notification")]
     public bool? SuppressNotification { get; init; }
 }

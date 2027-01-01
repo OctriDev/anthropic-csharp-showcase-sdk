@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaResponsePageLocationCitation</c> object.</summary>
 public sealed record BetaResponsePageLocationCitation
     : SdkModel,
         IBetaResponseTextBlockCitationsItem,
@@ -23,32 +22,26 @@ public sealed record BetaResponsePageLocationCitation
         CitedText = null!;
     }
 
-    /// <summary>The <c>cited_text</c> field.</summary>
     [JsonPropertyName("cited_text")]
     [JsonRequired]
     public required string CitedText { get; init; }
 
-    /// <summary>The <c>document_index</c> field.</summary>
     [JsonPropertyName("document_index")]
     [JsonRequired]
     public required long DocumentIndex { get; init; }
 
-    /// <summary>The <c>document_title</c> field.</summary>
     [JsonPropertyName("document_title")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required string? DocumentTitle { get; init; }
 
-    /// <summary>The <c>end_page_number</c> field.</summary>
     [JsonPropertyName("end_page_number")]
     [JsonRequired]
     public required long EndPageNumber { get; init; }
 
-    /// <summary>The <c>file_id</c> field.</summary>
     [JsonPropertyName("file_id")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required string? FileId { get; init; }
 
-    /// <summary>The <c>start_page_number</c> field.</summary>
     [JsonPropertyName("start_page_number")]
     [JsonRequired]
     public required long StartPageNumber { get; init; }

@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaAnalyticsUsageBucketedResponse</c> object.</summary>
 public sealed record BetaAnalyticsUsageBucketedResponse : SdkModel
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>

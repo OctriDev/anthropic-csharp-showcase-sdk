@@ -16,10 +16,8 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(BetaServiceAccountOrganizationRoleJsonConverter))]
 public readonly record struct BetaServiceAccountOrganizationRole(string Value)
 {
-    /// <summary>The value <c>admin</c>.</summary>
     public static BetaServiceAccountOrganizationRole Admin { get; } = new("admin");
 
-    /// <summary>The value <c>developer</c>.</summary>
     public static BetaServiceAccountOrganizationRole Developer { get; } = new("developer");
 
     /// <summary>Converts a string to a <see cref="BetaServiceAccountOrganizationRole"/>.</summary>

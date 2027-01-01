@@ -3,25 +3,20 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaResponseServerToolUseBlock</c> object.</summary>
 public sealed record BetaResponseServerToolUseBlock
     : SdkModel,
         IBetaContentBlock,
         IBetaContentBlockStartEventContentBlock
 {
-    /// <summary>The <c>caller</c> field.</summary>
     [JsonPropertyName("caller")]
     public IBetaResponseServerToolUseBlockCaller? Caller { get; init; }
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public required string Id { get; init; }
 
-    /// <summary>The <c>input</c> field.</summary>
     [JsonPropertyName("input")]
     public required IReadOnlyDictionary<string, JsonNode?> Input { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public required BetaResponseServerToolUseBlockName Name { get; init; }
 

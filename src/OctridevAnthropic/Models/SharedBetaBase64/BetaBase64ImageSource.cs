@@ -3,14 +3,11 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaBase64ImageSource</c> object.</summary>
 public sealed record BetaBase64ImageSource : SdkModel, IBetaRequestImageBlockSource
 {
-    /// <summary>The <c>data</c> field.</summary>
     [JsonPropertyName("data")]
     public required byte[] Data { get; init; }
 
-    /// <summary>The <c>media_type</c> field.</summary>
     [JsonPropertyName("media_type")]
     public required BetaBase64ImageSourceMediaType MediaType { get; init; }
 

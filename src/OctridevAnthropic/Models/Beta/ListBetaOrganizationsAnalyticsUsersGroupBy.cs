@@ -12,7 +12,6 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(ListBetaOrganizationsAnalyticsUsersGroupByJsonConverter))]
 public readonly record struct ListBetaOrganizationsAnalyticsUsersGroupBy(string Value)
 {
-    /// <summary>The value <c>rbac_group_id</c>.</summary>
     public static ListBetaOrganizationsAnalyticsUsersGroupBy RbacGroupId { get; } = new("rbac_group_id");
 
     /// <summary>Converts a string to a <see cref="ListBetaOrganizationsAnalyticsUsersGroupBy"/>.</summary>

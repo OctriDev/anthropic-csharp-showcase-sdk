@@ -3,18 +3,14 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>ResponseWebSearchToolResultBlock</c> object.</summary>
 public sealed record ResponseWebSearchToolResultBlock : SdkModel, IContentBlock, IContentBlockStartEventContentBlock
 {
-    /// <summary>The <c>caller</c> field.</summary>
     [JsonPropertyName("caller")]
     public required IResponseWebSearchToolResultBlockCaller Caller { get; init; }
 
-    /// <summary>The <c>content</c> field.</summary>
     [JsonPropertyName("content")]
     public required ResponseWebSearchToolResultBlockContent Content { get; init; }
 
-    /// <summary>The <c>tool_use_id</c> field.</summary>
     [JsonPropertyName("tool_use_id")]
     public required string ToolUseId { get; init; }
 

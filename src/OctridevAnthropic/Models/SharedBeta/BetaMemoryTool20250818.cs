@@ -3,14 +3,12 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaMemoryTool20250818</c> object.</summary>
 public sealed record BetaMemoryTool20250818
     : SdkModel,
         IBetaCreateMessageParamsToolsItem,
         IBetaCountMessageTokensParamsToolsItem,
         IClearable
 {
-    /// <summary>The <c>allowed_callers</c> field.</summary>
     [JsonPropertyName("allowed_callers")]
     public IReadOnlyList<BetaAllowedCaller>? AllowedCallers { get; init; }
 
@@ -25,7 +23,6 @@ public sealed record BetaMemoryTool20250818
     [JsonPropertyName("defer_loading")]
     public bool? DeferLoading { get; init; }
 
-    /// <summary>The <c>input_examples</c> field.</summary>
     [JsonPropertyName("input_examples")]
     public IReadOnlyList<IReadOnlyDictionary<string, JsonNode?>>? InputExamples { get; init; }
 

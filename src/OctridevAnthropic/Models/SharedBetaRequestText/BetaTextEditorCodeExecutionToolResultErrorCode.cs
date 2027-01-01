@@ -12,19 +12,14 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(BetaTextEditorCodeExecutionToolResultErrorCodeJsonConverter))]
 public readonly record struct BetaTextEditorCodeExecutionToolResultErrorCode(string Value)
 {
-    /// <summary>The value <c>invalid_tool_input</c>.</summary>
     public static BetaTextEditorCodeExecutionToolResultErrorCode InvalidToolInput { get; } = new("invalid_tool_input");
 
-    /// <summary>The value <c>unavailable</c>.</summary>
     public static BetaTextEditorCodeExecutionToolResultErrorCode Unavailable { get; } = new("unavailable");
 
-    /// <summary>The value <c>too_many_requests</c>.</summary>
     public static BetaTextEditorCodeExecutionToolResultErrorCode TooManyRequests { get; } = new("too_many_requests");
 
-    /// <summary>The value <c>execution_time_exceeded</c>.</summary>
     public static BetaTextEditorCodeExecutionToolResultErrorCode ExecutionTimeExceeded { get; } = new("execution_time_exceeded");
 
-    /// <summary>The value <c>file_not_found</c>.</summary>
     public static BetaTextEditorCodeExecutionToolResultErrorCode FileNotFound { get; } = new("file_not_found");
 
     /// <summary>Converts a string to a <see cref="BetaTextEditorCodeExecutionToolResultErrorCode"/>.</summary>

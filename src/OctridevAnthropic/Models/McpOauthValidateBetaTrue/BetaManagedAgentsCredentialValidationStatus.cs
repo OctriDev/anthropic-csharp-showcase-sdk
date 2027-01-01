@@ -12,13 +12,10 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(BetaManagedAgentsCredentialValidationStatusJsonConverter))]
 public readonly record struct BetaManagedAgentsCredentialValidationStatus(string Value)
 {
-    /// <summary>The value <c>valid</c>.</summary>
     public static BetaManagedAgentsCredentialValidationStatus Valid { get; } = new("valid");
 
-    /// <summary>The value <c>invalid</c>.</summary>
     public static BetaManagedAgentsCredentialValidationStatus Invalid { get; } = new("invalid");
 
-    /// <summary>The value <c>unknown</c>.</summary>
     public static BetaManagedAgentsCredentialValidationStatus Unknown { get; } = new("unknown");
 
     /// <summary>Converts a string to a <see cref="BetaManagedAgentsCredentialValidationStatus"/>.</summary>

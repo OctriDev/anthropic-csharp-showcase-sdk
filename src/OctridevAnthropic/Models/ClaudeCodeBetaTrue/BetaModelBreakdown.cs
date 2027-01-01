@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaModelBreakdown</c> object.</summary>
 public sealed record BetaModelBreakdown : SdkModel
 {
     /// <summary>Estimated cost for using this model</summary>

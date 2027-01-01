@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>ListSkillVersionsResponse</c> object.</summary>
 public sealed record ListSkillVersionsResponse : SdkModel
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>

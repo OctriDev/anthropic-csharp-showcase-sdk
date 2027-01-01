@@ -15,10 +15,8 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(BetaUserProfileListOrderByJsonConverter))]
 public readonly record struct BetaUserProfileListOrderBy(string Value)
 {
-    /// <summary>The value <c>created_at</c>.</summary>
     public static BetaUserProfileListOrderBy CreatedAt { get; } = new("created_at");
 
-    /// <summary>The value <c>name</c>.</summary>
     public static BetaUserProfileListOrderBy Name { get; } = new("name");
 
     /// <summary>Converts a string to a <see cref="BetaUserProfileListOrderBy"/>.</summary>

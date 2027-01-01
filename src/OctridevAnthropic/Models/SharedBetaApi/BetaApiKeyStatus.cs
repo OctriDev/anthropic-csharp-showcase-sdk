@@ -12,16 +12,12 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(BetaApiKeyStatusJsonConverter))]
 public readonly record struct BetaApiKeyStatus(string Value)
 {
-    /// <summary>The value <c>active</c>.</summary>
     public static BetaApiKeyStatus Active { get; } = new("active");
 
-    /// <summary>The value <c>archived</c>.</summary>
     public static BetaApiKeyStatus Archived { get; } = new("archived");
 
-    /// <summary>The value <c>expired</c>.</summary>
     public static BetaApiKeyStatus Expired { get; } = new("expired");
 
-    /// <summary>The value <c>inactive</c>.</summary>
     public static BetaApiKeyStatus Inactive { get; } = new("inactive");
 
     /// <summary>Converts a string to a <see cref="BetaApiKeyStatus"/>.</summary>

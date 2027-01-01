@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaServiceAccountWorkspaceMemberDeleteResponse</c> object.</summary>
 public sealed record BetaServiceAccountWorkspaceMemberDeleteResponse : SdkModel
 {
     /// <summary>

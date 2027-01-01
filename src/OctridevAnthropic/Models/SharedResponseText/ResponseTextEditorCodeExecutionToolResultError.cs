@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>ResponseTextEditorCodeExecutionToolResultError</c> object.</summary>
 public sealed record ResponseTextEditorCodeExecutionToolResultError
     : SdkModel,
         IResponseTextEditorCodeExecutionToolResultBlockContent
@@ -20,12 +19,10 @@ public sealed record ResponseTextEditorCodeExecutionToolResultError
         ErrorMessage = errorMessage;
     }
 
-    /// <summary>The <c>error_code</c> field.</summary>
     [JsonPropertyName("error_code")]
     [JsonRequired]
     public required TextEditorCodeExecutionToolResultErrorCode ErrorCode { get; init; }
 
-    /// <summary>The <c>error_message</c> field.</summary>
     [JsonPropertyName("error_message")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required string? ErrorMessage { get; init; }

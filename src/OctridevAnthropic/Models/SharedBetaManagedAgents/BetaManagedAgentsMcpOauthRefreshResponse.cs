@@ -22,7 +22,6 @@ public sealed record BetaManagedAgentsMcpOauthRefreshResponse : SdkModel
     [JsonPropertyName("scope")]
     public string? Scope { get; init; }
 
-    /// <summary>The <c>token_endpoint_auth</c> field.</summary>
     [JsonPropertyName("token_endpoint_auth")]
     public required IBetaManagedAgentsMcpOauthRefreshResponseTokenEndpointAuth TokenEndpointAuth { get; init; }
 }

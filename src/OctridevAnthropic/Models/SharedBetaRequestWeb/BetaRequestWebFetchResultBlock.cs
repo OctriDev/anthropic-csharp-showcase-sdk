@@ -3,10 +3,8 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaRequestWebFetchResultBlock</c> object.</summary>
 public sealed record BetaRequestWebFetchResultBlock : SdkModel, IBetaRequestWebFetchToolResultBlockContent, IClearable
 {
-    /// <summary>The <c>content</c> field.</summary>
     [JsonPropertyName("content")]
     public required BetaRequestDocumentBlock Content { get; init; }
 

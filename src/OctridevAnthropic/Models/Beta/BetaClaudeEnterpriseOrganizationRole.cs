@@ -12,19 +12,14 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(BetaClaudeEnterpriseOrganizationRoleJsonConverter))]
 public readonly record struct BetaClaudeEnterpriseOrganizationRole(string Value)
 {
-    /// <summary>The value <c>managed</c>.</summary>
     public static BetaClaudeEnterpriseOrganizationRole Managed { get; } = new("managed");
 
-    /// <summary>The value <c>membership_admin</c>.</summary>
     public static BetaClaudeEnterpriseOrganizationRole MembershipAdmin { get; } = new("membership_admin");
 
-    /// <summary>The value <c>owner</c>.</summary>
     public static BetaClaudeEnterpriseOrganizationRole Owner { get; } = new("owner");
 
-    /// <summary>The value <c>primary_owner</c>.</summary>
     public static BetaClaudeEnterpriseOrganizationRole PrimaryOwner { get; } = new("primary_owner");
 
-    /// <summary>The value <c>user</c>.</summary>
     public static BetaClaudeEnterpriseOrganizationRole User { get; } = new("user");
 
     /// <summary>Converts a string to a <see cref="BetaClaudeEnterpriseOrganizationRole"/>.</summary>

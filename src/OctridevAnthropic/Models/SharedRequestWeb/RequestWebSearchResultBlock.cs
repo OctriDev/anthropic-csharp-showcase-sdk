@@ -3,18 +3,14 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>RequestWebSearchResultBlock</c> object.</summary>
 public sealed record RequestWebSearchResultBlock : SdkModel, IClearable
 {
-    /// <summary>The <c>encrypted_content</c> field.</summary>
     [JsonPropertyName("encrypted_content")]
     public required string EncryptedContent { get; init; }
 
-    /// <summary>The <c>page_age</c> field.</summary>
     [JsonPropertyName("page_age")]
     public string? PageAge { get; init; }
 
-    /// <summary>The <c>title</c> field.</summary>
     [JsonPropertyName("title")]
     public required string Title { get; init; }
 
@@ -22,7 +18,6 @@ public sealed record RequestWebSearchResultBlock : SdkModel, IClearable
     [JsonPropertyName("type")]
     public string Type { get; } = "web_search_result";
 
-    /// <summary>The <c>url</c> field.</summary>
     [JsonPropertyName("url")]
     public required string Url { get; init; }
 

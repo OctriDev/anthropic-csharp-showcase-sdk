@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaRemoveFederationRuleWorkspaceResponse</c> object.</summary>
 public sealed record BetaRemoveFederationRuleWorkspaceResponse : SdkModel
 {
     /// <summary>Tagged ID of the federation rule.</summary>

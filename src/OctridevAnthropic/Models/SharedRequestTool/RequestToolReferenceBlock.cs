@@ -10,7 +10,6 @@ public sealed record RequestToolReferenceBlock : SdkModel, IRequestToolResultBlo
     [JsonPropertyName("cache_control")]
     public CacheControlEphemeral? CacheControl { get; init; }
 
-    /// <summary>The <c>tool_name</c> field.</summary>
     [JsonPropertyName("tool_name")]
     public required string ToolName { get; init; }
 

@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>FileMetadataSchema</c> object.</summary>
 public sealed record FileMetadataSchema : SdkModel
 {
     /// <summary>RFC 3339 datetime string representing when the file was created.</summary>

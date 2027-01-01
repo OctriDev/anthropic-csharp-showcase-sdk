@@ -3,17 +3,14 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>ResponseTextEditorCodeExecutionToolResultBlock</c> object.</summary>
 public sealed record ResponseTextEditorCodeExecutionToolResultBlock
     : SdkModel,
         IContentBlock,
         IContentBlockStartEventContentBlock
 {
-    /// <summary>The <c>content</c> field.</summary>
     [JsonPropertyName("content")]
     public required IResponseTextEditorCodeExecutionToolResultBlockContent Content { get; init; }
 
-    /// <summary>The <c>tool_use_id</c> field.</summary>
     [JsonPropertyName("tool_use_id")]
     public required string ToolUseId { get; init; }
 

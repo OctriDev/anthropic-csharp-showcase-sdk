@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaEnrollmentUrl</c> object.</summary>
 public sealed record BetaEnrollmentUrl : SdkModel
 {
     /// <summary>Enrollment URL to send to the end user. Valid until <c>expires_at</c>.</summary>

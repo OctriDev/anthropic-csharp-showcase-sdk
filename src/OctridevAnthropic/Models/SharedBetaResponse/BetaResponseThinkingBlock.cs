@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaResponseThinkingBlock</c> object.</summary>
 public sealed record BetaResponseThinkingBlock : SdkModel, IBetaContentBlock, IBetaContentBlockStartEventContentBlock
 {
     /// <summary>

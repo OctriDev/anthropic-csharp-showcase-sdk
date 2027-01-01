@@ -3,10 +3,8 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>ContentBlockSource</c> object.</summary>
 public sealed record ContentBlockSource : SdkModel, IRequestDocumentBlockSource
 {
-    /// <summary>The <c>content</c> field.</summary>
     [JsonPropertyName("content")]
     public required ContentBlockSourceContent Content { get; init; }
 

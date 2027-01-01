@@ -12,7 +12,6 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(BetaWorkspaceGeoJsonConverter))]
 public readonly record struct BetaWorkspaceGeo(string Value)
 {
-    /// <summary>The value <c>us</c>.</summary>
     public static BetaWorkspaceGeo Us { get; } = new("us");
 
     /// <summary>Converts a string to a <see cref="BetaWorkspaceGeo"/>.</summary>

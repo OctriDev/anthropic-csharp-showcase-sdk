@@ -17,10 +17,8 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(RequestImageTransformationsOversizedImageJsonConverter))]
 public readonly record struct RequestImageTransformationsOversizedImage(string Value)
 {
-    /// <summary>The value <c>downsize</c>.</summary>
     public static RequestImageTransformationsOversizedImage Downsize { get; } = new("downsize");
 
-    /// <summary>The value <c>error</c>.</summary>
     public static RequestImageTransformationsOversizedImage Error { get; } = new("error");
 
     /// <summary>Converts a string to a <see cref="RequestImageTransformationsOversizedImage"/>.</summary>

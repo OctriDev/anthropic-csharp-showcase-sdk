@@ -3,10 +3,8 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaOrgServiceScope</c> object.</summary>
 public sealed record BetaOrgServiceScope : SdkModel, IBetaSpendLimitScope, IBetaSpendSummarySource
 {
-    /// <summary>The <c>service</c> field.</summary>
     [JsonPropertyName("service")]
     public required string Service { get; init; }
 

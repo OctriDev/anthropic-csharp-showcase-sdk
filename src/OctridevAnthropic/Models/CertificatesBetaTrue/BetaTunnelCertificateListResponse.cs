@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaTunnelCertificateListResponse</c> object.</summary>
 public sealed record BetaTunnelCertificateListResponse : SdkModel
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>
@@ -19,7 +18,6 @@ public sealed record BetaTunnelCertificateListResponse : SdkModel
         Data = null!;
     }
 
-    /// <summary>The <c>data</c> field.</summary>
     [JsonPropertyName("data")]
     [JsonRequired]
     public required IReadOnlyList<BetaOrganizationTunnelCertificate> Data { get; init; }

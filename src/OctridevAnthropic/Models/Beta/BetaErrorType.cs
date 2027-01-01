@@ -12,31 +12,22 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(BetaErrorTypeJsonConverter))]
 public readonly record struct BetaErrorType(string Value)
 {
-    /// <summary>The value <c>invalid_request_error</c>.</summary>
     public static BetaErrorType InvalidRequestError { get; } = new("invalid_request_error");
 
-    /// <summary>The value <c>authentication_error</c>.</summary>
     public static BetaErrorType AuthenticationError { get; } = new("authentication_error");
 
-    /// <summary>The value <c>permission_error</c>.</summary>
     public static BetaErrorType PermissionError { get; } = new("permission_error");
 
-    /// <summary>The value <c>not_found_error</c>.</summary>
     public static BetaErrorType NotFoundError { get; } = new("not_found_error");
 
-    /// <summary>The value <c>rate_limit_error</c>.</summary>
     public static BetaErrorType RateLimitError { get; } = new("rate_limit_error");
 
-    /// <summary>The value <c>timeout_error</c>.</summary>
     public static BetaErrorType TimeoutError { get; } = new("timeout_error");
 
-    /// <summary>The value <c>overloaded_error</c>.</summary>
     public static BetaErrorType OverloadedError { get; } = new("overloaded_error");
 
-    /// <summary>The value <c>api_error</c>.</summary>
     public static BetaErrorType ApiError { get; } = new("api_error");
 
-    /// <summary>The value <c>billing_error</c>.</summary>
     public static BetaErrorType BillingError { get; } = new("billing_error");
 
     /// <summary>Converts a string to a <see cref="BetaErrorType"/>.</summary>

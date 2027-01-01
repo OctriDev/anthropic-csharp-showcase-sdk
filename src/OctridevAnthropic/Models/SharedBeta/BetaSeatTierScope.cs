@@ -3,10 +3,8 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaSeatTierScope</c> object.</summary>
 public sealed record BetaSeatTierScope : SdkModel, IBetaSpendLimitScope, IBetaSpendSummarySource
 {
-    /// <summary>The <c>seat_tier</c> field.</summary>
     [JsonPropertyName("seat_tier")]
     public required string SeatTier { get; init; }
 

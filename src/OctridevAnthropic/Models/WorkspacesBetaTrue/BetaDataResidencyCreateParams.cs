@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaDataResidencyCreateParams</c> object.</summary>
 public sealed record BetaDataResidencyCreateParams : SdkModel, IClearable
 {
     /// <summary>

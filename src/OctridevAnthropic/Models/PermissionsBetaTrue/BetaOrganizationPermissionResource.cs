@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaOrganizationPermissionResource</c> object.</summary>
 public sealed record BetaOrganizationPermissionResource : SdkModel, IBetaRbacRolePermissionResource
 {
     /// <summary>UUID of the organization the permission applies to.</summary>

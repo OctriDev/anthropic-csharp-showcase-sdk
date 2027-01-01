@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaCreatedBy</c> object.</summary>
 public sealed record BetaCreatedBy : SdkModel
 {
     /// <summary>ID of the actor that created the object.</summary>

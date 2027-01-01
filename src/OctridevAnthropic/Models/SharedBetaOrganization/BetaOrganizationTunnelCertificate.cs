@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaOrganizationTunnelCertificate</c> object.</summary>
 public sealed record BetaOrganizationTunnelCertificate : SdkModel
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>

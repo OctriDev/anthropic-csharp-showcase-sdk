@@ -12,16 +12,12 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(CodeExecutionToolResultErrorCodeJsonConverter))]
 public readonly record struct CodeExecutionToolResultErrorCode(string Value)
 {
-    /// <summary>The value <c>invalid_tool_input</c>.</summary>
     public static CodeExecutionToolResultErrorCode InvalidToolInput { get; } = new("invalid_tool_input");
 
-    /// <summary>The value <c>unavailable</c>.</summary>
     public static CodeExecutionToolResultErrorCode Unavailable { get; } = new("unavailable");
 
-    /// <summary>The value <c>too_many_requests</c>.</summary>
     public static CodeExecutionToolResultErrorCode TooManyRequests { get; } = new("too_many_requests");
 
-    /// <summary>The value <c>execution_time_exceeded</c>.</summary>
     public static CodeExecutionToolResultErrorCode ExecutionTimeExceeded { get; } = new("execution_time_exceeded");
 
     /// <summary>Converts a string to a <see cref="CodeExecutionToolResultErrorCode"/>.</summary>

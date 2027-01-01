@@ -6,7 +6,6 @@ namespace OctridevAnthropic;
 /// <summary>Response model for a file uploaded to the container.</summary>
 public sealed record ResponseContainerUploadBlock : SdkModel, IContentBlock, IContentBlockStartEventContentBlock
 {
-    /// <summary>The <c>file_id</c> field.</summary>
     [JsonPropertyName("file_id")]
     public required string FileId { get; init; }
 

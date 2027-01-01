@@ -20,16 +20,12 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(AllowedCallerJsonConverter))]
 public readonly record struct AllowedCaller(string Value)
 {
-    /// <summary>The value <c>direct</c>.</summary>
     public static AllowedCaller Direct { get; } = new("direct");
 
-    /// <summary>The value <c>code_execution_20250825</c>.</summary>
     public static AllowedCaller CodeExecution20250825 { get; } = new("code_execution_20250825");
 
-    /// <summary>The value <c>code_execution_20260120</c>.</summary>
     public static AllowedCaller CodeExecution20260120 { get; } = new("code_execution_20260120");
 
-    /// <summary>The value <c>code_execution_20260521</c>.</summary>
     public static AllowedCaller CodeExecution20260521 { get; } = new("code_execution_20260521");
 
     /// <summary>Converts a string to a <see cref="AllowedCaller"/>.</summary>

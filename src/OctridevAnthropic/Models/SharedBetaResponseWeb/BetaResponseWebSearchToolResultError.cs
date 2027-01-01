@@ -3,10 +3,8 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaResponseWebSearchToolResultError</c> object.</summary>
 public sealed record BetaResponseWebSearchToolResultError : SdkModel
 {
-    /// <summary>The <c>error_code</c> field.</summary>
     [JsonPropertyName("error_code")]
     public required BetaWebSearchToolResultErrorCode ErrorCode { get; init; }
 

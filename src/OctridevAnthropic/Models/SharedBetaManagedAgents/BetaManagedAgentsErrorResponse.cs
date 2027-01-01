@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaManagedAgentsErrorResponse</c> object.</summary>
 public sealed record BetaManagedAgentsErrorResponse : SdkModel
 {
     /// <summary>Always "error" for error responses</summary>
@@ -11,7 +10,6 @@ public sealed record BetaManagedAgentsErrorResponse : SdkModel
     [JsonRequired]
     public string Type { get; init; } = "error";
 
-    /// <summary>The <c>error</c> field.</summary>
     [JsonPropertyName("error")]
     public required IBetaManagedAgentsError Error { get; init; }
 }

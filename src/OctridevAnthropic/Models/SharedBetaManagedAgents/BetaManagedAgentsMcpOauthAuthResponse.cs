@@ -15,7 +15,6 @@ public sealed record BetaManagedAgentsMcpOauthAuthResponse : SdkModel, IBetaMana
     [JsonPropertyName("mcp_server_url")]
     public required string McpServerUrl { get; init; }
 
-    /// <summary>The <c>expires_at</c> field.</summary>
     [JsonPropertyName("expires_at")]
     public DateTimeOffset? ExpiresAt { get; init; }
 

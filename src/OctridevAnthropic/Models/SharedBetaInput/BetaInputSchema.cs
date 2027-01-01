@@ -3,14 +3,11 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaInputSchema</c> object.</summary>
 public sealed record BetaInputSchema : SdkModel, IClearable
 {
-    /// <summary>The <c>properties</c> field.</summary>
     [JsonPropertyName("properties")]
     public IReadOnlyDictionary<string, JsonNode?>? Properties { get; init; }
 
-    /// <summary>The <c>required</c> field.</summary>
     [JsonPropertyName("required")]
     public IReadOnlyList<string>? Required { get; init; }
 

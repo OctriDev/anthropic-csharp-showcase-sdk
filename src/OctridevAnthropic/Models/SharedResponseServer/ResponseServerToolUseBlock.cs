@@ -3,22 +3,17 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>ResponseServerToolUseBlock</c> object.</summary>
 public sealed record ResponseServerToolUseBlock : SdkModel, IContentBlock, IContentBlockStartEventContentBlock
 {
-    /// <summary>The <c>caller</c> field.</summary>
     [JsonPropertyName("caller")]
     public required IResponseServerToolUseBlockCaller Caller { get; init; }
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public required string Id { get; init; }
 
-    /// <summary>The <c>input</c> field.</summary>
     [JsonPropertyName("input")]
     public required IReadOnlyDictionary<string, JsonNode?> Input { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public required ResponseServerToolUseBlockName Name { get; init; }
 

@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>ResponseToolSearchToolResultError</c> object.</summary>
 public sealed record ResponseToolSearchToolResultError : SdkModel, IResponseToolSearchToolResultBlockContent
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>
@@ -18,12 +17,10 @@ public sealed record ResponseToolSearchToolResultError : SdkModel, IResponseTool
         ErrorMessage = errorMessage;
     }
 
-    /// <summary>The <c>error_code</c> field.</summary>
     [JsonPropertyName("error_code")]
     [JsonRequired]
     public required ToolSearchToolResultErrorCode ErrorCode { get; init; }
 
-    /// <summary>The <c>error_message</c> field.</summary>
     [JsonPropertyName("error_message")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required string? ErrorMessage { get; init; }

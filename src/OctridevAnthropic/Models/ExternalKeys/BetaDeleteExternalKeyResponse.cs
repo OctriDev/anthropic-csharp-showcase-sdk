@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaDeleteExternalKeyResponse</c> object.</summary>
 public sealed record BetaDeleteExternalKeyResponse : SdkModel
 {
     /// <summary>ID of the deleted External Key.</summary>

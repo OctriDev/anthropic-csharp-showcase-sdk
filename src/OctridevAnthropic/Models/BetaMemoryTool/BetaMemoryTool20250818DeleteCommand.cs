@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaMemoryTool20250818DeleteCommand</c> object.</summary>
 public sealed record BetaMemoryTool20250818DeleteCommand : SdkModel, IBetaMemoryTool20250818Command
 {
     /// <summary>Command type identifier</summary>

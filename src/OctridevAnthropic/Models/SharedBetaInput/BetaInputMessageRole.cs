@@ -12,13 +12,10 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(BetaInputMessageRoleJsonConverter))]
 public readonly record struct BetaInputMessageRole(string Value)
 {
-    /// <summary>The value <c>user</c>.</summary>
     public static BetaInputMessageRole User { get; } = new("user");
 
-    /// <summary>The value <c>assistant</c>.</summary>
     public static BetaInputMessageRole Assistant { get; } = new("assistant");
 
-    /// <summary>The value <c>system</c>.</summary>
     public static BetaInputMessageRole System { get; } = new("system");
 
     /// <summary>Converts a string to a <see cref="BetaInputMessageRole"/>.</summary>

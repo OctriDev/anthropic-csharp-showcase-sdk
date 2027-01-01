@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaOrganizationScope</c> object.</summary>
 public sealed record BetaOrganizationScope : SdkModel, IBetaSpendLimitScope, IBetaSpendSummarySource
 {
     /// <summary>Always <c>organization</c>.</summary>

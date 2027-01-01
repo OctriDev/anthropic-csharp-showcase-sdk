@@ -12,19 +12,14 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(BetaRefusalCategoryJsonConverter))]
 public readonly record struct BetaRefusalCategory(string Value)
 {
-    /// <summary>The value <c>cyber</c>.</summary>
     public static BetaRefusalCategory Cyber { get; } = new("cyber");
 
-    /// <summary>The value <c>bio</c>.</summary>
     public static BetaRefusalCategory Bio { get; } = new("bio");
 
-    /// <summary>The value <c>frontier_llm</c>.</summary>
     public static BetaRefusalCategory FrontierLlm { get; } = new("frontier_llm");
 
-    /// <summary>The value <c>reasoning_extraction</c>.</summary>
     public static BetaRefusalCategory ReasoningExtraction { get; } = new("reasoning_extraction");
 
-    /// <summary>The value <c>general_harms</c>.</summary>
     public static BetaRefusalCategory GeneralHarms { get; } = new("general_harms");
 
     /// <summary>Converts a string to a <see cref="BetaRefusalCategory"/>.</summary>

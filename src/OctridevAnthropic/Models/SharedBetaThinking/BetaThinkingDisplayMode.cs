@@ -12,13 +12,10 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(BetaThinkingDisplayModeJsonConverter))]
 public readonly record struct BetaThinkingDisplayMode(string Value)
 {
-    /// <summary>The value <c>summarized</c>.</summary>
     public static BetaThinkingDisplayMode Summarized { get; } = new("summarized");
 
-    /// <summary>The value <c>omitted</c>.</summary>
     public static BetaThinkingDisplayMode Omitted { get; } = new("omitted");
 
-    /// <summary>The value <c>updates</c>.</summary>
     public static BetaThinkingDisplayMode Updates { get; } = new("updates");
 
     /// <summary>Converts a string to a <see cref="BetaThinkingDisplayMode"/>.</summary>

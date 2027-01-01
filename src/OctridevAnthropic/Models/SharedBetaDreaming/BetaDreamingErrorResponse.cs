@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaDreamingErrorResponse</c> object.</summary>
 public sealed record BetaDreamingErrorResponse : SdkModel
 {
     /// <summary>Always "error" for error responses</summary>
@@ -11,7 +10,6 @@ public sealed record BetaDreamingErrorResponse : SdkModel
     [JsonRequired]
     public string Type { get; init; } = "error";
 
-    /// <summary>The <c>error</c> field.</summary>
     [JsonPropertyName("error")]
     public required IBetaDreamingError Error { get; init; }
 }

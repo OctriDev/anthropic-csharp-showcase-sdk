@@ -12,13 +12,10 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(RetrieveBetaOrganizationsSpendLimitsEffectivePeriodJsonConverter))]
 public readonly record struct RetrieveBetaOrganizationsSpendLimitsEffectivePeriod(string Value)
 {
-    /// <summary>The value <c>daily</c>.</summary>
     public static RetrieveBetaOrganizationsSpendLimitsEffectivePeriod Daily { get; } = new("daily");
 
-    /// <summary>The value <c>monthly</c>.</summary>
     public static RetrieveBetaOrganizationsSpendLimitsEffectivePeriod Monthly { get; } = new("monthly");
 
-    /// <summary>The value <c>weekly</c>.</summary>
     public static RetrieveBetaOrganizationsSpendLimitsEffectivePeriod Weekly { get; } = new("weekly");
 
     /// <summary>Converts a string to a <see cref="RetrieveBetaOrganizationsSpendLimitsEffectivePeriod"/>.</summary>

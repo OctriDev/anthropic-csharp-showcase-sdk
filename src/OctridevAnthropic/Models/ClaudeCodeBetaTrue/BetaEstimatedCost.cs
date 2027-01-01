@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaEstimatedCost</c> object.</summary>
 public sealed record BetaEstimatedCost : SdkModel
 {
     /// <summary>Estimated cost amount in minor currency units (e.g., cents for USD).</summary>

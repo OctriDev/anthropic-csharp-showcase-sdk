@@ -15,10 +15,8 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(BetaManagedAgentsSpeedJsonConverter))]
 public readonly record struct BetaManagedAgentsSpeed(string Value)
 {
-    /// <summary>The value <c>standard</c>.</summary>
     public static BetaManagedAgentsSpeed Standard { get; } = new("standard");
 
-    /// <summary>The value <c>fast</c>.</summary>
     public static BetaManagedAgentsSpeed Fast { get; } = new("fast");
 
     /// <summary>Converts a string to a <see cref="BetaManagedAgentsSpeed"/>.</summary>

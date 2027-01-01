@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>CodeExecutionTool20250522</c> object.</summary>
 public sealed record CodeExecutionTool20250522
     : SdkModel,
         ICreateMessageParamsToolsItem,
@@ -11,7 +10,6 @@ public sealed record CodeExecutionTool20250522
         ICreateMessageParamsWithoutStreamToolsItem,
         IClearable
 {
-    /// <summary>The <c>allowed_callers</c> field.</summary>
     [JsonPropertyName("allowed_callers")]
     public IReadOnlyList<AllowedCaller>? AllowedCallers { get; init; }
 

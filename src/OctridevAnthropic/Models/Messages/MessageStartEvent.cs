@@ -3,10 +3,8 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>MessageStartEvent</c> object.</summary>
 public sealed record MessageStartEvent : SdkModel, IMessageStreamEvent
 {
-    /// <summary>The <c>message</c> field.</summary>
     [JsonPropertyName("message")]
     public required Message Message { get; init; }
 

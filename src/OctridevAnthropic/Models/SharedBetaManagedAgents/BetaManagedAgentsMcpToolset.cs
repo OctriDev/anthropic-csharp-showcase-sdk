@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaManagedAgentsMcpToolset</c> object.</summary>
 public sealed record BetaManagedAgentsMcpToolset : SdkModel, IBetaManagedAgentsAgentTool
 {
     /// <summary>Always <c>mcp_toolset</c>.</summary>
@@ -11,7 +10,6 @@ public sealed record BetaManagedAgentsMcpToolset : SdkModel, IBetaManagedAgentsA
     [JsonRequired]
     public string Type { get; init; } = "mcp_toolset";
 
-    /// <summary>The <c>mcp_server_name</c> field.</summary>
     [JsonPropertyName("mcp_server_name")]
     public required string McpServerName { get; init; }
 
@@ -19,7 +17,6 @@ public sealed record BetaManagedAgentsMcpToolset : SdkModel, IBetaManagedAgentsA
     [JsonPropertyName("default_config")]
     public required BetaManagedAgentsMcpToolsetDefaultConfig DefaultConfig { get; init; }
 
-    /// <summary>The <c>configs</c> field.</summary>
     [JsonPropertyName("configs")]
     public required IReadOnlyList<BetaManagedAgentsMcpToolConfig> Configs { get; init; }
 }

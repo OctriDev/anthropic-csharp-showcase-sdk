@@ -3,14 +3,11 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaContentBlockDeltaEvent</c> object.</summary>
 public sealed record BetaContentBlockDeltaEvent : SdkModel, IBetaMessageStreamEvent
 {
-    /// <summary>The <c>delta</c> field.</summary>
     [JsonPropertyName("delta")]
     public required IBetaContentBlockDeltaEventDelta Delta { get; init; }
 
-    /// <summary>The <c>index</c> field.</summary>
     [JsonPropertyName("index")]
     public required long Index { get; init; }
 

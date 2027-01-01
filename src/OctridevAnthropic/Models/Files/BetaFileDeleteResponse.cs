@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaFileDeleteResponse</c> object.</summary>
 public sealed record BetaFileDeleteResponse : SdkModel
 {
     /// <summary>ID of the deleted file.</summary>

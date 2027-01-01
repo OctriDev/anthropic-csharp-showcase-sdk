@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>MessageBatchIndividualRequestParams</c> object.</summary>
 public sealed record MessageBatchIndividualRequestParams : SdkModel
 {
     /// <summary>

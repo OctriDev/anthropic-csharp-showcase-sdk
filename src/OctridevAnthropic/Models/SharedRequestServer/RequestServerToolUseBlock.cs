@@ -3,26 +3,21 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>RequestServerToolUseBlock</c> object.</summary>
 public sealed record RequestServerToolUseBlock : SdkModel, IInputContentBlock, IClearable
 {
     /// <summary>Create a cache control breakpoint at this content block.</summary>
     [JsonPropertyName("cache_control")]
     public CacheControlEphemeral? CacheControl { get; init; }
 
-    /// <summary>The <c>caller</c> field.</summary>
     [JsonPropertyName("caller")]
     public IRequestServerToolUseBlockCaller? Caller { get; init; }
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public required string Id { get; init; }
 
-    /// <summary>The <c>input</c> field.</summary>
     [JsonPropertyName("input")]
     public required IReadOnlyDictionary<string, JsonNode?> Input { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public required RequestServerToolUseBlockName Name { get; init; }
 

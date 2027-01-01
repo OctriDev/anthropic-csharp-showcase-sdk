@@ -17,10 +17,8 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(BetaUserProfileAccessTypeJsonConverter))]
 public readonly record struct BetaUserProfileAccessType(string Value)
 {
-    /// <summary>The value <c>application</c>.</summary>
     public static BetaUserProfileAccessType Application { get; } = new("application");
 
-    /// <summary>The value <c>passthrough</c>.</summary>
     public static BetaUserProfileAccessType Passthrough { get; } = new("passthrough");
 
     /// <summary>Converts a string to a <see cref="BetaUserProfileAccessType"/>.</summary>

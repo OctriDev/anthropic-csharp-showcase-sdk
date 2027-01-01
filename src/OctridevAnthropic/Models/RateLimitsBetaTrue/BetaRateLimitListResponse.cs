@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaRateLimitListResponse</c> object.</summary>
 public sealed record BetaRateLimitListResponse : SdkModel
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>

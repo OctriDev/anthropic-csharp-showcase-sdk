@@ -12,22 +12,16 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(BetaUsageReportServiceTierJsonConverter))]
 public readonly record struct BetaUsageReportServiceTier(string Value)
 {
-    /// <summary>The value <c>batch</c>.</summary>
     public static BetaUsageReportServiceTier Batch { get; } = new("batch");
 
-    /// <summary>The value <c>flex</c>.</summary>
     public static BetaUsageReportServiceTier Flex { get; } = new("flex");
 
-    /// <summary>The value <c>flex_discount</c>.</summary>
     public static BetaUsageReportServiceTier FlexDiscount { get; } = new("flex_discount");
 
-    /// <summary>The value <c>priority</c>.</summary>
     public static BetaUsageReportServiceTier Priority { get; } = new("priority");
 
-    /// <summary>The value <c>priority_on_demand</c>.</summary>
     public static BetaUsageReportServiceTier PriorityOnDemand { get; } = new("priority_on_demand");
 
-    /// <summary>The value <c>standard</c>.</summary>
     public static BetaUsageReportServiceTier Standard { get; } = new("standard");
 
     /// <summary>Converts a string to a <see cref="BetaUsageReportServiceTier"/>.</summary>

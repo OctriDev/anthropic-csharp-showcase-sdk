@@ -12,16 +12,12 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(BetaAnalyticsUsageUsersOrderByJsonConverter))]
 public readonly record struct BetaAnalyticsUsageUsersOrderBy(string Value)
 {
-    /// <summary>The value <c>output_tokens</c>.</summary>
     public static BetaAnalyticsUsageUsersOrderBy OutputTokens { get; } = new("output_tokens");
 
-    /// <summary>The value <c>requests</c>.</summary>
     public static BetaAnalyticsUsageUsersOrderBy Requests { get; } = new("requests");
 
-    /// <summary>The value <c>total_tokens</c>.</summary>
     public static BetaAnalyticsUsageUsersOrderBy TotalTokens { get; } = new("total_tokens");
 
-    /// <summary>The value <c>uncached_input_tokens</c>.</summary>
     public static BetaAnalyticsUsageUsersOrderBy UncachedInputTokens { get; } = new("uncached_input_tokens");
 
     /// <summary>Converts a string to a <see cref="BetaAnalyticsUsageUsersOrderBy"/>.</summary>

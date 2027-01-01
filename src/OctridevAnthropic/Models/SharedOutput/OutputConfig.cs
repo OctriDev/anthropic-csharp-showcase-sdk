@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>OutputConfig</c> object.</summary>
 public sealed record OutputConfig : SdkModel, IClearable
 {
     /// <summary>

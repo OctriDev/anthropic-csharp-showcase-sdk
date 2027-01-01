@@ -18,10 +18,8 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(CreateMessageParamsServiceTierJsonConverter))]
 public readonly record struct CreateMessageParamsServiceTier(string Value)
 {
-    /// <summary>The value <c>auto</c>.</summary>
     public static CreateMessageParamsServiceTier Auto { get; } = new("auto");
 
-    /// <summary>The value <c>standard_only</c>.</summary>
     public static CreateMessageParamsServiceTier StandardOnly { get; } = new("standard_only");
 
     /// <summary>Converts a string to a <see cref="CreateMessageParamsServiceTier"/>.</summary>

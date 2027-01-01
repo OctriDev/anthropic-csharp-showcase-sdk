@@ -12,10 +12,8 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(BetaManagedAgentsTriggerTypeJsonConverter))]
 public readonly record struct BetaManagedAgentsTriggerType(string Value)
 {
-    /// <summary>The value <c>schedule</c>.</summary>
     public static BetaManagedAgentsTriggerType Schedule { get; } = new("schedule");
 
-    /// <summary>The value <c>manual</c>.</summary>
     public static BetaManagedAgentsTriggerType Manual { get; } = new("manual");
 
     /// <summary>Converts a string to a <see cref="BetaManagedAgentsTriggerType"/>.</summary>

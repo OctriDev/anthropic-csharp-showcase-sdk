@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaResponseAdvisorRedactedResultBlock</c> object.</summary>
 public sealed record BetaResponseAdvisorRedactedResultBlock : SdkModel, IBetaResponseAdvisorToolResultBlockContent
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>

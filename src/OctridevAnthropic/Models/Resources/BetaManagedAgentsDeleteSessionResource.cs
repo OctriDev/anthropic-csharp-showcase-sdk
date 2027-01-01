@@ -11,7 +11,6 @@ public sealed record BetaManagedAgentsDeleteSessionResource : SdkModel
     [JsonRequired]
     public string Type { get; init; } = "session_resource_deleted";
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public required string Id { get; init; }
 }

@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>Skill</c> object.</summary>
 public sealed record Skill : SdkModel
 {
     /// <summary>ISO 8601 timestamp of when the skill was created.</summary>

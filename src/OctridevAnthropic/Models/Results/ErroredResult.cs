@@ -3,10 +3,8 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>ErroredResult</c> object.</summary>
 public sealed record ErroredResult : SdkModel, IMessageBatchIndividualResponseResult
 {
-    /// <summary>The <c>error</c> field.</summary>
     [JsonPropertyName("error")]
     public required ErrorResponse Error { get; init; }
 

@@ -12,25 +12,18 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(RetrieveBetaOrganizationsAnalyticsUserUsageReportGroupByJsonConverter))]
 public readonly record struct RetrieveBetaOrganizationsAnalyticsUserUsageReportGroupBy(string Value)
 {
-    /// <summary>The value <c>context_window</c>.</summary>
     public static RetrieveBetaOrganizationsAnalyticsUserUsageReportGroupBy ContextWindow { get; } = new("context_window");
 
-    /// <summary>The value <c>inference_geo</c>.</summary>
     public static RetrieveBetaOrganizationsAnalyticsUserUsageReportGroupBy InferenceGeo { get; } = new("inference_geo");
 
-    /// <summary>The value <c>model</c>.</summary>
     public static RetrieveBetaOrganizationsAnalyticsUserUsageReportGroupBy Model { get; } = new("model");
 
-    /// <summary>The value <c>product</c>.</summary>
     public static RetrieveBetaOrganizationsAnalyticsUserUsageReportGroupBy Product { get; } = new("product");
 
-    /// <summary>The value <c>rbac_group_id</c>.</summary>
     public static RetrieveBetaOrganizationsAnalyticsUserUsageReportGroupBy RbacGroupId { get; } = new("rbac_group_id");
 
-    /// <summary>The value <c>slack_channel_id</c>.</summary>
     public static RetrieveBetaOrganizationsAnalyticsUserUsageReportGroupBy SlackChannelId { get; } = new("slack_channel_id");
 
-    /// <summary>The value <c>speed</c>.</summary>
     public static RetrieveBetaOrganizationsAnalyticsUserUsageReportGroupBy Speed { get; } = new("speed");
 
     /// <summary>

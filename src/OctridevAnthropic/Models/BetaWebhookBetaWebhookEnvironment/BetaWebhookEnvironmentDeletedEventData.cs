@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaWebhookEnvironmentDeletedEventData</c> object.</summary>
 public sealed record BetaWebhookEnvironmentDeletedEventData : SdkModel, IBetaWebhookEventData
 {
     /// <summary>Always <c>environment.deleted</c>.</summary>
@@ -15,11 +14,9 @@ public sealed record BetaWebhookEnvironmentDeletedEventData : SdkModel, IBetaWeb
     [JsonPropertyName("id")]
     public required string Id { get; init; }
 
-    /// <summary>The <c>organization_id</c> field.</summary>
     [JsonPropertyName("organization_id")]
     public required string OrganizationId { get; init; }
 
-    /// <summary>The <c>workspace_id</c> field.</summary>
     [JsonPropertyName("workspace_id")]
     public required string WorkspaceId { get; init; }
 }

@@ -3,10 +3,8 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>RequestBashCodeExecutionOutputBlock</c> object.</summary>
 public sealed record RequestBashCodeExecutionOutputBlock : SdkModel
 {
-    /// <summary>The <c>file_id</c> field.</summary>
     [JsonPropertyName("file_id")]
     public required string FileId { get; init; }
 

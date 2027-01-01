@@ -12,10 +12,8 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(BetaCostReportGroupByJsonConverter))]
 public readonly record struct BetaCostReportGroupBy(string Value)
 {
-    /// <summary>The value <c>description</c>.</summary>
     public static BetaCostReportGroupBy Description { get; } = new("description");
 
-    /// <summary>The value <c>workspace_id</c>.</summary>
     public static BetaCostReportGroupBy WorkspaceId { get; } = new("workspace_id");
 
     /// <summary>Converts a string to a <see cref="BetaCostReportGroupBy"/>.</summary>

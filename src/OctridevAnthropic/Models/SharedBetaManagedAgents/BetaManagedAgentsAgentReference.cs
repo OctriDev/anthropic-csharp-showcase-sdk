@@ -11,11 +11,9 @@ public sealed record BetaManagedAgentsAgentReference : SdkModel, IBetaManagedAge
     [JsonRequired]
     public string Type { get; init; } = "agent";
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public required string Id { get; init; }
 
-    /// <summary>The <c>version</c> field.</summary>
     [JsonPropertyName("version")]
     public required int Version { get; init; }
 }

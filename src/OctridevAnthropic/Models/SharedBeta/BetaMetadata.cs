@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaMetadata</c> object.</summary>
 public sealed record BetaMetadata : SdkModel, IClearable
 {
     /// <summary>

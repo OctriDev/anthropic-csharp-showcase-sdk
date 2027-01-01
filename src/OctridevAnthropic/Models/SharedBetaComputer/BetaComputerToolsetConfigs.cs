@@ -11,71 +11,54 @@ namespace OctridevAnthropic;
 /// </summary>
 public sealed record BetaComputerToolsetConfigs : SdkModel, IClearable
 {
-    /// <summary>The <c>cursor_position</c> field.</summary>
     [JsonPropertyName("cursor_position")]
     public BetaComputerCursorPositionConfig? CursorPosition { get; init; }
 
-    /// <summary>The <c>double_click</c> field.</summary>
     [JsonPropertyName("double_click")]
     public BetaComputerDoubleClickConfig? DoubleClick { get; init; }
 
-    /// <summary>The <c>hold_key</c> field.</summary>
     [JsonPropertyName("hold_key")]
     public BetaComputerHoldKeyConfig? HoldKey { get; init; }
 
-    /// <summary>The <c>key</c> field.</summary>
     [JsonPropertyName("key")]
     public BetaComputerKeyConfig? Key { get; init; }
 
-    /// <summary>The <c>left_click</c> field.</summary>
     [JsonPropertyName("left_click")]
     public BetaComputerLeftClickConfig? LeftClick { get; init; }
 
-    /// <summary>The <c>left_click_drag</c> field.</summary>
     [JsonPropertyName("left_click_drag")]
     public BetaComputerLeftClickDragConfig? LeftClickDrag { get; init; }
 
-    /// <summary>The <c>left_mouse_down</c> field.</summary>
     [JsonPropertyName("left_mouse_down")]
     public BetaComputerLeftMouseDownConfig? LeftMouseDown { get; init; }
 
-    /// <summary>The <c>left_mouse_up</c> field.</summary>
     [JsonPropertyName("left_mouse_up")]
     public BetaComputerLeftMouseUpConfig? LeftMouseUp { get; init; }
 
-    /// <summary>The <c>middle_click</c> field.</summary>
     [JsonPropertyName("middle_click")]
     public BetaComputerMiddleClickConfig? MiddleClick { get; init; }
 
-    /// <summary>The <c>mouse_move</c> field.</summary>
     [JsonPropertyName("mouse_move")]
     public BetaComputerMouseMoveConfig? MouseMove { get; init; }
 
-    /// <summary>The <c>right_click</c> field.</summary>
     [JsonPropertyName("right_click")]
     public BetaComputerRightClickConfig? RightClick { get; init; }
 
-    /// <summary>The <c>screenshot</c> field.</summary>
     [JsonPropertyName("screenshot")]
     public BetaComputerScreenshotConfig? Screenshot { get; init; }
 
-    /// <summary>The <c>scroll</c> field.</summary>
     [JsonPropertyName("scroll")]
     public BetaComputerScrollConfig? Scroll { get; init; }
 
-    /// <summary>The <c>triple_click</c> field.</summary>
     [JsonPropertyName("triple_click")]
     public BetaComputerTripleClickConfig? TripleClick { get; init; }
 
-    /// <summary>The <c>type</c> field.</summary>
     [JsonPropertyName("type")]
     public BetaComputerTypeConfig? Type { get; init; }
 
-    /// <summary>The <c>wait</c> field.</summary>
     [JsonPropertyName("wait")]
     public BetaComputerWaitConfig? Wait { get; init; }
 
-    /// <summary>The <c>zoom</c> field.</summary>
     [JsonPropertyName("zoom")]
     public BetaComputerZoomConfig? Zoom { get; init; }
 

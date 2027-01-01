@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>ServerToolUsage</c> object.</summary>
 public sealed record ServerToolUsage : SdkModel
 {
     /// <summary>The number of web fetch tool requests.</summary>

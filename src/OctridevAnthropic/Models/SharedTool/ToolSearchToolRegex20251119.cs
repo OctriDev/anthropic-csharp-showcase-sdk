@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>ToolSearchToolRegex20251119</c> object.</summary>
 public sealed record ToolSearchToolRegex20251119
     : SdkModel,
         ICreateMessageParamsToolsItem,
@@ -11,7 +10,6 @@ public sealed record ToolSearchToolRegex20251119
         ICreateMessageParamsWithoutStreamToolsItem,
         IClearable
 {
-    /// <summary>The <c>allowed_callers</c> field.</summary>
     [JsonPropertyName("allowed_callers")]
     public IReadOnlyList<AllowedCaller>? AllowedCallers { get; init; }
 
@@ -37,7 +35,6 @@ public sealed record ToolSearchToolRegex20251119
     [JsonPropertyName("strict")]
     public bool? Strict { get; init; }
 
-    /// <summary>The <c>type</c> field.</summary>
     [JsonPropertyName("type")]
     public required ToolSearchToolRegex20251119Type Type { get; init; }
 

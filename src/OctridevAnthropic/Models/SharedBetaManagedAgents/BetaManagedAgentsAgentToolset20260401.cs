@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaManagedAgentsAgentToolset20260401</c> object.</summary>
 public sealed record BetaManagedAgentsAgentToolset20260401 : SdkModel, IBetaManagedAgentsAgentTool
 {
     /// <summary>Always <c>agent_toolset_20260401</c>.</summary>
@@ -15,7 +14,6 @@ public sealed record BetaManagedAgentsAgentToolset20260401 : SdkModel, IBetaMana
     [JsonPropertyName("default_config")]
     public required BetaManagedAgentsAgentToolsetDefaultConfig DefaultConfig { get; init; }
 
-    /// <summary>The <c>configs</c> field.</summary>
     [JsonPropertyName("configs")]
     public required IReadOnlyList<IBetaManagedAgentsAgentToolConfigUnion> Configs { get; init; }
 }

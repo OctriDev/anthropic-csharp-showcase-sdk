@@ -13,7 +13,6 @@ public sealed record RequestContainerUploadBlock : SdkModel, IInputContentBlock,
     [JsonPropertyName("cache_control")]
     public CacheControlEphemeral? CacheControl { get; init; }
 
-    /// <summary>The <c>file_id</c> field.</summary>
     [JsonPropertyName("file_id")]
     public required string FileId { get; init; }
 

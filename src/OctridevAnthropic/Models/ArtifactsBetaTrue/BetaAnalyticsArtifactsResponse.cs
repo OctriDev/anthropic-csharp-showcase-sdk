@@ -26,7 +26,6 @@ public sealed record BetaAnalyticsArtifactsResponse : SdkModel
         Data = null!;
     }
 
-    /// <summary>The <c>data</c> field.</summary>
     [JsonPropertyName("data")]
     [JsonRequired]
     public required IReadOnlyList<BetaAnalyticsArtifactActivity> Data { get; init; }

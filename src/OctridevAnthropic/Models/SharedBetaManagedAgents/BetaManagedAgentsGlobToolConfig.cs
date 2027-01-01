@@ -16,7 +16,6 @@ public sealed record BetaManagedAgentsGlobToolConfig : SdkModel, IBetaManagedAge
     [JsonRequired]
     public string Name { get; init; } = "glob";
 
-    /// <summary>The <c>enabled</c> field.</summary>
     [JsonPropertyName("enabled")]
     public required bool Enabled { get; init; }
 

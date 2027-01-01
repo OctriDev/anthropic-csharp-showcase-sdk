@@ -3,14 +3,11 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaRequestMcpServerToolConfiguration</c> object.</summary>
 public sealed record BetaRequestMcpServerToolConfiguration : SdkModel, IClearable
 {
-    /// <summary>The <c>allowed_tools</c> field.</summary>
     [JsonPropertyName("allowed_tools")]
     public IReadOnlyList<string>? AllowedTools { get; init; }
 
-    /// <summary>The <c>enabled</c> field.</summary>
     [JsonPropertyName("enabled")]
     public bool? Enabled { get; init; }
 

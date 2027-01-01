@@ -12,25 +12,18 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(ResponseServerToolUseBlockNameJsonConverter))]
 public readonly record struct ResponseServerToolUseBlockName(string Value)
 {
-    /// <summary>The value <c>web_search</c>.</summary>
     public static ResponseServerToolUseBlockName WebSearch { get; } = new("web_search");
 
-    /// <summary>The value <c>web_fetch</c>.</summary>
     public static ResponseServerToolUseBlockName WebFetch { get; } = new("web_fetch");
 
-    /// <summary>The value <c>code_execution</c>.</summary>
     public static ResponseServerToolUseBlockName CodeExecution { get; } = new("code_execution");
 
-    /// <summary>The value <c>bash_code_execution</c>.</summary>
     public static ResponseServerToolUseBlockName BashCodeExecution { get; } = new("bash_code_execution");
 
-    /// <summary>The value <c>text_editor_code_execution</c>.</summary>
     public static ResponseServerToolUseBlockName TextEditorCodeExecution { get; } = new("text_editor_code_execution");
 
-    /// <summary>The value <c>tool_search_tool_regex</c>.</summary>
     public static ResponseServerToolUseBlockName ToolSearchToolRegex { get; } = new("tool_search_tool_regex");
 
-    /// <summary>The value <c>tool_search_tool_bm25</c>.</summary>
     public static ResponseServerToolUseBlockName ToolSearchToolBm25 { get; } = new("tool_search_tool_bm25");
 
     /// <summary>Converts a string to a <see cref="ResponseServerToolUseBlockName"/>.</summary>

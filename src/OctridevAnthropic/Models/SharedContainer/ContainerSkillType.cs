@@ -12,10 +12,8 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(ContainerSkillTypeJsonConverter))]
 public readonly record struct ContainerSkillType(string Value)
 {
-    /// <summary>The value <c>anthropic</c>.</summary>
     public static ContainerSkillType Anthropic { get; } = new("anthropic");
 
-    /// <summary>The value <c>custom</c>.</summary>
     public static ContainerSkillType Custom { get; } = new("custom");
 
     /// <summary>Converts a string to a <see cref="ContainerSkillType"/>.</summary>

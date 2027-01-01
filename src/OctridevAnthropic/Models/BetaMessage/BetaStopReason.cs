@@ -12,28 +12,20 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(BetaStopReasonJsonConverter))]
 public readonly record struct BetaStopReason(string Value)
 {
-    /// <summary>The value <c>end_turn</c>.</summary>
     public static BetaStopReason EndTurn { get; } = new("end_turn");
 
-    /// <summary>The value <c>max_tokens</c>.</summary>
     public static BetaStopReason MaxTokens { get; } = new("max_tokens");
 
-    /// <summary>The value <c>stop_sequence</c>.</summary>
     public static BetaStopReason StopSequence { get; } = new("stop_sequence");
 
-    /// <summary>The value <c>tool_use</c>.</summary>
     public static BetaStopReason ToolUse { get; } = new("tool_use");
 
-    /// <summary>The value <c>pause_turn</c>.</summary>
     public static BetaStopReason PauseTurn { get; } = new("pause_turn");
 
-    /// <summary>The value <c>compaction</c>.</summary>
     public static BetaStopReason Compaction { get; } = new("compaction");
 
-    /// <summary>The value <c>refusal</c>.</summary>
     public static BetaStopReason Refusal { get; } = new("refusal");
 
-    /// <summary>The value <c>model_context_window_exceeded</c>.</summary>
     public static BetaStopReason ModelContextWindowExceeded { get; } = new("model_context_window_exceeded");
 
     /// <summary>Converts a string to a <see cref="BetaStopReason"/>.</summary>

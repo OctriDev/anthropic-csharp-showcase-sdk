@@ -26,7 +26,6 @@ public sealed record BetaManagedAgentsMcpOauthRefreshParams : SdkModel, IClearab
     [JsonPropertyName("resource")]
     public string? Resource { get; init; }
 
-    /// <summary>The <c>token_endpoint_auth</c> field.</summary>
     [JsonPropertyName("token_endpoint_auth")]
     public required IBetaManagedAgentsMcpOauthRefreshParamsTokenEndpointAuth TokenEndpointAuth { get; init; }
 

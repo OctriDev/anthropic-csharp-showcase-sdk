@@ -12,22 +12,16 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(ListBetaOrganizationsWorkspacesRateLimitsGroupTypeJsonConverter))]
 public readonly record struct ListBetaOrganizationsWorkspacesRateLimitsGroupType(string Value)
 {
-    /// <summary>The value <c>batch</c>.</summary>
     public static ListBetaOrganizationsWorkspacesRateLimitsGroupType Batch { get; } = new("batch");
 
-    /// <summary>The value <c>files</c>.</summary>
     public static ListBetaOrganizationsWorkspacesRateLimitsGroupType Files { get; } = new("files");
 
-    /// <summary>The value <c>model_group</c>.</summary>
     public static ListBetaOrganizationsWorkspacesRateLimitsGroupType ModelGroup { get; } = new("model_group");
 
-    /// <summary>The value <c>skills</c>.</summary>
     public static ListBetaOrganizationsWorkspacesRateLimitsGroupType Skills { get; } = new("skills");
 
-    /// <summary>The value <c>token_count</c>.</summary>
     public static ListBetaOrganizationsWorkspacesRateLimitsGroupType TokenCount { get; } = new("token_count");
 
-    /// <summary>The value <c>web_search</c>.</summary>
     public static ListBetaOrganizationsWorkspacesRateLimitsGroupType WebSearch { get; } = new("web_search");
 
     /// <summary>Converts a string to a <see cref="ListBetaOrganizationsWorkspacesRateLimitsGroupType"/>.</summary>

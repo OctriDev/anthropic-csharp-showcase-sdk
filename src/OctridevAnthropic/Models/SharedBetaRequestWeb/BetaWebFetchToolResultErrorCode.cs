@@ -12,31 +12,22 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(BetaWebFetchToolResultErrorCodeJsonConverter))]
 public readonly record struct BetaWebFetchToolResultErrorCode(string Value)
 {
-    /// <summary>The value <c>invalid_tool_input</c>.</summary>
     public static BetaWebFetchToolResultErrorCode InvalidToolInput { get; } = new("invalid_tool_input");
 
-    /// <summary>The value <c>url_too_long</c>.</summary>
     public static BetaWebFetchToolResultErrorCode UrlTooLong { get; } = new("url_too_long");
 
-    /// <summary>The value <c>url_not_allowed</c>.</summary>
     public static BetaWebFetchToolResultErrorCode UrlNotAllowed { get; } = new("url_not_allowed");
 
-    /// <summary>The value <c>url_not_in_prior_context</c>.</summary>
     public static BetaWebFetchToolResultErrorCode UrlNotInPriorContext { get; } = new("url_not_in_prior_context");
 
-    /// <summary>The value <c>url_not_accessible</c>.</summary>
     public static BetaWebFetchToolResultErrorCode UrlNotAccessible { get; } = new("url_not_accessible");
 
-    /// <summary>The value <c>unsupported_content_type</c>.</summary>
     public static BetaWebFetchToolResultErrorCode UnsupportedContentType { get; } = new("unsupported_content_type");
 
-    /// <summary>The value <c>too_many_requests</c>.</summary>
     public static BetaWebFetchToolResultErrorCode TooManyRequests { get; } = new("too_many_requests");
 
-    /// <summary>The value <c>max_uses_exceeded</c>.</summary>
     public static BetaWebFetchToolResultErrorCode MaxUsesExceeded { get; } = new("max_uses_exceeded");
 
-    /// <summary>The value <c>unavailable</c>.</summary>
     public static BetaWebFetchToolResultErrorCode Unavailable { get; } = new("unavailable");
 
     /// <summary>Converts a string to a <see cref="BetaWebFetchToolResultErrorCode"/>.</summary>

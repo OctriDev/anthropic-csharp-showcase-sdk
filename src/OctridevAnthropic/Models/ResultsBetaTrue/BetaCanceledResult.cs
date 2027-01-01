@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaCanceledResult</c> object.</summary>
 public sealed record BetaCanceledResult : SdkModel, IBetaMessageBatchIndividualResponseResult
 {
     /// <summary>Always <c>canceled</c>.</summary>

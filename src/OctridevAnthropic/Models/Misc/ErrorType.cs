@@ -12,31 +12,22 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(ErrorTypeJsonConverter))]
 public readonly record struct ErrorType(string Value)
 {
-    /// <summary>The value <c>invalid_request_error</c>.</summary>
     public static ErrorType InvalidRequestError { get; } = new("invalid_request_error");
 
-    /// <summary>The value <c>authentication_error</c>.</summary>
     public static ErrorType AuthenticationError { get; } = new("authentication_error");
 
-    /// <summary>The value <c>permission_error</c>.</summary>
     public static ErrorType PermissionError { get; } = new("permission_error");
 
-    /// <summary>The value <c>not_found_error</c>.</summary>
     public static ErrorType NotFoundError { get; } = new("not_found_error");
 
-    /// <summary>The value <c>rate_limit_error</c>.</summary>
     public static ErrorType RateLimitError { get; } = new("rate_limit_error");
 
-    /// <summary>The value <c>timeout_error</c>.</summary>
     public static ErrorType TimeoutError { get; } = new("timeout_error");
 
-    /// <summary>The value <c>overloaded_error</c>.</summary>
     public static ErrorType OverloadedError { get; } = new("overloaded_error");
 
-    /// <summary>The value <c>api_error</c>.</summary>
     public static ErrorType ApiError { get; } = new("api_error");
 
-    /// <summary>The value <c>billing_error</c>.</summary>
     public static ErrorType BillingError { get; } = new("billing_error");
 
     /// <summary>Converts a string to a <see cref="ErrorType"/>.</summary>

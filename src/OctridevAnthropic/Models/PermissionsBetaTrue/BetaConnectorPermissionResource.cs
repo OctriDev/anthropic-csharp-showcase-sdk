@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaConnectorPermissionResource</c> object.</summary>
 public sealed record BetaConnectorPermissionResource : SdkModel, IBetaRbacRolePermissionResource
 {
     /// <summary>ID of the connector the permission applies to.</summary>

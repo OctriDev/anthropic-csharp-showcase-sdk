@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaManagedAgentsEventStartEventAgentThinkingPreview</c> object.</summary>
 public sealed record BetaManagedAgentsEventStartEventAgentThinkingPreview
     : SdkModel,
         IBetaManagedAgentsEventStartEventEvent

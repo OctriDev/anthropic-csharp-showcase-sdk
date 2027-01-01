@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaWebhookSessionStatusTerminatedEventData</c> object.</summary>
 public sealed record BetaWebhookSessionStatusTerminatedEventData : SdkModel, IBetaWebhookEventData
 {
     /// <summary>Always <c>session.status_terminated</c>.</summary>
@@ -15,11 +14,9 @@ public sealed record BetaWebhookSessionStatusTerminatedEventData : SdkModel, IBe
     [JsonPropertyName("id")]
     public required string Id { get; init; }
 
-    /// <summary>The <c>organization_id</c> field.</summary>
     [JsonPropertyName("organization_id")]
     public required string OrganizationId { get; init; }
 
-    /// <summary>The <c>workspace_id</c> field.</summary>
     [JsonPropertyName("workspace_id")]
     public required string WorkspaceId { get; init; }
 }

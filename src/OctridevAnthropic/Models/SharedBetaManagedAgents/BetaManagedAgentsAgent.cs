@@ -37,7 +37,6 @@ public sealed record BetaManagedAgentsAgent : SdkModel
     [JsonRequired]
     public string Type { get; init; } = "agent";
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     [JsonRequired]
     public required string Id { get; init; }
@@ -47,12 +46,10 @@ public sealed record BetaManagedAgentsAgent : SdkModel
     [JsonRequired]
     public required int Version { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     [JsonRequired]
     public required string Name { get; init; }
 
-    /// <summary>The <c>description</c> field.</summary>
     [JsonPropertyName("description")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required string? Description { get; init; }
@@ -62,27 +59,22 @@ public sealed record BetaManagedAgentsAgent : SdkModel
     [JsonRequired]
     public required BetaManagedAgentsModelConfig Model { get; init; }
 
-    /// <summary>The <c>system</c> field.</summary>
     [JsonPropertyName("system")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required string? System { get; init; }
 
-    /// <summary>The <c>tools</c> field.</summary>
     [JsonPropertyName("tools")]
     [JsonRequired]
     public required IReadOnlyList<IBetaManagedAgentsAgentTool> Tools { get; init; }
 
-    /// <summary>The <c>mcp_servers</c> field.</summary>
     [JsonPropertyName("mcp_servers")]
     [JsonRequired]
     public required IReadOnlyList<BetaManagedAgentsMcpServerUrlDefinition> McpServers { get; init; }
 
-    /// <summary>The <c>skills</c> field.</summary>
     [JsonPropertyName("skills")]
     [JsonRequired]
     public required IReadOnlyList<IBetaManagedAgentsSkill> Skills { get; init; }
 
-    /// <summary>The <c>metadata</c> field.</summary>
     [JsonPropertyName("metadata")]
     [JsonRequired]
     public required IReadOnlyDictionary<string, string> Metadata { get; init; }

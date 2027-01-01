@@ -6,8 +6,11 @@
 
 ## Installation
 
+Clone the repository next to your project and reference it:
+
 ```sh
-dotnet add package OctridevAnthropic --version 0.1.0
+git clone https://github.com/OctriDev/anthropic-csharp-showcase-sdk.git
+dotnet add reference anthropic-csharp-showcase-sdk/src/OctridevAnthropic/OctridevAnthropic.csproj
 ```
 
 It runs on .NET 10, and on every platform that implements .NET Standard 2.0, .NET Framework 4.7.2 included. Your project needs C# 11 or later, because the requests are records with `required` and `init` members. .NET Framework projects start at C# 7.3: set `<LangVersion>latest</LangVersion>` there, with a .NET SDK that has C# 11.
@@ -183,7 +186,7 @@ await client.Beta.Environments.UpdateAsync("environment-1", new UpdateBetaEnviro
 A file is a `FileUpload`, made from a stream or from bytes. The stream is read when the request is sent, and stays open:
 
 ```csharp
-using var stream = File.OpenRead("report.pdf");
+using var stream = File.OpenRead("file.bin");
 await client.Files.UploadAsync(new UploadFilesRequest { File = FileUpload.FromStream(stream) });
 ```
 
@@ -221,6 +224,11 @@ Every public type is in the `OctridevAnthropic` namespace.
 A schema in the specification can choose the folder of its model with `x-octri-sdk-tags: ["Billing/Invoices"]`.
 
 Build with `dotnet build`, test with `dotnet test`.
+
+## Links
+
+- [Source repository](https://github.com/OctriDev/anthropic-csharp-showcase-sdk)
+- [Issue tracker](https://github.com/OctriDev/anthropic-csharp-showcase-sdk/issues)
 
 <!-- sdk-studio-mock-tests -->
 ## Local mock-server tests

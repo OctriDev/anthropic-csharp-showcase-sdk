@@ -17,7 +17,6 @@ public sealed record ListBetaOrganizationsSpendLimitIncreaseRequestsRequest
     /// <summary>Opaque cursor from a previous response's <c>next_page</c>.</summary>
     public string? Page { get; init; }
 
-    /// <summary>The <c>limit</c> field.</summary>
     public long? Limit { get; init; }
 
     internal void Validate()

@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaUnattachedAttachment</c> object.</summary>
 public sealed record BetaUnattachedAttachment : SdkModel, IBetaExternalKeyAttachment
 {
     /// <summary>Always <c>unattached</c>.</summary>

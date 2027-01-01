@@ -17,10 +17,8 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(BetaThinkingPrefixMismatchBehaviorJsonConverter))]
 public readonly record struct BetaThinkingPrefixMismatchBehavior(string Value)
 {
-    /// <summary>The value <c>error</c>.</summary>
     public static BetaThinkingPrefixMismatchBehavior Error { get; } = new("error");
 
-    /// <summary>The value <c>drop_block</c>.</summary>
     public static BetaThinkingPrefixMismatchBehavior DropBlock { get; } = new("drop_block");
 
     /// <summary>Converts a string to a <see cref="BetaThinkingPrefixMismatchBehavior"/>.</summary>

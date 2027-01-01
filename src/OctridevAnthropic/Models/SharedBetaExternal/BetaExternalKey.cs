@@ -37,7 +37,6 @@ public sealed record BetaExternalKey : SdkModel
     [JsonRequired]
     public required IBetaExternalKeyAttachment Attachment { get; init; }
 
-    /// <summary>The <c>created_at</c> field.</summary>
     [JsonPropertyName("created_at")]
     [JsonRequired]
     public required DateTimeOffset CreatedAt { get; init; }
@@ -72,7 +71,6 @@ public sealed record BetaExternalKey : SdkModel
     [JsonRequired]
     public string Type { get; init; } = "external_key";
 
-    /// <summary>The <c>updated_at</c> field.</summary>
     [JsonPropertyName("updated_at")]
     [JsonRequired]
     public required DateTimeOffset UpdatedAt { get; init; }

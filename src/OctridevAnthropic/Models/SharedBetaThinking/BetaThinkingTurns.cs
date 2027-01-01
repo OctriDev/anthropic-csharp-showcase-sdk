@@ -3,14 +3,12 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaThinkingTurns</c> object.</summary>
 public sealed record BetaThinkingTurns : SdkModel
 {
     /// <summary>Always <c>thinking_turns</c>.</summary>
     [JsonPropertyName("type")]
     public string Type { get; } = "thinking_turns";
 
-    /// <summary>The <c>value</c> field.</summary>
     [JsonPropertyName("value")]
     public required long Value { get; init; }
 }

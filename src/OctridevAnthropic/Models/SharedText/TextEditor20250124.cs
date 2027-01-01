@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>TextEditor20250124</c> object.</summary>
 public sealed record TextEditor20250124
     : SdkModel,
         ICreateMessageParamsToolsItem,
@@ -11,7 +10,6 @@ public sealed record TextEditor20250124
         ICreateMessageParamsWithoutStreamToolsItem,
         IClearable
 {
-    /// <summary>The <c>allowed_callers</c> field.</summary>
     [JsonPropertyName("allowed_callers")]
     public IReadOnlyList<AllowedCaller>? AllowedCallers { get; init; }
 
@@ -26,7 +24,6 @@ public sealed record TextEditor20250124
     [JsonPropertyName("defer_loading")]
     public bool? DeferLoading { get; init; }
 
-    /// <summary>The <c>input_examples</c> field.</summary>
     [JsonPropertyName("input_examples")]
     public IReadOnlyList<IReadOnlyDictionary<string, JsonNode?>>? InputExamples { get; init; }
 

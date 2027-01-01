@@ -3,7 +3,6 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>BetaClearToolUses20250919</c> object.</summary>
 public sealed record BetaClearToolUses20250919 : SdkModel, IBetaContextManagementConfigEditsItem, IClearable
 {
     /// <summary>

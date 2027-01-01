@@ -12,7 +12,6 @@ namespace OctridevAnthropic;
 [JsonConverter(typeof(BetaCurrencyJsonConverter))]
 public readonly record struct BetaCurrency(string Value)
 {
-    /// <summary>The value <c>USD</c>.</summary>
     public static BetaCurrency Usd { get; } = new("USD");
 
     /// <summary>Converts a string to a <see cref="BetaCurrency"/>.</summary>

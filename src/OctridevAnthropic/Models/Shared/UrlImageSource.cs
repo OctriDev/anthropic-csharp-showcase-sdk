@@ -3,14 +3,12 @@
 
 namespace OctridevAnthropic;
 
-/// <summary>The <c>UrlImageSource</c> object.</summary>
 public sealed record UrlImageSource : SdkModel, IRequestImageBlockSource
 {
     /// <summary>Always <c>url</c>.</summary>
     [JsonPropertyName("type")]
     public string Type { get; } = "url";
 
-    /// <summary>The <c>url</c> field.</summary>
     [JsonPropertyName("url")]
     public required string Url { get; init; }
 }
